@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["7b5e140b74a77a0b"] = { "Presto! Ti preeego, presto!!", "." },
   ["7b5ee9d512123753"] = { "Non troverai pace nella morte.", "." },
   ["7b660fc8deeac5ca"] = { "Ripensandoci... credo che passerò.", "." },
+  ["7b66254a98a0511f"] = { "La Città Sommersa", "." },
   ["7b6bc781b7f37f1a"] = { "Dopo ci siamo separati, ecco cos'è successo. Troppo rancore, immagino... covava da un po'. E la faccenda dell'amuleto è stata la paglia che ha spezzato la schiena al kodo.\n\nDa allora i servitori di Valthalak ci fanno fuori uno a uno. Quasi tutti quelli che custodivano un frammento dell'amuleto sono morti, con l'anima corrotta dalla parte dello spirito di Valthalak racchiusa al suo interno.\n\nEcco perché sono felice che tu sia qui, {name}. Con il tuo aiuto potremo ricomporre l'amuleto e restituirlo a sire Valthalak!", "." },
   ["7b73d6031d15798f"] = { "Il mio unico desiderio è servirti, o grande, finché non morirò sotto il tuo piede!", "." },
   ["7b7a24d9b92d90f2"] = { "Sei qui per imparare le pozioni? Ho un sacco di cose da insegnarti. Avrò anche tirato le cuoia, ma il cervello non l'ho perso. Non ancora.", "." },

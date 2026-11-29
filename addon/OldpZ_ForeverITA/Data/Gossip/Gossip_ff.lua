@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["ff00b65dab470201"] = { "Voglio fare un acquisto.", "." },
+  ["ff0544773cea5058"] = { "Roccaforte di Krol'dok", "." },
   ["ff05591d594254a9"] = { "Salute, {class}. Fai attenzione mentre viaggi verso est, verso la ⟦The Bulwark=Granbarricata⟧. Recenti rapporti di ricognizione indicano un aumento dell'attività del Flagello in quella zona, perciò sii prudente.", "." },
   ["ff09f93da2768327"] = { "Baciami.", "." },
   ["ff0ee181a9ec2557"] = { "Dov'è l'anziana Totem Fulgido?", "." },

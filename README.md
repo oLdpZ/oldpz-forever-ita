@@ -17,11 +17,11 @@ Funziona solo con **World of Warcraft: Forever**. Non è per WoW Classic né per
 | | In italiano |
 |---|---|
 | Missioni | 5.846 |
-| Righe di dialogo dei PNG | 11.778 |
+| Righe di dialogo dei PNG | 11.783 |
 | Pagine di libri | 926 |
 | Pagine di lettere | 208 |
-| Tooltip degli oggetti | 10.601 |
-| Tooltip delle abilità | 20.022 |
+| Tooltip degli oggetti | 10.602 |
+| Tooltip delle abilità | 20.027 |
 | Testi dell'interfaccia | 15.301 |
 
 - **Missioni** dei livelli 1–20: titolo, obiettivi, descrizione, testo di avanzamento e di completamento, nella

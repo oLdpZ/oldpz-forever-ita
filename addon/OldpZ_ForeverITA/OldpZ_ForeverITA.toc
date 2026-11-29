@@ -175,6 +175,7 @@ Data\Item\Item_0286.lua
 Data\Item\Item_0287.lua
 Data\Item\Item_0288.lua
 Data\Item\Item_0289.lua
+Data\Item\Item_0291.lua
 Data\Spell\Spell_0000.lua
 Data\Spell\Spell_0001.lua
 Data\Spell\Spell_0002.lua
@@ -455,6 +456,7 @@ Data\Spell\Spell_1328.lua
 Data\Spell\Spell_1329.lua
 Data\Spell\Spell_1330.lua
 Data\Spell\Spell_1331.lua
+Data\Spell\Spell_1334.lua
 Data\Objective\Objective_0380.lua
 Data\Objective\Objective_0381.lua
 Data\Objective\Objective_0382.lua
