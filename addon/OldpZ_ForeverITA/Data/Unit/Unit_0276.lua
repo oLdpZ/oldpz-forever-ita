@@ -3,6 +3,9 @@ local _, WFJ = ...
 WFJ.Data.add("unit", {
   [276089] = { "Il Condannato", nil, 0x340d1bf6, nil, ".m" },
   [276171] = { "Oura Tessitempeste", nil, 0xc5ac45d1, nil, ".m" },
+  [276793] = { "Cavallo da Guerra Scheletrico Ocra", nil, 0xade4ecc3, nil, ".m" },
   [276795] = { nil, nil, 0x5ba60e74, nil, "em" },
+  [276796] = { "⟦Green Skeletal Warhorse=Cavallo da Guerra Scheletrico Verde⟧", nil, 0xbc88263c, nil, ".m" },
+  [276797] = { "⟦Purple Skeletal Warhorse=Cavallo da Guerra Scheletrico Viola⟧", nil, 0xa1c18bf8, nil, ".m" },
   [276798] = { nil, nil, 0x54bbc24f, nil, "em" },
 })

@@ -16,6 +16,7 @@ WFJ.Data.add("gossip", {
   ["fe4ba8b6cb28f779"] = { "Ok, chi mi ha spinto giù? Sei <stato/stata> tu, {name}? Qualcuno riaccenda le luci. Hic!", "." },
   ["fe4e1ed75e7425fd"] = { "Ti suggerirei di cercare nella ⟦Cathedral of Light=Cattedrale della Luce⟧, in Cathedral Square.", "." },
   ["fe5b8003e7b4d513"] = { "Accidenti, mi dispiace. Non ho niente di nuovo da insegnarti. Perché non vai a parlare con Simon Tanner, nella Old Town di ⟦Stormwind=Roccavento⟧? È un umano con grandi muscoli e capelli rossi da sogno.", "." },
+  ["fe5db32cb33f2f93"] = { "Grazie, amico.", "." },
   ["fe61e2b57b5ca103"] = { "Cavalieri dei montoni, IN RIGA!", "." },
   ["fe753413db9afb9c"] = { "Troverai l'anziano Radastella fuori dai cancelli di ⟦Zul'Gurub=Zul'gurub⟧, nella Valle di Rovotorto.", "." },
   ["fe757cd44dde39c5"] = { "Ora mi serve solo un lazo d'oro.", "." },

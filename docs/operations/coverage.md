@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Italian
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-11-29 at commit `b9fb4d03`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-02 at commit `b50de260`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -9,16 +9,16 @@
 
 | Surface | English lines | Ship Italian | Nothing to translate | Done | Not yet |
 |---|---|---|---|---|---|
-| Quest text | 23,777 | 23,574 | 203 | 100.0% | 0 |
-| NPC dialogue (gossip, speech) | 11,883 | 11,783 | 100 | 100.0% | 0 |
+| Quest text | 23,812 | 23,609 | 203 | 100.0% | 0 |
+| NPC dialogue (gossip, speech) | 11,906 | 11,806 | 100 | 100.0% | 0 |
 | Book / letter pages | 1,262 | 1,207 | 55 | 100.0% | 0 |
 | Quest objective lines | 710 | 672 | 38 | 100.0% | 0 |
 | Exploration / event objectives | 223 | 221 | 2 | 100.0% | 0 |
 | Item descriptions | 10,603 | 10,589 | 13 | 100.0% | 1 |
 | Spell tooltips + auras | 25,960 | 25,887 | 26 | 99.8% | 47 |
 | Interface strings | 16,417 | 15,301 | 1,116 | 100.0% | 0 |
-| NPC names | 13,015 | 10,207 | 2,808 | 100.0% | 0 |
-| **All** | **103,850** | | | **100.0%** | **48** |
+| NPC names | 13,123 | 10,284 | 2,839 | 100.0% | 0 |
+| **All** | **104,016** | | | **100.0%** | **48** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
 professions, internal strings): quest 139, ui 2.
@@ -42,7 +42,7 @@ professions, internal strings): quest 139, ui 2.
 | Spell tooltips + auras | a template that prints nothing (`$@null`) | 1 |
 | Interface strings | a client-table row its family's key list leaves out (a name or developer row, ADR-042) | 1,029 |
 | Interface strings | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 87 |
-| NPC names | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 2,808 |
+| NPC names | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 2,839 |
 
 ### What is not done yet
 

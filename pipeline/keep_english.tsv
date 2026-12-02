@@ -1828,7 +1828,7 @@ unit	5672	name	9d3579502762382d	[UNUSED] Charles Brewton
 unit	5675	name	426caabf205a74f6	Carendin Halgar
 unit	5678	name	6c82c61a7689feee	[UNUSED] Deathstalker Vincent DEBUG
 unit	5679	name	014bf12231981d97	Lysta Bancroft
-unit	5683	name	cf53c3ba3a84dd01	Comar Villard
+unit	5683	name	c413d46ae58ce573	Corma Villard
 unit	5690	name	e6de7d10ab40f064	Clyde Kellen
 unit	5696	name	2cde3da9e73d564e	Gerard Abernathy
 unit	5697	name	74ab9196b1260c7a	Theresa
@@ -3104,12 +3104,15 @@ unit	205729	name	76f0cd42ab1ff2d5	Boarton Shadetotem
 unit	209797	name	95ee6f7241451280	Bruuz
 unit	211022	name	218c9203f31f4069	Owen Thadd
 unit	214954	name	6df725eb2095260e	Rix Xizzix
+unit	215643	name	d17bafb41dd509b9	Tokal
 unit	227853	name	9d8ac1b7e7ea0b92	Pix Xizzix
 unit	230317	name	51b254611d03bbe6	Mokvar
+unit	246152	name	10edc36291f857b8	Shari Stilwell
 unit	247226	name	5daf5231c274b308	Kelsey Fargo
 unit	247229	name	84af36b082f6b36e	Daniel
 unit	248198	name	6a7137251d9de9d8	Aza'bek
 unit	248200	name	5e9265ee91752a63	Fizzlefuse
+unit	248202	name	e39506cd28c2d6c7	Jim'bek
 unit	248248	name	7f1135ad641ac363	Blixie Fitzwink
 unit	248265	name	13fa1b9839756f2a	Ormin Pelford
 unit	248840	name	501592e4775c6b06	Trevan Rol
@@ -3121,15 +3124,40 @@ unit	253139	name	6d850359da0db713	Gorhak
 unit	253140	name	51d1c0997ec0c69a	Molkar
 unit	253163	name	c98047a50469b96f	Grolkar
 unit	253166	name	cf9bbceb662012e6	Talra
+unit	255829	name	8f5a3ad0c294d75c	Clugfist
 unit	255891	name	3316223648d8ede9	Grungle
+unit	255895	name	62122fc5c2268cd3	Grizzek
+unit	255993	name	9fe7ceb91ed06aa2	Grakna
 unit	256386	name	7a084a670b92cefd	Dokimi
 unit	256388	name	6013786ce67c4bcb	Jornah
+unit	256418	name	78c1d6cd0855b8c3	Krom'rosh
+unit	256438	name	e177e7121f092152	Halligan Turner
+unit	256655	name	09a0d1a1f08841a9	Gorg
+unit	256658	name	e77594955cf953c3	Gur'dok
+unit	256710	name	862c90247538988d	Tran'gul
+unit	257059	name	4120018245c1fe63	Chub'chob
+unit	258048	name	c97ebb97822fe832	Jom-jom
+unit	258935	name	a7e240ddbc7d83dc	Curly
+unit	258963	name	d25ca31d74f7ec97	Hurley
+unit	259049	name	2a8f6ec9dbe0ee9a	Robbie Holmsby
+unit	259050	name	95f10a70d8f3ed9a	Eleanor Holmsby
 unit	259119	name	2b95d766e9d4cfbf	Alaana Stormwalker
 unit	259190	name	5cf3c894b1f02236	Ephram Barbaro
 unit	259649	name	36ffbfae7928ba6c	Ulric Frostveil
+unit	259758	name	8c7487a06fb32abd	Gul'gash
 unit	259766	name	23bc5ad6dae483a6	Mika Darby
+unit	260343	name	0a6af52a0963662c	Maka
+unit	260560	name	7a4079a0d3b4e134	Krikshank
+unit	260561	name	6d6ddbd1c02a555b	Dina Mite
+unit	260565	name	d5275c20d600b8f2	Kor'gar
+unit	260973	name	331c030ac712f64e	Klunk
+unit	261313	name	664978982ca175c2	Naluk
 unit	262502	name	0b1d73890491123c	Brix Xizzix
 unit	263113	name	bf1b0dbfa5ecb52f	Myriaal Mistwake
+unit	263190	name	76b1b05a018f61c3	Tan'jani
+unit	263315	name	9fd6edcdd3d2769c	Ombassa
+unit	263369	name	dcdebbb454942517	G45-B4G
+unit	263384	name	a12a222091cdf1d8	Mister Graphed
 unit	264943	name	6c00d6ec108a2ada	Afadra Dunwall
 unit	265003	name	d8748549222afd4e	Thom Filch
 unit	265575	name	a9e0081fa423dad4	Gezzy Gunkgear
@@ -3140,10 +3168,13 @@ unit	266216	name	72f69df381d7837a	Lord Tomas
 unit	266484	name	37a71b79ca9e3b30	Morbin Lightbane
 unit	266940	name	9c91c5db5f3ebaa5	Turroc
 unit	267009	name	daf29c318aa0d129	Hadric Harlson
+unit	267307	name	d7d8cb02807ea0e4	Chol'aruk
 unit	267309	name	252b5011c3bca462	Bainham
+unit	267310	name	d6c643f611837fe3	Gur'ak
 unit	268705	name	adb4f7479610af59	Aka'rai
 unit	270038	name	b2fc98aa724755e6	Calder Gray
 unit	270582	name	520499a68ba1ac5f	Mon'ye
+unit	271460	name	0a6e9c2440f63ba4	Modr
 unit	272328	name	ec56d1b70891da62	Mini Diablo
 unit	272329	name	67eb028653b866a3	Zergling
 unit	272526	name	bc8276422b05df72	Glix Xizzix

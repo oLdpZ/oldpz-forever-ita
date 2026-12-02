@@ -46,6 +46,7 @@ WFJ.Data.add("gossip", {
   ["53c8a1cecfab7b9c"] = { "Hai sentito parlare del tram, eh? Che viaggio! Lo trovi nel Distretto dei Nani, verso il fondo. Ah, e ricordati di tenere braccia e gambe dentro il tram mentre è in movimento.", "." },
   ["53ca038aaa7b7c98"] = { "Soldati Horus, Tilling, Rockwell...", "." },
   ["53cbdef162632d15"] = { "Le ca-ca-catene... non... devo...", "." },
+  ["53cc693c8a57d188"] = { "<Mentre ti avvicini, senti un nitrito che rimbomba. Il cavallo sembra fissarti dalle orbite vuote. Nitrisce piano, anche se le sue corde vocali si sono decomposte da tempo.\n\nLe orecchie carnose sopra il teschio ruotano appena, mosse da muscoli atrofizzati. Nitrisce di nuovo piano e china la testa verso di te. Sembra sperare in una grattatina dietro le orecchie. Forse la morte non ha cambiato poi tanto questo destriero.\n\nÈ chiaro che questo cavallo {race} ti è affezionato e sarebbe felice di portarti in sella come compagno.>", "." },
   ["53dc059d2e716321"] = { "Saluti! Custodisco l'ingresso. Usa i dischi appropriati per accedere a Uldum.", "." },
   ["53e00d4bf9f833ab"] = { "La miglior birra di ⟦Stormwind=Roccavento⟧, Langston. Grazie.", "." },
   ["53e4bc05d8f7ca51"] = { "Non capisco.", "." },

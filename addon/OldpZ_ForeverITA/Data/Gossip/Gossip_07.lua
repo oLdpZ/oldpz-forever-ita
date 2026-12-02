@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["0792b0d44d6aa012"] = { "Cosa posso fare per te, <compagno/compagna> windshaper?", "." },
   ["07933ece98940286"] = { "Ce l'abbiamo fatta! Grazie ancora! Io corro avanti!", "." },
   ["079aa4829122850c"] = { "Di nuovo qui per imparare, {name}? Vieni qui e mostrami che sei <pronto/pronta>.", "." },
+  ["079bdc8b59a7828e"] = { "<Mentre ti avvicini, questo destriero reietto comincia a raspare il terreno con uno zoccolo scheggiato. Sembra che si senta un po' troppo rinchiuso.\n\nScuote ciò che resta del suo collo, e le vertebre ticchettano piano l'una contro l'altra a ogni movimento. La corporatura snella fa pensare che in vita fosse un cavallo da corriere, già abituato alle avventure.\n\nQuesto destriero impaziente sembra percepire il tuo spirito avventuroso, ed è ansioso di portarti in sella come compagno in qualsiasi avventura, se lo sceglierai.>", "." },
   ["07a1595f0fc2658b"] = { "Siamo sopravvissuti!", "." },
   ["07a90bbcbf747c01"] = { "Karn dice che dobbiamo ascoltare gli spiriti della forgia e dell'acciaio, che ci guideranno. Io sento solo un fischio nelle orecchie. Ecco, prendi un martello e proviamo ad ascoltare gli spiriti insieme.", "." },
   ["07b0d88463da0a82"] = { "%s sussurra qualcosa all'orecchio di {name}.", "." },

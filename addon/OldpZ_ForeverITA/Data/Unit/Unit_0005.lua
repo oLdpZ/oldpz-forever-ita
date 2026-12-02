@@ -537,7 +537,7 @@ WFJ.Data.add("unit", {
   [5680] = { "Prigioniero Umano", nil, 0xc98a44a5, nil, ".m" },
   [5681] = { "Prigioniera Umana", nil, 0xd84d77dc, nil, ".m" },
   [5682] = { "Dalin Forgiabruna", nil, 0xc39fd37b, nil, ".m" },
-  [5683] = { nil, nil, 0xcf53c3ba, nil, "em" },
+  [5683] = { nil, nil, 0xc413d46a, nil, "em" },
   [5685] = { "Ghoul Prigioniero", nil, 0x0468ee5f, nil, ".m" },
   [5686] = { "Zombi Prigioniero", nil, 0x6719fdb9, nil, ".m" },
   [5687] = { "Abominio Prigioniero", nil, 0xb0e93bee, nil, ".m" },

@@ -538,6 +538,7 @@ Data\Unit\Unit_0205.lua
 Data\Unit\Unit_0209.lua
 Data\Unit\Unit_0211.lua
 Data\Unit\Unit_0214.lua
+Data\Unit\Unit_0215.lua
 Data\Unit\Unit_0216.lua
 Data\Unit\Unit_0218.lua
 Data\Unit\Unit_0227.lua
@@ -552,11 +553,14 @@ Data\Unit\Unit_0250.lua
 Data\Unit\Unit_0251.lua
 Data\Unit\Unit_0252.lua
 Data\Unit\Unit_0253.lua
+Data\Unit\Unit_0254.lua
 Data\Unit\Unit_0255.lua
 Data\Unit\Unit_0256.lua
 Data\Unit\Unit_0257.lua
+Data\Unit\Unit_0258.lua
 Data\Unit\Unit_0259.lua
 Data\Unit\Unit_0260.lua
+Data\Unit\Unit_0261.lua
 Data\Unit\Unit_0262.lua
 Data\Unit\Unit_0263.lua
 Data\Unit\Unit_0264.lua

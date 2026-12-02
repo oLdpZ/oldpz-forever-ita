@@ -47,6 +47,7 @@ WFJ.Data.add("gossip", {
   ["7ac8e09c494cd076"] = { "Se intendi rubarmi tempo, faresti meglio a dimostrare che ne vale la pena. Dopotutto, qualcosa da questo accordo dovrò pur ricavarlo.", "." },
   ["7acb3cf1f156fe01"] = { "E dopo cosa le è successo?", "." },
   ["7ad3c2725b5c1eb5"] = { "Bah! Così non c'è gusto!", "." },
+  ["7add79a2f7d0023a"] = { "Ogre non più servi. Pugni forti aiutano a fare nuova strada.", "." },
   ["7ade74b3ac479ce7"] = { "È stato un semplice errore. Ho sbagliato strada, te lo giuro!", "." },
   ["7ade992bc4d9be50"] = { "Credo di aver sentito parlare di questa magia.", "." },
   ["7ae461ae87913cc2"] = { "Mi spiace, ma non posso lasciarti montare i miei grifoni. Se ti serve un passaggio, parla con Gringer.", "." },

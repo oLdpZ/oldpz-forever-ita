@@ -45,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["efe3f67690132401"] = { "Il padrone è caduto! Vendicatelo, fratelli miei!", "." },
   ["eff16076114a68d2"] = { "Questi andranno benissimo, {name}.\n\nIl fuoco è più di caos e distruzione: ricordalo bene. È anche vita e creazione. Tutte le cose sono legate tra loro in questo modo. Le forze si oppongono l'una all'altra ma, allo stesso tempo, l'una non può esistere senza l'altra. Si estinguono a vicenda, ma si danno anche significato a vicenda. Ricordalo sempre.\n\nUsare diversi tipi di magia insieme mostrerà non solo vera abilità, ma grande saggezza.", "." },
   ["eff29705150f030a"] = { "Vedo che hai perso quel capitolo che avevi faticato tanto a mettere insieme, {name}. Be', l'avevi lasciato proprio qui!", "." },
+  ["eff2d33ef350fdcb"] = { "<Il cavallo da guerra {race} piega la testa di lato e morde le briglie mentre ti osserva.>", "." },
   ["eff770e6803dbb13"] = { "Non ti sei ancora guadagnat<o/a> il diritto di addestrarti con me. Va' prima da Thund, vicino al tavolo. Torna quando lui dirà che sei <pronto/pronta>!", "." },
   ["eff959cfe048bc75"] = { "Come imparerai, il sentiero che percorriamo non è semplice come può sembrare. Mentre cerchiamo di ritrovare la voce necessaria per parlare con gli spiriti dei venti, i venti sono solo una delle forze elementali di questo mondo. Solo comprendendo, e speriamo padroneggiando, tutti e quattro gli elementi ritroveremo la nostra voce per cantare di nuovo i canti del vento.", "." },
   ["eff95d86ef770c34"] = { "Quindi è così che è morto Windsor...", "." },

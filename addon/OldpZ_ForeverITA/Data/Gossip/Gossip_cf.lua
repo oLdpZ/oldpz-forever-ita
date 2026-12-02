@@ -18,6 +18,7 @@ WFJ.Data.add("gossip", {
   ["cf3ebe5ee6da773e"] = { "Ciao, sorella. Cos'abbiamo qui?", "." },
   ["cf4063812aa63eaa"] = { "I nani non si ubriacano, <signorino/signorina>. È solo che barcollo un pochino.\n\nComunque, Windsor? Secondo me è da qualche parte nei ⟦Blackrock Depths=Sotterranei di Roccianera⟧. È la città dei ⟦Dark Iron=Ferroscuro⟧, per voi gente ignorantata.", "." },
   ["cf42dbda5bc85551"] = { "Spero che tu sia <pronto/pronta>, {name}. Seguimi.", "." },
+  ["cf4fed1b61bcfe3f"] = { "Piangeremo la nave più tardi. Adesso dobbiamo pensare a restare vivi.", "." },
   ["cf50f8c4dbf167d0"] = { "{name} ha lasciato cadere la Bandiera dell'⟦Horde=Orda⟧!", "." },
   ["cf5ce97b4d8f9f0e"] = { "Ora da' un'altra lunga occhiata, prima di dirigerci verso l'Holy District e la grande ⟦Cathedral of Light=Cattedrale della Luce⟧.", "." },
   ["cf658ce11a5e1a2d"] = { "<Benvenuto/Benvenuta> alla Banca di Darnassus. Offriamo conti e cassette di sicurezza per gli oggetti di valore. Hai già un conto presso di noi, <signore/signora>?", "." },

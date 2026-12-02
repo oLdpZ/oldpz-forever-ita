@@ -648,9 +648,11 @@
 {"id": 94535, "field": "title", "en": "Bristle Hills Bandits", "hash": "8ce7dc78df952859", "src": "wdb@1.60.1.71037"}
 {"id": 94535, "field": "objectives", "en": "Gather $1oa Stolen Ore from gnolls in the Bristle Hills for Kreza Darkthorn.", "hash": "a3734aa39675f573", "src": "wdb@1.60.1.71037"}
 {"id": 94535, "field": "description", "en": "Our allies mining ore from the hills to the south reported several attacks by gnolls in the area.\r\n\r\nTravel south, locate their camps and retrieve the stolen ore. Take it from their dead bodies if need be.", "hash": "c3dd4653737e9dd0", "src": "wdb@1.60.1.71037"}
+{"id": 94535, "field": "progress", "en": "Have you located the stolen ore?", "hash": "ff0193340be9f0ed", "src": "collector@1.60.1.71139"}
 {"id": 94556, "field": "title", "en": "Jom-jom's Escape", "hash": "f917ebae5c3d3593", "src": "wdb@1.60.1.71037"}
 {"id": 94556, "field": "objectives", "en": "Escort Jom-jom to Clugfist at Bolder'ok.", "hash": "cfe79ec494127dbc", "src": "wdb@1.60.1.71037"}
 {"id": 94556, "field": "description", "en": "Jom-jom came looking for friend. Now Jom-jom want to go home.", "hash": "b0b56e2e1762609b", "src": "wdb@1.60.1.71037"}
+{"id": 94556, "field": "completion", "en": "Jom-jom saved by little one, hmm?$B$BLittle one is friend.", "hash": "2ffc034a02c0c4d4", "src": "collector@1.60.1.71139"}
 {"id": 94559, "field": "title", "en": "UNUSED", "hash": "e7944cd23b32e4ee", "src": "wdb@1.60.1.70450"}
 {"id": 94559, "field": "objectives", "en": "Seek out the Al'Aketh Turncoat in the Shen'dar Highlands.", "hash": "1c0f7bd4166abd16", "src": "wdb@1.60.1.70450"}
 {"id": 94559, "field": "description", "en": "There is a turncoat amongst the Al'Aketh. They claim to know the cult's true intentions for the island and want to come in, but will only do so with assurances of protection.\r\n\r\nThis defector is hiding at a house just northwest of Valanaar, just inside the highlands. I need someone who can discreetly go there, find the traitor, find out and escort him back to us. This might be a trap, but if this information is as important as this traitor claims, it's worth some risk.", "hash": "717f16b222cb167d", "src": "wdb@1.60.1.70450"}

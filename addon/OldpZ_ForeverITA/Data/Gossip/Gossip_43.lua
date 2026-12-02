@@ -42,6 +42,7 @@ WFJ.Data.add("gossip", {
   ["43a7ae12f8f34cec"] = { "Bijou sa dove sono nascosti i tesori.", "." },
   ["43af2d862cf65a11"] = { "Cerchi questi???? Non li avrai mai!", "." },
   ["43b0337ed10f973d"] = { "Conosco la strada, insetto. Non c'è bisogno di pungolarmi come se fossi bestiame.", "." },
+  ["43b1576d541c64c0"] = { "*bzzt* Avvio del test di combattimento.", "." },
   ["43b3d2064662c342"] = { "Lok'tar! Sembra che tu abbia bisogno di aiuto.", "." },
   ["43b44d542ae7db1d"] = { "L'anziano Corrivento risiede nella ⟦Crown Guard Tower=Torre della Corona⟧, nelle ⟦Eastern Plaguelands=Terre Infette Orientali⟧.", "." },
   ["43b4a4be2d3e6a89"] = { "<Un/Una> {class} di nome {name}? Sarai un'ottima colazione!", "." },

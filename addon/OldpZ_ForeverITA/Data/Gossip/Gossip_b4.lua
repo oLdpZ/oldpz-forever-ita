@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["b47df300f859831f"] = { "La fine si avvicina! Proprio mentre parliamo, i nostri rifornimenti vengono spediti a ⟦Silithus=Silitus⟧ e dovrebbero arrivare entro $2113w giorni. Una volta lì, non ho dubbi che verrà tutto assemblato in fretta, e poi aspetteremo che il gong risuoni ai cancelli di ⟦Ahn'Qiraj=Ahn'qiraj⟧ per dare inizio alla guerra. Non vedo l'ora di analizzare se i nostri sforzi preparatori faranno la differenza.", "." },
   ["b483657db02e2621"] = { "Bevi qualcosa, {class}. Potrebbe essere l'ultima volta!", "." },
   ["b486c54b048a318a"] = { "Schiaccia!", "." },
+  ["b48927ed88d6e013"] = { "D'accordo, amico. Si va in scena!", "." },
   ["b4a3929ea49ff5d0"] = { "Ho sentito dire che a ⟦Stormwind=Roccavento⟧ c'è un nano che si è fatto una certa fama per la sua abilità nella caccia. Forse dovresti andare a vedere se può aiutarti.", "." },
   ["b4a8c64674b9040a"] = { "Come posso evocare Omen?", "." },
   ["b4aaa662c4d506ce"] = { "I recipienti muisek ora sono pronti, {name}.", "." },

@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["417e61545d5259ed"] = { "Che la Luce guidi il tuo cammino e ti aiuti nei tuoi viaggi. Se ti serve aiuto mentre guardi la merce, sono proprio qui.", "." },
   ["4181248cdc7be917"] = { "Ho abbastanza rifornimenti per promuovere le nostre truppe a campioni.", "." },
   ["4183f3ce4ab13af5"] = { "Mi serve un altro ⟦Argent Dawn Commission=Distintivo dell'Alba d'Argento⟧.", "." },
+  ["418acfd7e6628831"] = { "È ora di andare. Stammi dietro, amico!", "." },
   ["4193341a2734fcda"] = { "%s posa le assi di legno raffinato.", "." },
   ["4193dc8e4b4a9b05"] = { "Qui al porto vedo andare e venire personaggi interessanti. Stai in guardia, {name}. Non si sa mai di chi fidarsi, con tutti i loschi traffici che ci sono da queste parti...", "." },
   ["4199fce677fce283"] = { "Dovrai avere un po' di pazienza, {name}. Ho il mio Spybot là dentro che lavora a una faccenda molto delicata. Sono da te tra un secondo.\n\nAh, e fammi un favore: cerca di non farti vedere da Lescovar... stiamo per tendergli un'imboscata.", "." },

@@ -4,6 +4,7 @@ WFJ.Data.add("gossip", {
   ["a2034f22e885b859"] = { "%s tira fuori una bottiglia piena di uno strano liquido verde e ne beve un gran sorso.", "." },
   ["a2040c5628cca5ab"] = { "Ah, senza dubbio un futuro guerriero! Immagino che tu partecipi alla Children's Week, vero? Scalda queste vecchie ossa sapere che stai dando l'esempio che altri di sicuro seguiranno.\n\nAccontenterò volentieri te e il ragazzino. Mmm... che consiglio dovrei dargli? Ascoltare gli spiriti, sì... e magari anche qualcosa sul mangiare tutte le verdure...", "." },
   ["a2076cc10c849d43"] = { "Quali sono le anomalie di cui parli?", "." },
+  ["a209236bd4908313"] = { "<Il cavallo da guerra {race} allunga il collo verso di te e ti fissa con due occhi lattiginosi che non battono mai ciglio.>", "." },
   ["a20c349fe0df7302"] = { "Di solito trovi fratello Wilhelm sul retro della fucina, a scambiarsi storie con Lyria. È sempre pronto a insegnare nuove abilità ai suoi compagni paladini.", "." },
   ["a212fc0ec15af5a2"] = { "Il Cult of the Damned è cresciuto molto in estensione. Quasi ogni città, dalle capitali ai piccoli villaggi e tuguri dell'⟦Horde=Orda⟧ come dell'⟦Alliance=Alleanza⟧, ha membri del Culto nascosti tra i suoi cittadini.\n\nNon fare quella faccia sorpresa. Il Culto indossa un'uniforme solo per riti e cerimonie. È del tutto possibile che tu ne abbia incontrato uno durante le tue avventure senza nemmeno saperlo.", "." },
   ["a21cf8cb52e6ab06"] = { "Hai idea di quanto tempo è che aspetto qui? E la cena dov'è? Tutto questo tempo passato e niente in cambio?", "." },

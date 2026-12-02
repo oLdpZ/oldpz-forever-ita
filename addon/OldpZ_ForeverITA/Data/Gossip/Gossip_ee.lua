@@ -46,5 +46,6 @@ WFJ.Data.add("gossip", {
   ["eeeb56bf63adc9b0"] = { "%s e le sue forze d'invasione compaiono in mezzo a un tumultuoso incendio nel nord-ovest di ⟦Silithus=Silitus⟧.", "." },
   ["eef4b8c115655150"] = { "Ma che...", "." },
   ["eefa55b4c7e65f03"] = { "Eseguo gli ordini del Capoguerra senza fare domande. Io sono l'⟦Horde=Orda⟧.", "." },
+  ["eefa851fa2473aa1"] = { "<Mentre ti avvicini a questo destriero empio, se ne sta fiero, con il lungo collo sollevato e il petto ampio che fa pensare a un antico cavallo da guerra. Le zampe dai muscoli atrofizzati battono con forza gli zoccoli incrinati sul pavimento della stalla.\n\nI resti sfilacciati della criniera ondeggiano appena nell'aria umida di Tirisfal. Le profonde orbite vuote sembrano trapassarti, come se potessero vedere la tua vera natura.\n\nCon un ultimo colpo di zoccolo il cavallo china la testa in una sorta d'inchino. Sembra che questo destriero sia colpito dalla tua risolutezza e che sarebbe fiero di portarti in sella come compagno.>", "." },
   ["eefff896ff6f1f54"] = { "Quindi è per questo che sei <venuto/venuta>? Per cercare di reclamare ciò che è la ragione dell'esistenza dell'Alba e della rovina della Crociata? Con le tue parole riapri vecchie ferite, comandante!", "." },
 })

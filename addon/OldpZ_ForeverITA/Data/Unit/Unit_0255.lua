@@ -3,7 +3,18 @@ local _, WFJ = ...
 WFJ.Data.add("unit", {
   [255560] = { "Guardiano Magram", nil, 0x3875e016, nil, ".m" },
   [255561] = { "Guardiano Gelkis", nil, 0xb6550d28, nil, ".m" },
+  [255829] = { nil, nil, 0x8f5a3ad0, nil, "em" },
+  [255849] = { "Magus Bolder'ok", nil, 0x53101b2d, nil, ".m" },
+  [255850] = { "Bruto Bolder'ok", nil, 0x944416e5, nil, ".m" },
+  [255851] = { "Zannapallida Adulto", nil, 0x3f84f1bf, nil, ".m" },
   [255890] = { "Buttafuori di Porto Polveraccesa", nil, 0x8f0ceacf, nil, ".m" },
   [255891] = { nil, nil, 0x33162236, nil, "em" },
+  [255894] = { "Locandiere Zizplink", nil, 0x3abaecf7, nil, ".m" },
+  [255895] = { nil, nil, 0x62122fc5, nil, "em" },
   [255897] = { "Friz Sfrigolascintilla", nil, 0x204695a1, nil, ".m" },
+  [255898] = { "⟦Murloc Oracle=Murloc Oracolo⟧", nil, 0x2b567b83, nil, ".m" },
+  [255899] = { "Murloc Solcamaree", nil, 0xe5b88365, nil, ".m" },
+  [255901] = { "⟦Sand Crawler=Crostaceo delle Sabbie⟧", nil, 0xf301a73d, nil, ".m" },
+  [255993] = { nil, nil, 0x9fe7ceb9, nil, "em" },
+  [255996] = { "Grunt di Rog'mar", nil, 0xbe523255, nil, ".m" },
 })

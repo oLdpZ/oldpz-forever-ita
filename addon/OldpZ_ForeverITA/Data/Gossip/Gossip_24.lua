@@ -5,6 +5,7 @@ WFJ.Data.add("gossip", {
   ["24014b63002477cd"] = { "BRUCIATE! Miserabili! BRUCIATE!", "." },
   ["2404c737894c223a"] = { "Cosa... cos'è questo? Potrebbe essere la risposta alle mie preghiere? Elune mi ha concesso un'arma, questa falce, per sconfiggere i demoni.", "." },
   ["2409e496d6c7208b"] = { "Le guardie di Theramore sono il miglior corpo di soldati dell'⟦Alliance=Alleanza⟧ di stanza a Kalimdor. È nostro dovere far rispettare le leggi dell'⟦Alliance=Alleanza⟧ anche così lontano da casa.", "." },
+  ["240e42d3e5d562e9"] = { "<Il cavallo da guerra raspa il terreno, e le fiamme empie attorno al suo zoccolo scheggiato guizzano a ogni movimento.>", "." },
   ["240f77ef48815fa9"] = { "Cerchi il corriere? È appena volato via come un uccellino.\n\nNon posso dargli torto, povero diavolo. Questi wendigo sono una brutta faccenda.", "." },
   ["24118e12d94ae6de"] = { "I conciatori abbastanza abili, per esempio, possono piazzare una tenda come questa dietro di me.", "." },
   ["2412598b3bc8f8d8"] = { "La tossina è pronta, {name}.", "." },

@@ -3,6 +3,9 @@ local _, WFJ = ...
 WFJ.Data.add("unit", {
   [270038] = { nil, nil, 0xb2fc98aa, nil, "em" },
   [270094] = { "Cuorditempesta", nil, 0xe7d3a256, nil, ".m" },
+  [270310] = { "Destriero di Farholde", nil, 0x9dbd4ba3, nil, ".m" },
   [270438] = { "⟦Deathstalker=Inseguitore della Morte⟧ Masoj", nil, 0xd7077bf2, nil, ".m" },
   [270582] = { nil, nil, 0x520499a6, nil, "em" },
+  [270664] = { "Sputaveleno Telatossica", nil, 0x473e5c43, nil, ".m" },
+  [270667] = { "Sacerdote di Farholde", nil, 0xa2bea504, nil, ".m" },
 })

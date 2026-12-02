@@ -20,6 +20,7 @@ WFJ.Data.add("gossip", {
   ["9843d68db9b899d1"] = { "Duke of Fathoms! Ho il tuo sigillo! Rispondi alla mia chiamata!", "." },
   ["9847dfe683b5db3d"] = { "Trovo che il fondale dell'oceano sia molto tranquillo.", "." },
   ["984eb1ce228d2cb6"] = { "Questo posto sarà la tua tomba.", "." },
+  ["9852bcef274a7019"] = { "<Avvicinandoti a questo destriero, vedi chiaramente che è coperto di cenere, e la fuliggine ha macchiato le sue ossa di un grigio bluastro. Su alcune parti del corpo si vedono segni di bruciature: probabilmente è stato in un incendio. Non è chiaro se sia stato il fuoco a togliergli la vita, ma non sembra temere le torce vicine.\n\nTiene le orecchie piegate all'indietro contro il teschio spoglio e allunga il collo per scrutarti. Batte i denti, mordendo il morso. Quando non indietreggi, sbuffa in segno di approvazione.\n\nSembra che tu abbia colpito questo destriero {race} con la tua determinazione, e ti porterebbe in sella come compagno e amico.>", "." },
   ["9853567326dfb92c"] = { "Dolore delizioso.", "." },
   ["985d7ccf33775f49"] = { "Questo mi risparmierà di sicuro un po' di lavoro.", "." },
   ["985e0f4ee0edf781"] = { "%s si abbevera alla sofferenza dei caduti.", "." },

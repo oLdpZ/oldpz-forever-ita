@@ -39,5 +39,6 @@
 {"id": "efdf33c2dfb4a506", "field": "text", "en": "Have you any idea what I go through to bring these incomparable valuables to sell?  Come see them all for yourself!", "hash": "efdf33c2dfb4a506", "src": "vmangos@13b49dc"}
 {"id": "efe3f67690132401", "field": "text", "en": "The master has fallen!  Avenge him, my brethren!", "hash": "efe3f67690132401", "src": "vmangos@13b49dc"}
 {"id": "eff29705150f030a", "field": "text", "en": "I see you misplaced that chapter you worked so hard to put together, $n. Well, you left it right here!", "hash": "eff29705150f030a", "src": "vmangos@13b49dc"}
+{"id": "eff2d33ef350fdcb", "field": "text", "en": "<The $R warhorse cocks its head to the side, and chomps at its bridle as it regards you.>", "hash": "eff2d33ef350fdcb", "src": "collector@1.60.1.71139", "npcs": [276793]}
 {"id": "eff770e6803dbb13", "field": "text", "en": "You have not yet earned the right to train with me. See Thund first, over by the table. Come back when he says you're ready!", "hash": "eff770e6803dbb13", "src": "vmangos@13b49dc"}
 {"id": "eff95d86ef770c34", "field": "text", "en": "So that's how Windsor died...", "hash": "eff95d86ef770c34", "src": "vmangos@13b49dc"}

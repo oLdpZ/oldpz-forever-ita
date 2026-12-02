@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["2a083fa20295af66"] = { "Mi addolora tanto che i treant siano stati corrotti. Vorrei poter fare di più per aiutarli.", "." },
+  ["2a1558218c9ace6f"] = { "Hai la faccia di chi ha visto un fantasma, mon. Eheheh.", "." },
   ["2a192cae2a48f5f0"] = { "Sì, starai bene, appena ti avremo scaldat<o/a>!", "." },
   ["2a20483171a8907c"] = { "Vorrei cambiare l'aspetto del mio equipaggiamento.", "." },
   ["2a231c2886453838"] = { "Ti do il benvenuto al Torvo Beone!", "." },

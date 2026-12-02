@@ -32,6 +32,7 @@ WFJ.Data.add("gossip", {
   ["d583b52c44a6f1d0"] = { "Che c'è? Non vedi che ho da fare?", "." },
   ["d584b29e5afa1efd"] = { "Le nostre antiche terre si trovano nel nordest dei Regni Orientali. Prendeva il nome da Lordain in persona, ed era un tempo un regno fiero e potente. La sua storia è ricca e offre molte lezioni a nobili e re rampanti. Uno dei suoi momenti determinanti fu l'aiuto alla fondazione dell'⟦Alliance=Alleanza⟧ che conosciamo oggi.\n\nPurtroppo la sua storia è anche oscura, e i suoi attuali abitanti ne profanano le terre giorno dopo giorno. C'è ancora molto di importante nelle rovine che ora si trovano sopra ⟦Undercity=Sepulcra⟧, ma è una follia tentare quel viaggio e aspettarsi di tornare ancora tra i vivi.", "." },
   ["d59bf460d552fa53"] = { "Vendo stoffa, e questo è il mio saluto predefinito.", "." },
+  ["d5ad7e0c0adcd9a9"] = { "<Allontanati dal cavallo scheletrico.>", "." },
   ["d5add6a068b92bf8"] = { "%s sfoglia le pagine del libro.", "." },
   ["d5afcac4eb0e4851"] = { "Gimlok! Gimlok! Vieni qui immediatamente!", "." },
   ["d5c1aec71b08bb3e"] = { "Quindi... cosa c'è dentro Uldum?", "." },
@@ -43,5 +44,4 @@ WFJ.Data.add("gossip", {
   ["d5f38e1c458df1e8"] = { "Accidenti... ogre. Mi erano usciti di mente questi buffoni. Non c'è un modo facile per aggirarli, quindi aspettati parecchi combattimenti. Occhi aperti!", "." },
   ["d5f395931b016b2e"] = { "⟦Zul'Farrak=Zul'farrak⟧, nel Deserto di Tanaris, è la casa dell'anziano Wildmane.", "." },
   ["d5fe54f76002facb"] = { "Unità esperte scendono in campo!", "." },
-  ["d5ff9a49b1fac63f"] = { "Bene, allora. Lasciami solo un momento, così lo intaglio nella forma giusta.", "." },
 })

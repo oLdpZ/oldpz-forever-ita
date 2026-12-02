@@ -18,7 +18,6 @@ WFJ.Data.add("gossip", {
   ["6c394d04a02937fe"] = { "La bestia è morta! Tutto bene a ⟦Darkshire=Borgoscuro⟧!", "." },
   ["6c435291354292e2"] = { "È vero, giovane {race}: noi e l'⟦Alliance=Alleanza⟧ abbiamo raccolto e preparato tutto ciò che ci servirà per l'imminente conflitto ad ⟦Ahn'Qiraj=Ahn'qiraj⟧. Proprio ora tutto questo viene spedito alla ⟦Cenarion Hold=Fortezza Cenariana⟧, e dovrebbe arrivare entro $2113w giorni. Quando tutto sarà a posto, qualcuno dovrà suonare il gong sullo Scarab Dais per aprire le porte e dare inizio alla guerra.", "." },
   ["6c4c6418dafc1636"] = { "Il nostro padrone ti vuole!", "." },
-  ["6c553a1f553285a1"] = { "E ora che c'è?", "." },
   ["6c5cf3ed922de201"] = { "Stolto impudente! Ti ucciderò con le mie mani!", "." },
   ["6c6080e15ecf5982"] = { "Salute, viandante, hai la mia eterna gratitudine per averci liberato da quelle orribili creature! Cominciavo a pensare di dovermi nascondere per sempre!", "." },
   ["6c6128e15a0d0edf"] = { "Grazie per gli elmi, {name}. Ridurranno davvero le nostre spese mediche...", "." },

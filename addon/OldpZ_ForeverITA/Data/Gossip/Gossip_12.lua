@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["12a57a982bf1f1bd"] = { "%s spara d'istinto alle bottiglie...", "." },
   ["12a912c59161c319"] = { "La fine si avvicina rapida! Arrendetevi a Eranikus e sarete risparmiati dalla sofferenza eterna!", "." },
   ["12af60e3a096907c"] = { "Quel bigotto schifoso ha finalmente avuto ciò che si meritava. Che liberazione!", "." },
+  ["12be16ef5841b3ee"] = { "Sarai stanc<o/a> dal viaggio. Riposa finché puoi.", "." },
   ["12bee1b0bfcbaca9"] = { "Finalmente arrivano i soccorsi...", "." },
   ["12e7911a31886398"] = { "Sia chiaro, <pivello/principessina>: non sono in vena di commenti che tu trovi carini o divertenti. Sono qui per assicurarmi che le ricerche dell'Arcidruido procedano come previsto, e ho l'ordine di eliminare tutti gli smidollati che non hanno la stoffa per servire nel mio amato ⟦Cenarion Circle=Circolo Cenariano⟧.", "." },
   ["12e9f5b954eca93a"] = { "Non mi stavi ascoltando? No, dubito fortemente che staremmo facendo questa conversazione se Kel'Thuzad avesse ricomposto il bastone. Kel'Thuzad custodisce la testa. I suoi servitori custodiscono quaranta schegge di Atiesh. L'ultimo pezzo, la base, è stato scoperto da Brann Barbabronzea. L'ultima volta è stato visto nel deserto di ⟦Silithus=Silitus⟧, senza dubbio intento a tenersi il più lontano possibile dagli implacabili cercatori che Kel'Thuzad ha sguinzagliato per il mondo.", "." },

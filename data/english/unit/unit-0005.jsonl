@@ -731,7 +731,7 @@
 {"id": 5680, "field": "name", "en": "Male Human Captive", "hash": "c98a44a59a79c39a", "src": "vmangos@4641790"}
 {"id": 5681, "field": "name", "en": "Female Human Captive", "hash": "d84d77dcb67c035b", "src": "vmangos@4641790"}
 {"id": 5682, "field": "name", "en": "Dalin Forgewright", "hash": "c39fd37bf74e3025", "src": "vmangos@4641790"}
-{"id": 5683, "field": "name", "en": "Comar Villard", "hash": "cf53c3ba3a84dd01", "src": "vmangos@4641790"}
+{"id": 5683, "field": "name", "en": "Corma Villard", "hash": "c413d46ae58ce573", "src": "collector@1.60.1.71139"}
 {"id": 5685, "field": "name", "en": "Captive Ghoul", "hash": "0468ee5f10e3681a", "src": "vmangos@4641790"}
 {"id": 5686, "field": "name", "en": "Captive Zombie", "hash": "6719fdb920dd958a", "src": "vmangos@4641790"}
 {"id": 5687, "field": "name", "en": "Captive Abomination", "hash": "b0e93beef6163c7d", "src": "vmangos@4641790"}
