@@ -51,7 +51,7 @@ WFJ.Data.add("spell", {
   [16101] = { "Infligge danni da fuoco a un nemico.", nil, 0x6c371710, nil, "um" },
   [16102] = { "Evoca una colonna di fuoco che brucia tutti i nemici in un'area bersaglio, infliggendo danni aggiuntivi ogni $N1 s per $D2.", "Danni da fuoco inflitti ogni $N1 s.", 0x54539376, 0xfd7a76cf, "uu" },
   [16104] = { "Stordisce i nemici in un cono frontale, impedendo loro di muoversi e attaccare per $D1.", "Stordito.", 0xe9ece159, 0x27f95286, "uu" },
-  [16120] = { "Aumenta del $N1% la probabilità di colpo critico di ⟦Lightning Bolt=Dardo Fulminante⟧ e ⟦Chain Lightning=Catena di Fulmini⟧.", nil, 0xbb4bf3e4, nil, "um" },
+  [16120] = { "Aumenta del $N1% la probabilità di colpo critico di ⟦Lightning Bolt=Dardo Fulminante⟧ e ⟦Chain Lightning=Catena di Fulmini⟧ e ne riduce del $N2% il costo in mana.", nil, 0xc3c7023a, nil, "um" },
   [16122] = { nil, "Furtivo.", nil, 0x150ed465, "mu" },
   [16128] = { "Infligge danni da natura a un nemico ogni $D1 e aumenta i danni fisici che subisce per $D2.", "Danni da natura inflitti ogni $N1 s.\nDanni fisici subiti aumentati.", 0x492d5d05, 0x44317424, "uu" },
   [16138] = { "Aumenta di $N1 i danni delle armi affilate per $N2 min.", nil, 0xb5b3435d, nil, "um" },

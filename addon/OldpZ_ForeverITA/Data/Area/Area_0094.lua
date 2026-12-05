@@ -4,6 +4,7 @@ WFJ.Data.add("area", {
   [94013] = { "Addomestica un Vuldren Alpha", 0xf68000a2, "." },
   [94436] = { "Parla con il guardiamorte Billmuth a Tyr's Watch.", 0x0b39a5af, "." },
   [94438] = { "Prendi il ⟦Symbol of Life=Simbolo della Vita⟧ e usalo per resuscitare il guardiamorte Falgan nella ⟦Venomweb Vale=Valle Tela Venefica⟧.", 0x1b676ced, "." },
+  [94556] = { "Aiuta Jom-jom a raggiungere Bolder'ok", 0x4a78b0b5, "." },
   [94568] = { "Osserva la conversazione", 0xc57efd0a, "." },
   [94792] = { "Addomestica un ⟦Rockhide Boar=Cinghiale Scagliadura⟧", 0xace1ef75, "." },
   [94863] = { "Addomestica un ⟦Gray Forest Wolf=Lupo della Foresta Grigio⟧", 0xd616abc6, "." },

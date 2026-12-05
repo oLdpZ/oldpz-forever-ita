@@ -8,7 +8,7 @@ WFJ.Data.add("spell", {
   [1315213] = { "Crea una Scarlet Hearthstone.", nil, 0x27ea7a0d, nil, "um" },
   [1315217] = { "Infonde nel bersaglio la gioia della festività.", nil, 0x0d3345d6, nil, "um" },
   [1315218] = { "Infonde nel bersaglio la gioia della festività.", nil, 0x0d3345d6, nil, "um" },
-  [1315237] = { "Esala marciume putrido e decomposizione, infliggendo $N1 danni da natura a tutti i giocatori entro $N2 m.", nil, 0x8a69f23d, nil, "um" },
+  [1315237] = { "Esala marciume putrido e decomposizione, infliggendo $N1 danni da natura a tutti i giocatori entro $N2 m.\n\nDanni da natura subiti aumentati del $N3%.", "Danni da natura subiti aumentati del $N1%.", 0x312f89a7, 0xd1873f36, "uu" },
   [1315267] = { "Clicca col pulsante destro per evocare e congedare il tuo Tallstrider Hatchling.", nil, 0x097b71e8, nil, "um" },
   [1315286] = { nil, "Stordito. Danni da fuoco subiti aumentati del $N1%.", nil, 0xec527bc0, "mu" },
   [1315307] = { "Evoca un Mist-Forgotten Horror in un punto casuale.", nil, 0xf0755ac2, nil, "um" },

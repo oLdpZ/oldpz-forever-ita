@@ -8,7 +8,7 @@ WFJ.Data.add("spell", {
   [1317040] = { "Aumenta la Forza di $N1.", "Forza aumentata di $N1.", 0x58a414be, 0x90d8a2f8, "uu" },
   [1317170] = { "Evoca un elementale del fuoco che ti aiuta in battaglia per $D1.", nil, 0x609f10d2, nil, "um" },
   [1317256] = { "Verrà aggiunto in un aggiornamento futuro.", nil, 0xd09c1e2a, nil, "um" },
-  [1317257] = { "Un potente calcio che infligge il $N1% dei danni dell'arma da mischia e aumenta la velocità di movimento del $N2% per $D1.", "Velocità di movimento aumentata del $N1%.", 0xfe94c845, 0xd64d68fa, "uu" },
+  [1317257] = { "Un potente calcio che infligge il $N1% dei danni dell'arma da mischia e aumenta la velocità di movimento del $N2% per $D1. Questo calcio condivide il tempo di recupero con ⟦Aimed Shot=Tiro Mirato⟧ e Tiro Multiplo.", "Velocità di movimento aumentata del $N1%.", 0xd7e0586e, 0xd64d68fa, "uu" },
   [1317268] = { "Infligge $N1 danni da sacro ai bersagli in un raggio di $N2 m. A volte può ritorcersi contro e infondere nei bersagli il potere della Luce.", nil, 0x86b6f8d3, nil, "um" },
   [1317269] = { "Benedice la granata con la Luce.", nil, 0xbc391109, nil, "um" },
   [1317272] = { "Pervade il bersaglio di spirito sacro per $D1, conferendo a ogni attacco in mischia danni da sacro aggiuntivi.", "Gli attacchi in mischia infliggono danni da sacro aggiuntivi.", 0x2c0902e9, 0xbd1ddfae, "uu" },

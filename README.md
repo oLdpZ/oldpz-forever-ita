@@ -21,7 +21,7 @@ Funziona solo con **World of Warcraft: Forever**. Non è per WoW Classic né per
 | Pagine di libri | 927 |
 | Pagine di lettere | 208 |
 | Tooltip degli oggetti | 10.603 |
-| Tooltip delle abilità | 20.027 |
+| Tooltip delle abilità | 20.036 |
 | Testi dell'interfaccia | 15.301 |
 
 - **Missioni** dei livelli 1–20: titolo, obiettivi, descrizione, testo di avanzamento e di completamento, nella

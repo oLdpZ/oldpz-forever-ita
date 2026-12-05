@@ -6,4 +6,11 @@ WFJ.Data.add("spell", {
   [1334284] = { "Infligge danni normali più $N1 a un nemico e ai suoi alleati più vicini, colpendo fino a $N2 bersagli.", nil, 0xb36a844f, nil, "um" },
   [1334295] = { "Aumenta la velocità d'attacco dell'incantatore del $N1% e i danni fisici che infligge di $N2 per $D1.", "Danni fisici inflitti aumentati di $N1.\nVelocità d'attacco aumentata del $N2%.", 0x1d3f8a49, 0xbc6c8e1d, "uu" },
   [1334297] = { "Aumenta del $N1% i danni fisici inflitti dall'incantatore e del $N2% la sua armatura per $D1.", "Danni fisici inflitti aumentati del $N1%.\nArmatura aumentata del $N2%.", 0xe8bc8bd5, 0xc9b08b16, "uu" },
+  [1334648] = { "Colpisce il terreno, infliggendo $N1 danni ai nemici vicini.", nil, 0x5f3f516b, nil, "um" },
+  [1334649] = { "Infligge danni normali più $N1 a un nemico e lo respinge.", nil, 0xcfea6646, nil, "um" },
+  [1334651] = { "Infligge $N1 danni da gelo ai nemici vicini.", nil, 0xda96ca74, nil, "um" },
+  [1334652] = { "Invoca la magia sacra per curare i membri del gruppo vicini.", nil, 0x8cfd0247, nil, "um" },
+  [1334681] = { nil, "Fissato su un bersaglio.", nil, 0x62b071f2, "mu" },
+  [1334683] = { "Infligge $N1 danni da gelo ogni $D1.", "Infligge $N1 danni da gelo ogni $D1 ai nemici entro $N3 m.", 0x336ed0ea, 0xe58189f4, "uu" },
+  [1334689] = { "Infligge $N1 danni a un nemico ogni $D1 per $D2.", "$N1 danni inflitti ogni $D1.", 0x02f9cbe1, 0x2613e2e6, "uu" },
 })

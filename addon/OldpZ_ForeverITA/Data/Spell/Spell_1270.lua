@@ -29,7 +29,7 @@ WFJ.Data.add("spell", {
   [1270651] = { "Infligge $N1 danni da ombra a un nemico, poi altri $N2 danni da ombra ogni $D1.\nAlla scadenza, infligge $N4 danni da ombra ai giocatori entro $N5 m.", "$N1 danni da ombra inflitti ogni $D1.\nAllo scadere, infligge $N3 danni da ombra ai giocatori entro $N4 m.", 0xfed2bc97, 0x758e5a5c, "uu" },
   [1270781] = { "Aumenta di $N1 lo Spirito dei membri del gruppo vicini.", nil, 0x51ab01bf, nil, "um" },
   [1270802] = { "Carica un nemico, respingendolo indietro e infliggendo danni normali e $N1 danni aggiuntivi.", nil, 0xa2823b6b, nil, "um" },
-  [1270810] = { "Il potere del ⟦Emerald Dream=Sogno di Smeraldo⟧ trasuda da Nythus, aumentando del $N1% la rigenerazione del mana di tutti i giocatori, ma aumentando del $N2% tutti i danni che subiscono.\n\nAumenta anche la celerità del $N3%.", "Rigenerazione del mana aumentata del $N1%.\n\nTutti i danni subiti aumentati del $N2%.\n\nCelerità aumentata del $N3%.", 0xb4854124, 0x606ab3ac, "uu" },
+  [1270810] = { "Il potere del ⟦Emerald Dream=Sogno di Smeraldo⟧ trasuda da Nythus, aumentando del $N1% la rigenerazione del mana di tutti i giocatori.\n\nAumenta anche la celerità del $N2%.", "Rigenerazione del mana aumentata del $N1%.\n\nCelerità aumentata del $N2%.", 0xaee95c66, 0x50ede3a0, "uu" },
   [1270811] = { "Urla contro un nemico, paralizzandolo dal terrore per $D1 e costringendo tutti gli altri nemici vicini a fuggire impauriti.", "Intimorito.", 0x3743a9ab, 0x441534cf, "uu" },
   [1270825] = { "Infligge $N1 danni fisici al bersaglio attuale e applica un'aura che ne riduce l'Armatura del $N2%.", "Armatura ridotta del $N1%.", 0x96002d91, 0x7bc85918, "uu" },
   [1270830] = { "Infligge $N1 danni da arcano ai nemici entro $N2 m.", nil, 0xe74172a1, nil, "um" },
