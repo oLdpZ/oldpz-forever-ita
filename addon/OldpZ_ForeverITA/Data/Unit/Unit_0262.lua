@@ -2,7 +2,11 @@
 local _, WFJ = ...
 WFJ.Data.add("unit", {
   [262397] = { "Schermagliatore Squamasalsa", nil, 0x3ffa4dfd, nil, ".m" },
+  [262399] = { "Gelinda Lucerame", nil, 0xfeeeaafd, nil, ".m" },
+  [262473] = { "Cucciolo Scagliacenere", nil, 0x76f1f24f, nil, ".m" },
+  [262477] = { "Guerriero Scagliacenere", nil, 0x854d33e4, nil, ".m" },
   [262492] = { "Rimblat Spacca Terra", nil, 0x4713e6bb, nil, ".m" },
   [262502] = { nil, nil, 0x0b1d7389, nil, "em" },
   [262504] = { "Sciamano del Circolo della Terra", nil, 0x717df848, nil, ".m" },
+  [262560] = { "Hana Zoccolo Leggero", nil, 0x376e2f50, nil, ".m" },
 })

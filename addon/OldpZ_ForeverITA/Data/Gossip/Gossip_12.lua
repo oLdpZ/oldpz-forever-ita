@@ -8,6 +8,7 @@ WFJ.Data.add("gossip", {
   ["120fab1d77a0c4ad"] = { "Non posso aiutarti con l'addestramento. Dovresti cercarti un istruttore di {class}.", "." },
   ["1210412a5071952d"] = { "Ah sì? Forse dovresti dirmi cos'è che ti turba.", "." },
   ["12130d9bcefb3417"] = { "Ho raggiunto la maestria nella sartoria, Omarion.", "." },
+  ["1218b9402e18372c"] = { "Per rinnovare la tua tessera di iscrizione dovrai pagare la quota di rinnovo di due monete d'oro.", "." },
   ["122c0bf9dc67c1ac"] = { "%s mette le spore nei suoi strumenti alchemici...", "." },
   ["123965b9a398c5a2"] = { "Supporto aereo in arrivo a Dun Baldar! Piccatonante, inchinatevi!", "." },
   ["1242fac319dda672"] = { "Il nostro capitano ci salverà!", "." },

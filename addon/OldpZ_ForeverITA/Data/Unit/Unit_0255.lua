@@ -3,6 +3,10 @@ local _, WFJ = ...
 WFJ.Data.add("unit", {
   [255560] = { "Guardiano Magram", nil, 0x3875e016, nil, ".m" },
   [255561] = { "Guardiano Gelkis", nil, 0xb6550d28, nil, ".m" },
+  [255769] = { "⟦Redridge Brute=Bruto di Crestarossa⟧", nil, 0x8ed0c6f0, nil, ".m" },
+  [255770] = { "⟦Redridge Mystic=Mistico di Crestarossa⟧", nil, 0x5e20718d, nil, ".m" },
+  [255772] = { "Bracconiere di ⟦Redridge=Crestarossa⟧", nil, 0xfe60bd16, nil, ".m" },
+  [255774] = { "Esploratore di ⟦Redridge=Crestarossa⟧", nil, 0xb735c49d, nil, ".m" },
   [255829] = { nil, nil, 0x8f5a3ad0, nil, "em" },
   [255849] = { "Magus Bolder'ok", nil, 0x53101b2d, nil, ".m" },
   [255850] = { "Bruto Bolder'ok", nil, 0x944416e5, nil, ".m" },

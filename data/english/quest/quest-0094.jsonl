@@ -569,6 +569,7 @@
 {"id": 94483, "field": "title", "en": "Show Them How It's Done", "hash": "72239897139f149d", "src": "wdb@1.60.1.71037"}
 {"id": 94483, "field": "objectives", "en": "Slay $1oa Farholde Priests and $2oa Farholde Scouts south of the river.", "hash": "e5c04a723140a0ed", "src": "wdb@1.60.1.71037"}
 {"id": 94483, "field": "description", "en": "Our scouts have reported training camps by the river to the south. If I'd received word sooner, it would have saved us both the hassle of locating and removing the human filth in a timely manner.\r\n\r\nContinue your efforts, $n. Holding back the humans to their precious little keep will buy us time to focus on other matters at hand.\r\n\r\nBe swift about it.", "hash": "40c9b91d15c38f46", "src": "wdb@1.60.1.71037"}
+{"id": 94483, "field": "completion", "en": "Swift work. Now let's continue our momentum elsewhere.", "hash": "8eeef38a3cb2247e", "src": "collector@1.60.1.71139"}
 {"id": 94484, "field": "title", "en": "Unnerving Silence", "hash": "a432cf897ff2bc12", "src": "wdb@1.60.1.70450"}
 {"id": 94484, "field": "objectives", "en": "Find and speak with Elegael Thornpaw in the northeastern part of Shadowgale Forest.", "hash": "abfdd6fd9c09ba6a", "src": "wdb@1.60.1.70450"}
 {"id": 94484, "field": "description", "en": "A moment if you will, $n. Are you headed towards Shadowgale Forest? There is a druid conclave there in a cave to the northeast. I have been waiting on word from them but their correspondence is long overdue.\r\n\r\nWith Ban'aethall in ruins and all the unrest lately I worry something dire may have happened. Please, if you are able, go seek out Elegael Thornpaw and put my mind at ease.", "hash": "39195fc1aaa86e48", "src": "wdb@1.60.1.70450"}
@@ -642,6 +643,7 @@
 {"id": 94532, "field": "title", "en": "Gnoll Infestation", "hash": "7897905803e6044c", "src": "wdb@1.60.1.71037"}
 {"id": 94532, "field": "objectives", "en": "Kill $1oa Redridge Mystics, $2oa Redridge Trappers, and $3oa Redridge Brutes for Neza Bloodsnout at Rog'mar.", "hash": "2b863ed0a9d8eccb", "src": "wdb@1.60.1.71037"}
 {"id": 94532, "field": "description", "en": "Though the gnoll presence has dwindled with the Twilight's encroachment, the threat remains.\r\n\r\nThe hills to the southwest are infested with their kind, disrupting trades and travelers alike.\r\n\r\nClear a path for our allies by removing the threat.", "hash": "a9524f5202c17e62", "src": "wdb@1.60.1.71037"}
+{"id": 94532, "field": "completion", "en": "The scent of gnolls is not one that washes away easily.", "hash": "46c17858d2e3685c", "src": "collector@1.60.1.71309"}
 {"id": 94533, "field": "title", "en": "Snargl's Snout", "hash": "1db03201af992dda", "src": "wdb@1.60.1.71037"}
 {"id": 94533, "field": "objectives", "en": "Locate Snargl in the Bristle Hills, kill him, and retrieve his snout for Neza Bloodsnout.", "hash": "c19787c4f04c9724", "src": "wdb@1.60.1.71037"}
 {"id": 94533, "field": "description", "en": "Among the cackling inhabitants of the Bristle Hills southwest of here is an elder gnoll by the name of Snargl. The sounds emanating from this particular gnoll are quite unpleasant. Their presence inspires those around, creating a problem for allies and scouts who enter the area.\r\n\r\nA trophy as a memento of our having dealt with this most unpleasant gnoll fiend would fit nicely with my collection.\r\n\r\nBe swift about it, $n.", "hash": "c5d4b4fd2ced1a59", "src": "wdb@1.60.1.71037"}
@@ -649,6 +651,7 @@
 {"id": 94535, "field": "objectives", "en": "Gather $1oa Stolen Ore from gnolls in the Bristle Hills for Kreza Darkthorn.", "hash": "a3734aa39675f573", "src": "wdb@1.60.1.71037"}
 {"id": 94535, "field": "description", "en": "Our allies mining ore from the hills to the south reported several attacks by gnolls in the area.\r\n\r\nTravel south, locate their camps and retrieve the stolen ore. Take it from their dead bodies if need be.", "hash": "c3dd4653737e9dd0", "src": "wdb@1.60.1.71037"}
 {"id": 94535, "field": "progress", "en": "Have you located the stolen ore?", "hash": "ff0193340be9f0ed", "src": "collector@1.60.1.71139"}
+{"id": 94535, "field": "completion", "en": "You've done well, $N. The scorching heat from our flame will remove any markings or scent that remains.", "hash": "8644a1f01202ea76", "src": "collector@1.60.1.71309"}
 {"id": 94556, "field": "title", "en": "Jom-jom's Escape", "hash": "f917ebae5c3d3593", "src": "wdb@1.60.1.71037"}
 {"id": 94556, "field": "objectives", "en": "Escort Jom-jom to Clugfist at Bolder'ok.", "hash": "cfe79ec494127dbc", "src": "wdb@1.60.1.71037"}
 {"id": 94556, "field": "description", "en": "Jom-jom came looking for friend. Now Jom-jom want to go home.", "hash": "b0b56e2e1762609b", "src": "wdb@1.60.1.71037"}

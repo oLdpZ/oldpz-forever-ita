@@ -1,6 +1,12 @@
+{"id": 260023, "field": "name", "en": "Farholde Ambusher", "hash": "4efaea2789388a89", "src": "collector@1.60.1.71309"}
+{"id": 260211, "field": "name", "en": "Scoutmaster Vargas", "hash": "09c2bb0b2adc3a66", "src": "collector@1.60.1.71309"}
+{"id": 260225, "field": "name", "en": "Bloodsnout", "hash": "501b820e1a2b2045", "src": "collector@1.60.1.71309"}
 {"id": 260231, "field": "name", "en": "Argo Brinewhistle", "hash": "120e47aa2328c953", "src": "collector@1.60.1.71139"}
 {"id": 260235, "field": "name", "en": "Trapclaw", "hash": "b15372166b419eb4", "src": "collector@1.60.1.71139"}
 {"id": 260343, "field": "name", "en": "Maka", "hash": "0a6af52a0963662c", "src": "collector@1.60.1.71139"}
+{"id": 260359, "field": "name", "en": "Sadi", "hash": "0b38c33f59d23f3a", "src": "collector@1.60.1.71139"}
+{"id": 260390, "field": "name", "en": "Captain Bentcoin", "hash": "039fac2bb7574f84", "src": "collector@1.60.1.71309"}
+{"id": 260391, "field": "name", "en": "Captain Haynes", "hash": "20daad9d6d8d633e", "src": "collector@1.60.1.71309"}
 {"id": 260405, "field": "name", "en": "Wharfmaster Steamfizzle", "hash": "6dcdf2f7581785ba", "src": "collector@1.60.1.71139"}
 {"id": 260487, "field": "name", "en": "Gritta Chumwater", "hash": "c072294c80ef9113", "src": "collector@1.60.1.71139"}
 {"id": 260525, "field": "name", "en": "Tallow Sparksocket", "hash": "baf25aff76d028e3", "src": "collector@1.60.1.71139"}
@@ -16,6 +22,9 @@
 {"id": 260570, "field": "name", "en": "Stitch Pinwizzle", "hash": "eb43d9a2cac67ae2", "src": "collector@1.60.1.71139"}
 {"id": 260803, "field": "name", "en": "Highland Spider", "hash": "b19636035d6a0cfb", "src": "collector@1.60.1.71037"}
 {"id": 260809, "field": "name", "en": "Highland Tortoise", "hash": "43015d3919d68597", "src": "collector@1.60.1.71037"}
+{"id": 260863, "field": "name", "en": "Sentry Rivers", "hash": "d5dd0a1efcbe8dbd", "src": "collector@1.60.1.71309"}
+{"id": 260864, "field": "name", "en": "Sentry Tillman", "hash": "2ae73d40f6a6d8c3", "src": "collector@1.60.1.71309"}
 {"id": 260968, "field": "name", "en": "Twilight Mauler", "hash": "3196985b78a3bc8c", "src": "collector@1.60.1.71139"}
 {"id": 260969, "field": "name", "en": "Twilight Instigator", "hash": "ab251e942107bba9", "src": "collector@1.60.1.71139"}
 {"id": 260973, "field": "name", "en": "Klunk", "hash": "331c030ac712f64e", "src": "collector@1.60.1.71139"}
+{"id": 260993, "field": "name", "en": "Crag'rog", "hash": "1cc5c362bc7fe11e", "src": "collector@1.60.1.71139"}

@@ -4,9 +4,11 @@
 {"id": 259052, "field": "name", "en": "Rog'mar Poacher", "hash": "3b3ddf7581ac6f74", "src": "collector@1.60.1.71139"}
 {"id": 259054, "field": "name", "en": "Wildplains Patriarch", "hash": "365ad7e876e88ee6", "src": "collector@1.60.1.71139"}
 {"id": 259055, "field": "name", "en": "Wildplains Huntress", "hash": "84bb69b3d7913702", "src": "collector@1.60.1.71139"}
+{"id": 259056, "field": "name", "en": "Komuk", "hash": "3380d7284f89938c", "src": "collector@1.60.1.71309"}
 {"id": 259118, "field": "name", "en": "Muln Earthfury", "hash": "ebe5930294361362", "src": "collector@1.60.1.71037"}
 {"id": 259119, "field": "name", "en": "Alaana Stormwalker", "hash": "2b95d766e9d4cfbf", "src": "collector@1.60.1.71037"}
 {"id": 259190, "field": "name", "en": "Ephram Barbaro", "hash": "5cf3c894b1f02236", "src": "collector@1.60.1.70862"}
+{"id": 259254, "field": "name", "en": "Lost Horse", "hash": "62f01a82f18772d1", "src": "collector@1.60.1.71139"}
 {"id": 259269, "field": "name", "en": "High Plains Buzzard", "hash": "6986ff2ff144175f", "src": "collector@1.60.1.71139"}
 {"id": 259377, "field": "name", "en": "Injured Deathguard", "hash": "697fbb46c503a258", "src": "collector@1.60.1.70938"}
 {"id": 259611, "field": "name", "en": "Deathguard Baldren", "hash": "127a41e1f24ee5e7", "src": "collector@1.60.1.70862"}

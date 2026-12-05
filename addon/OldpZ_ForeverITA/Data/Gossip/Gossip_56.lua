@@ -5,6 +5,7 @@ WFJ.Data.add("gossip", {
   ["56187bc4b34aa6e2"] = { "Voglio catturare Gahz'ranka! Dimmi come!", "." },
   ["5619c460247399ab"] = { "Ah, aspettavo una vera sfida!", "." },
   ["562919dc972efd2c"] = { "%s costringe l'uomo stremato a ingoiare il liquido.", "." },
+  ["562d815bb9c4bd13"] = { "Taz'dingo! Sei proprio un<o/a> cacciat<ore/rice> abile se hai preso il vecchio Fauciaspettro.", "." },
   ["563bc10a4ae8b706"] = { "Libertà!", "." },
   ["563e6e73ea3ade14"] = { "Eccomi! E la ⟦Irondeep Mine=Miniera di Ferrofondo⟧ è... MIA!", "." },
   ["5642b57d7dcb0eda"] = { "Oh, da qui vedo Liladris... Dille che sono qui, va bene?", "." },

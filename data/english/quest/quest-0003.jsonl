@@ -824,6 +824,7 @@
 {"id": 3643, "field": "progress", "en": "Once I receive your crafted engineering items for my review, I will hand you a genuine Gnome Engineer Membership Card! So long as the card is valid, you will have unlimited access to any gnome engineer trainer anywhere in the world.", "hash": "6d0fae99f330c4c7", "src": "vmangos@13b49dc"}
 {"id": 3643, "field": "completion", "en": "Here is your first Gnome Engineer Membership Card!$B$BThis card has its dues paid for in advance for fourteen days; all cards expire after two weeks of activity. When it does, pay your next set of dues to any gnome engineer trainer in order to get another card; without the card, your membership will temporarily lapse and you cannot access new schemata.$B$BThis never affects what you already know; once a gnome engineer, always a gnome engineer.", "hash": "d8998a1950ebcfd5", "src": "vmangos@13b49dc"}
 {"id": 3644, "field": "title", "en": "Membership Card Renewal", "hash": "54342b05313f73c0", "src": "wdb@1.60.1.71037"}
+{"id": 3644, "field": "progress", "en": "In order to renew your membership card, you will need to pay the renewal fee of two gold pieces.", "hash": "1218b9402e18372c", "src": "collector@1.60.1.71139"}
 {"id": 3645, "field": "title", "en": "Membership Card Renewal", "hash": "54342b05313f73c0", "src": "wdb@1.60.1.71037"}
 {"id": 3646, "field": "title", "en": "Membership Card Renewal", "hash": "54342b05313f73c0", "src": "wdb@1.60.1.71037"}
 {"id": 3647, "field": "title", "en": "Membership Card Renewal", "hash": "54342b05313f73c0", "src": "wdb@1.60.1.71037"}

@@ -3,8 +3,13 @@
 {"id": 257059, "field": "name", "en": "Chub'chob", "hash": "4120018245c1fe63", "src": "collector@1.60.1.71139"}
 {"id": 257079, "field": "name", "en": "Cavalry Scout Alturin", "hash": "3bb741a799c36c05", "src": "collector@1.60.1.71139"}
 {"id": 257080, "field": "name", "en": "Cavalry Guard", "hash": "5df4f61096319ed7", "src": "collector@1.60.1.71139"}
+{"id": 257292, "field": "name", "en": "Brakkit", "hash": "4c20878d9a3ee200", "src": "collector@1.60.1.71139"}
+{"id": 257294, "field": "name", "en": "Lizi Pinchwhistle", "hash": "bcea175f2e519cfc", "src": "collector@1.60.1.71309"}
 {"id": 257551, "field": "name", "en": "Valreaa Valewind", "hash": "3a1c51c8a7bf5f04", "src": "collector@1.60.1.70205"}
 {"id": 257554, "field": "name", "en": "Halaan Hawk-Eye", "hash": "b61ebf1d601cb3ac", "src": "collector@1.60.1.70205"}
+{"id": 257861, "field": "name", "en": "Admiral Lamora", "hash": "7f2fde5cf5e7af2d", "src": "collector@1.60.1.71309"}
 {"id": 257901, "field": "name", "en": "Eastsea Buccaneer", "hash": "0d44c347eceaa123", "src": "collector@1.60.1.71139"}
 {"id": 257910, "field": "name", "en": "Eastsea Musketeer", "hash": "d187fab3a203e661", "src": "collector@1.60.1.71139"}
+{"id": 257915, "field": "name", "en": "Eastsea Raider", "hash": "597cb82daeb10963", "src": "collector@1.60.1.71309"}
+{"id": 257916, "field": "name", "en": "Eastsea Bombardier", "hash": "4b7e72306c3a2cec", "src": "collector@1.60.1.71309"}
 {"id": 257926, "field": "name", "en": "Farholde Scout", "hash": "9b78caf237ee7566", "src": "collector@1.60.1.71139"}

@@ -25,6 +25,7 @@
 {"id": 276188, "field": "name", "en": "Eluvi'ana", "hash": "81e4c1c3848252ba", "src": "db2@1.60.1.71139"}
 {"id": 276188, "field": "description", "en": "The Night Dancer.", "hash": "10f928852ff323dc", "src": "db2@1.60.1.71139"}
 {"id": 276199, "field": "name", "en": "Haughty Fellow's Monocle", "hash": "62f07043306cb716", "src": "db2@1.60.1.71139"}
+{"id": 276199, "field": "description", "en": "Use: Add this appearance to your Account collection.", "hash": "e0037bc6426a5db2", "src": "collector@1.60.1.71139"}
 {"id": 276200, "field": "name", "en": "Crawler's Clackers", "hash": "d0109d0fe6354930", "src": "db2@1.60.1.71139"}
 {"id": 276201, "field": "name", "en": "Misplaced Pantaloons", "hash": "b9f05cc75493a2ed", "src": "db2@1.60.1.71139"}
 {"id": 276202, "field": "name", "en": "Disengagement Ring", "hash": "a24cde430a0c6361", "src": "db2@1.60.1.71139"}

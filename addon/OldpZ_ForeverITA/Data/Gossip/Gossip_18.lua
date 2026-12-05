@@ -20,7 +20,6 @@ WFJ.Data.add("gossip", {
   ["18490e97868b7520"] = { "C'è chi può insegnarti l'Erbalismo nella grande casa di ⟦Thunder Bluff=Picco del Tuono⟧, lontano a nord. Per arrivarci segui la strada che esce dal villaggio e, ai piedi del picco, prendi l'ascensore fino in cima all'altura. Lassù ci sono molti Guardiani del Picco che sapranno indicarti la strada.", "." },
   ["1850cdbc59808e13"] = { "Eccellente... a quanto pare gli insetti impiccioni sono arrivati giusto in tempo per sfamare la mia legione. Benvenuti, mortali!", "." },
   ["1854f1fa6ece625d"] = { "Athrikus Narassin è uno stregone antico e potente. Forse dovremmo aspettare l'aiuto di Delgren, ma evidentemente aveva molta fiducia in te, per mandarti da sol<o/a>.", "." },
-  ["185979130a28e4bf"] = { "Hai fatto un buon lavoro. Come promesso, ecco la tua ricompensa.", "." },
   ["185b0da5fc262897"] = { "La mia morte non significa nulla.... la Luce... prevarrà!", "." },
   ["185b6b435893f088"] = { "Sei tu, mio caro Tobias???", "." },
   ["1864902635b24b32"] = { "I fili della VITA sono stati recisi! I Sognatori devono essere vendicati!", "." },

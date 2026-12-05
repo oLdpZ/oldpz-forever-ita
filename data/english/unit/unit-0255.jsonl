@@ -1,5 +1,9 @@
 {"id": 255560, "field": "name", "en": "Magram Guardian", "hash": "3875e016e92aaa34", "src": "collector@1.60.1.71037"}
 {"id": 255561, "field": "name", "en": "Gelkis Guardian", "hash": "b6550d28b6b9c59e", "src": "collector@1.60.1.71037"}
+{"id": 255769, "field": "name", "en": "Redridge Brute", "hash": "8ed0c6f05dc89d96", "src": "collector@1.60.1.71309"}
+{"id": 255770, "field": "name", "en": "Redridge Mystic", "hash": "5e20718d36ecd43f", "src": "collector@1.60.1.71309"}
+{"id": 255772, "field": "name", "en": "Redridge Trapper", "hash": "fe60bd1649e26220", "src": "collector@1.60.1.71309"}
+{"id": 255774, "field": "name", "en": "Redridge Scout", "hash": "b735c49dca72517f", "src": "collector@1.60.1.71309"}
 {"id": 255829, "field": "name", "en": "Clugfist", "hash": "8f5a3ad0c294d75c", "src": "collector@1.60.1.71139"}
 {"id": 255849, "field": "name", "en": "Bolder'ok Magus", "hash": "53101b2d839dd038", "src": "collector@1.60.1.71139"}
 {"id": 255850, "field": "name", "en": "Bolder'ok Brute", "hash": "944416e58b051f38", "src": "collector@1.60.1.71139"}
