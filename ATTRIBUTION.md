@@ -36,12 +36,40 @@ cache, the Classic Era quest cache, wago.tools DB2 exports (`ItemSparse`, `Spell
 - the Japanese WoW Forever project this repository descends from (a pinned clone, see
   `pipeline/upstream-source.txt`): quest, gossip, objective and book English that our own scans
   lacked; never its Japanese text.
+- the same project's voice speakers table (`data/voice/speakers.jsonl` and `profiles.jsonl` at commit
+  `00ed4ac`, rows with the source `wow-forever-japanese@00ed4ac`): which NPC says a quest line, and the race and
+  gender of the NPCs the VMaNGOS database lacks. Its speakers come in part from its own Collector sends and in
+  part from DonData (https://github.com/WoW-Forever-Addons/dondata, at commit `3bc0509`): `Data/ATT_Quests.lua`,
+  derived from AllTheThings' Forever database (https://github.com/ATTWoWAddon/AllTheThings), under the MIT
+  License (below), and `Data/Extra_Quests.lua`, DonData's own, under GPL-3.0. Only quest ids and creature ids
+  were taken; no text and no code of those files is part of this repository or the addon.
 
 ## pfQuest license
 
 > MIT License
 >
 > Copyright (c) 2017-2021 Eric Mauser (Shagu)
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+> associated documentation files (the "Software"), to deal in the Software without restriction, including
+> without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+> following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or substantial
+> portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+> LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+> EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+> AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+> OR OTHER DEALINGS IN THE SOFTWARE.
+
+## AllTheThings license
+
+> MIT License
+>
+> Copyright (c) 2026 AllTheThings WoW Addon
 >
 > Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
 > associated documentation files (the "Software"), to deal in the Software without restriction, including
