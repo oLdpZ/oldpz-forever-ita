@@ -4,7 +4,7 @@
 # band goes to the first, over the last to the last. The bands follow each other without gap or overlap.
 #
 # Each pack is the folder OldpZ_ForeverITA_Voce_<suffix> (letters, digits and `_`: the addon refuses a `-`),
-# titled "oLd_pZ Forever - Voci italiane (<title>)", refused over 420 MB. Sized on scope `tutto` (17,362
+# titled "oLd_pZ Forever - Voci italiane (<title>)", refused over 450 MB. Sized on scope `tutto` (17,362
 # files, about 1.25 GB at 290 bytes per character of transcript) for each to stay under about 330 MB.
 # Moving a band boundary moves lines between two packs: both are released again.
 # `prefixes` sends every key that starts so to that pack first: `s-` (an NPC's line in chat) and `g-` (a

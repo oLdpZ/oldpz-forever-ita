@@ -796,6 +796,7 @@ id	min	lvl	fonte
 837	6	10	pfquest@7786596
 838	55	55	pfquest@7786596
 840	10	12	pfquest@7786596
+841		46	wow-forever-japanese@00ed4ac
 842	10	12	pfquest@7786596
 843	17	23	pfquest@7786596
 844	10	12	pfquest@7786596
@@ -1073,6 +1074,7 @@ id	min	lvl	fonte
 1124	54	55	pfquest@7786596
 1125	54	55	pfquest@7786596
 1126	54	57	pfquest@7786596
+1127		44	wow-forever-japanese@00ed4ac
 1130	20	30	pfquest@7786596
 1131	20	30	pfquest@7786596
 1132	18	20	pfquest@7786596
@@ -1245,6 +1247,7 @@ id	min	lvl	fonte
 1420	30	40	pfquest@7786596
 1421	30	35	pfquest@7786596
 1422	35	45	pfquest@7786596
+1423		40	wow-forever-japanese@00ed4ac
 1424	38	43	pfquest@7786596
 1425	30	42	pfquest@7786596
 1426	35	43	pfquest@7786596
@@ -1599,10 +1602,15 @@ id	min	lvl	fonte
 2541	3	8	pfquest@7786596
 2561	3	10	pfquest@7786596
 2581	45	50	pfquest@7786596
+2582		50	wow-forever-japanese@00ed4ac
 2583	45	50	pfquest@7786596
+2584		50	wow-forever-japanese@00ed4ac
 2585	45	50	pfquest@7786596
+2586		50	wow-forever-japanese@00ed4ac
 2601	45	50	pfquest@7786596
+2602		50	wow-forever-japanese@00ed4ac
 2603	45	50	pfquest@7786596
+2604		50	wow-forever-japanese@00ed4ac
 2605	44	49	pfquest@7786596
 2606	44	49	pfquest@7786596
 2607	20	20	pfquest@7786596
@@ -1693,6 +1701,7 @@ id	min	lvl	fonte
 2877	40	48	pfquest@7786596
 2879	42	50	pfquest@7786596
 2880	40	45	pfquest@7786596
+2882		45	wow-forever-japanese@00ed4ac
 2902	39	43	pfquest@7786596
 2903	39	43	pfquest@7786596
 2904	20	30	pfquest@7786596
@@ -1847,6 +1856,7 @@ id	min	lvl	fonte
 3372	40	52	pfquest@7786596
 3373	48	55	pfquest@7786596
 3374	48	55	pfquest@7786596
+3375		42	wow-forever-japanese@00ed4ac
 3376	3	5	pfquest@7786596
 3377	40	50	pfquest@7786596
 3378	40	50	pfquest@7786596
@@ -1886,6 +1896,7 @@ id	min	lvl	fonte
 3481	40	50	pfquest@7786596
 3482	30	35	pfquest@7786596
 3501	45	55	pfquest@7786596
+3502		55	wow-forever-japanese@00ed4ac
 3504	44	53	pfquest@7786596
 3505	44	53	pfquest@7786596
 3506	44	56	pfquest@7786596
@@ -1946,6 +1957,7 @@ id	min	lvl	fonte
 3641	30	47	pfquest@7786596
 3642	30	47	pfquest@7786596
 3643	30	47	pfquest@7786596
+3644		47	wow-forever-japanese@00ed4ac
 3661	42	47	pfquest@7786596
 3681	12	12	pfquest@7786596
 3701	50	54	pfquest@7786596
@@ -2225,8 +2237,10 @@ id	min	lvl	fonte
 4967	35	35	pfquest@7786596
 4968	35	35	pfquest@7786596
 4969	35	35	pfquest@7786596
+4970		60	wow-forever-japanese@00ed4ac
 4971	53	56	pfquest@7786596
 4972	53	56	pfquest@7786596
+4973		56	wow-forever-japanese@00ed4ac
 4974	55	60	pfquest@7786596
 4975	35	40	pfquest@7786596
 4976	35	40	pfquest@7786596
@@ -2321,6 +2335,7 @@ id	min	lvl	fonte
 5167	57	60	pfquest@7786596
 5168	50	56	pfquest@7786596
 5181	50	57	pfquest@7786596
+5201		60	wow-forever-japanese@00ed4ac
 5202	49	55	pfquest@7786596
 5203	49	55	pfquest@7786596
 5204	49	57	pfquest@7786596
@@ -2395,6 +2410,7 @@ id	min	lvl	fonte
 5386	32	37	pfquest@7786596
 5401	50	55	pfquest@7786596
 5405	50	55	pfquest@7786596
+5421		25	wow-forever-japanese@00ed4ac
 5441	3	4	pfquest@7786596
 5461	57	60	pfquest@7786596
 5462	57	60	pfquest@7786596
@@ -2445,6 +2461,7 @@ id	min	lvl	fonte
 5545	5	9	pfquest@7786596
 5561	30	34	pfquest@7786596
 5581	32	38	pfquest@7786596
+5582		58	wow-forever-japanese@00ed4ac
 5601	50	55	pfquest@7786596
 5621	5	4	pfquest@7786596
 5622	5	4	pfquest@7786596
@@ -2542,6 +2559,8 @@ id	min	lvl	fonte
 5889	48	55	pfquest@7786596
 5890	48	55	pfquest@7786596
 5891	48	55	pfquest@7786596
+5892		55	wow-forever-japanese@00ed4ac
+5893		55	wow-forever-japanese@00ed4ac
 5901	48	55	pfquest@7786596
 5902	48	55	pfquest@7786596
 5903	48	55	pfquest@7786596
@@ -2563,6 +2582,7 @@ id	min	lvl	fonte
 5943	32	38	pfquest@7786596
 5944	52	60	pfquest@7786596
 5961	54	56	pfquest@7786596
+5981		60	wow-forever-japanese@00ed4ac
 6001	10	10	pfquest@7786596
 6002	10	10	pfquest@7786596
 6004	50	56	pfquest@7786596
@@ -2618,6 +2638,7 @@ id	min	lvl	fonte
 6128	14	14	pfquest@7786596
 6129	14	14	pfquest@7786596
 6130	14	14	pfquest@7786596
+6131		48	wow-forever-japanese@00ed4ac
 6132	34	39	pfquest@7786596
 6133	54	60	pfquest@7786596
 6134	34	39	pfquest@7786596
@@ -2761,6 +2782,10 @@ id	min	lvl	fonte
 6844	54	57	pfquest@7786596
 6845	54	57	pfquest@7786596
 6846	1	60	pfquest@7786596
+6847		60	wow-forever-japanese@00ed4ac
+6848		60	wow-forever-japanese@00ed4ac
+6861		60	wow-forever-japanese@00ed4ac
+6862		60	wow-forever-japanese@00ed4ac
 6901	1	60	pfquest@7786596
 6921	21	27	pfquest@7786596
 6922	21	30	pfquest@7786596
@@ -2769,14 +2794,18 @@ id	min	lvl	fonte
 6963	30	35	pfquest@7786596
 6964	55	60	pfquest@7786596
 6981	15	26	pfquest@7786596
+6982		55	wow-forever-japanese@00ed4ac
 6983	30	35	pfquest@7786596
 6984	30	35	pfquest@7786596
+6985		55	wow-forever-japanese@00ed4ac
+7001		60	wow-forever-japanese@00ed4ac
 7003	45	48	pfquest@7786596
 7021	10	15	pfquest@7786596
 7022	10	15	pfquest@7786596
 7023	10	15	pfquest@7786596
 7024	10	15	pfquest@7786596
 7025	10	15	pfquest@7786596
+7027		60	wow-forever-japanese@00ed4ac
 7028	41	47	pfquest@7786596
 7029	41	47	pfquest@7786596
 7041	41	47	pfquest@7786596
@@ -2847,6 +2876,9 @@ id	min	lvl	fonte
 7463	60	60	pfquest@7786596
 7481	54	60	pfquest@7786596
 7482	54	60	pfquest@7786596
+7483		60	wow-forever-japanese@00ed4ac
+7484		60	wow-forever-japanese@00ed4ac
+7485		60	wow-forever-japanese@00ed4ac
 7486	55	60	pfquest@7786596
 7487	55	60	pfquest@7786596
 7488	54	57	pfquest@7786596
@@ -2934,6 +2966,8 @@ id	min	lvl	fonte
 7722	45	50	pfquest@7786596
 7723	45	49	pfquest@7786596
 7724	45	49	pfquest@7786596
+7725		55	wow-forever-japanese@00ed4ac
+7726		55	wow-forever-japanese@00ed4ac
 7727	45	49	pfquest@7786596
 7728	45	48	pfquest@7786596
 7729	45	48	pfquest@7786596
@@ -2942,6 +2976,8 @@ id	min	lvl	fonte
 7732	39	48	pfquest@7786596
 7733	40	48	pfquest@7786596
 7734	40	48	pfquest@7786596
+7735		48	wow-forever-japanese@00ed4ac
+7738		48	wow-forever-japanese@00ed4ac
 7761	55	60	pfquest@7786596
 7781	60	60	pfquest@7786596
 7782	60	60	pfquest@7786596
@@ -2952,6 +2988,7 @@ id	min	lvl	fonte
 7787	60	60	pfquest@7786596
 7788	20	29	pfquest@7786596
 7789	20	29	pfquest@7786596
+7790		57	wow-forever-japanese@00ed4ac
 7791	12	15	pfquest@7786596
 7792	12	15	pfquest@7786596
 7793	26	30	pfquest@7786596
@@ -3118,6 +3155,7 @@ id	min	lvl	fonte
 8149	30	60	pfquest@7786596
 8150	30	60	pfquest@7786596
 8151	50	52	pfquest@7786596
+8152		57	wow-forever-japanese@00ed4ac
 8153	50	52	pfquest@7786596
 8154	40	45	pfquest@7786596
 8155	20	25	pfquest@7786596
@@ -3222,6 +3260,14 @@ id	min	lvl	fonte
 8349	60	60	pfquest@7786596
 8351	60	60	pfquest@7786596
 8352	60	60	pfquest@7786596
+8353		60	wow-forever-japanese@00ed4ac
+8354		60	wow-forever-japanese@00ed4ac
+8355		60	wow-forever-japanese@00ed4ac
+8356		60	wow-forever-japanese@00ed4ac
+8357		60	wow-forever-japanese@00ed4ac
+8358		60	wow-forever-japanese@00ed4ac
+8359		60	wow-forever-japanese@00ed4ac
+8360		60	wow-forever-japanese@00ed4ac
 8361	60	60	pfquest@7786596
 8365	40	45	pfquest@7786596
 8366	40	45	pfquest@7786596
@@ -3241,6 +3287,7 @@ id	min	lvl	fonte
 8380	58	60	pfquest@7786596
 8381	58	60	pfquest@7786596
 8382	58	60	pfquest@7786596
+8391		39	wow-forever-japanese@00ed4ac
 8393	30	39	pfquest@7786596
 8394	40	49	pfquest@7786596
 8395	50	59	pfquest@7786596
@@ -3276,6 +3323,7 @@ id	min	lvl	fonte
 8437	40	49	pfquest@7786596
 8438	50	59	pfquest@7786596
 8439	60	60	pfquest@7786596
+8440		39	wow-forever-japanese@00ed4ac
 8444	55	58	pfquest@7786596
 8445	55	58	pfquest@7786596
 8446	60	60	pfquest@7786596
@@ -3457,7 +3505,10 @@ id	min	lvl	fonte
 8767	1	1	pfquest@7786596
 8768	20	20	pfquest@7786596
 8769	40	40	pfquest@7786596
+8784		60	wow-forever-japanese@00ed4ac
 8788	1	1	pfquest@7786596
+8789		60	wow-forever-japanese@00ed4ac
+8790		60	wow-forever-japanese@00ed4ac
 8791	60	60	pfquest@7786596
 8792	1	60	pfquest@7786596
 8793	1	60	pfquest@7786596
@@ -3675,6 +3726,33 @@ id	min	lvl	fonte
 9141	55	60	pfquest@7786596
 9153	50	60	pfquest@7786596
 9154	50	60	pfquest@7786596
+9165		60	wow-forever-japanese@00ed4ac
+9178		60	wow-forever-japanese@00ed4ac
+9179		60	wow-forever-japanese@00ed4ac
+9181		60	wow-forever-japanese@00ed4ac
+9182		60	wow-forever-japanese@00ed4ac
+9183		60	wow-forever-japanese@00ed4ac
+9184		60	wow-forever-japanese@00ed4ac
+9185		60	wow-forever-japanese@00ed4ac
+9186		60	wow-forever-japanese@00ed4ac
+9187		60	wow-forever-japanese@00ed4ac
+9188		60	wow-forever-japanese@00ed4ac
+9190		60	wow-forever-japanese@00ed4ac
+9191		60	wow-forever-japanese@00ed4ac
+9194		60	wow-forever-japanese@00ed4ac
+9195		60	wow-forever-japanese@00ed4ac
+9196		60	wow-forever-japanese@00ed4ac
+9197		60	wow-forever-japanese@00ed4ac
+9198		60	wow-forever-japanese@00ed4ac
+9200		60	wow-forever-japanese@00ed4ac
+9201		60	wow-forever-japanese@00ed4ac
+9202		60	wow-forever-japanese@00ed4ac
+9203		60	wow-forever-japanese@00ed4ac
+9204		60	wow-forever-japanese@00ed4ac
+9205		60	wow-forever-japanese@00ed4ac
+9206		60	wow-forever-japanese@00ed4ac
+9211		60	wow-forever-japanese@00ed4ac
+9213		60	wow-forever-japanese@00ed4ac
 9229	60	60	pfquest@7786596
 9230	60	60	pfquest@7786596
 9232	60	60	pfquest@7786596
@@ -3742,1087 +3820,1851 @@ id	min	lvl	fonte
 9556	55	60	pfquest@7786596
 9664	55	60	pfquest@7786596
 9665	55	60	pfquest@7786596
-65593			assente
-65597			assente
-65601			assente
-65602			assente
-65603			assente
-65604			assente
-65610			assente
-76156			assente
-76160			assente
-76240			assente
-78088			assente
-78089			assente
-78090			assente
-78091			assente
-78092			assente
-78093			assente
-78124			assente
-78127			assente
-78132			assente
-78133			assente
-78134			assente
-78142			assente
-78143			assente
-78145			assente
-78146			assente
-78147			assente
-78148			assente
-78149			assente
-78150			assente
-78261			assente
-78270			assente
-78307			assente
-78676			assente
-78699			assente
-78823			assente
-78830			assente
-78916			assente
-78917			assente
-79007			assente
-79008			assente
-79090			assente
-79091			assente
-79092			assente
-79093			assente
-79094			assente
-79095			assente
-79096			assente
-79097			assente
-79098			assente
-79192			assente
-79229			assente
-79235			assente
-79236			assente
-79242			assente
-79358			assente
-79360			assente
-79361			assente
-79362			assente
-79363			assente
-79364			assente
-79365			assente
-79366			assente
-79442			assente
-79483			assente
-79492			assente
-79495			assente
-79535			assente
-79536			assente
-79624			assente
-79637			assente
-79731			assente
-79947			assente
-79948			assente
-79949			assente
-79950			assente
-79951			assente
-79952			assente
-79974			assente
-79975			assente
-79976			assente
-79980			assente
-80001			assente
-80241			assente
-81570			assente
-81730			assente
-81731			assente
-81732			assente
-81733			assente
-81734			assente
-81735			assente
-81736			assente
-81737			assente
-81738			assente
-81739			assente
-81740			assente
-81741			assente
-81742			assente
-81743			assente
-81744			assente
-81745			assente
-81746			assente
-81747			assente
-81768			assente
-81769			assente
-81770			assente
-81771			assente
-81772			assente
-81773			assente
-81774			assente
-81775			assente
-81776			assente
-81777			assente
-81778			assente
-81779			assente
-81780			assente
-81781			assente
-81782			assente
-81783			assente
-81784			assente
-81785			assente
-81786			assente
-81787			assente
-81788			assente
-81789			assente
-81817			assente
-81820			assente
-81826			assente
-81830			assente
-81832			assente
-81833			assente
-81834			assente
-81835			assente
-81837			assente
-81838			assente
-81839			assente
-81850			assente
-81851			assente
-81852			assente
-81855			assente
-81856			assente
-81857			assente
-81858			assente
-81859			assente
-81860			assente
-81861			assente
-81863			assente
-81864			assente
-81865			assente
-81866			assente
-81867			assente
-81868			assente
-81870			assente
-81871			assente
-81872			assente
-81873			assente
-81874			assente
-81947			assente
-81949			assente
-81952			assente
-81953			assente
-81954			assente
-81955			assente
-81956			assente
-82208			assente
-82656			assente
-82657			assente
+65593		20	wow-forever-japanese@00ed4ac
+65597		20	wow-forever-japanese@00ed4ac
+65601		20	wow-forever-japanese@00ed4ac
+65602		20	wow-forever-japanese@00ed4ac
+65603		20	wow-forever-japanese@00ed4ac
+65604		20	wow-forever-japanese@00ed4ac
+65610		27	wow-forever-japanese@00ed4ac
+76156		10	wow-forever-japanese@00ed4ac
+76160		11	wow-forever-japanese@00ed4ac
+76240		11	wow-forever-japanese@00ed4ac
+78088		30	wow-forever-japanese@00ed4ac
+78089		30	wow-forever-japanese@00ed4ac
+78090		30	wow-forever-japanese@00ed4ac
+78091		30	wow-forever-japanese@00ed4ac
+78092		30	wow-forever-japanese@00ed4ac
+78093		30	wow-forever-japanese@00ed4ac
+78124		20	wow-forever-japanese@00ed4ac
+78127		20	wow-forever-japanese@00ed4ac
+78132		25	wow-forever-japanese@00ed4ac
+78133		25	wow-forever-japanese@00ed4ac
+78134		25	wow-forever-japanese@00ed4ac
+78142		20	wow-forever-japanese@00ed4ac
+78143		20	wow-forever-japanese@00ed4ac
+78145		20	wow-forever-japanese@00ed4ac
+78146		20	wow-forever-japanese@00ed4ac
+78147		20	wow-forever-japanese@00ed4ac
+78148		20	wow-forever-japanese@00ed4ac
+78149		20	wow-forever-japanese@00ed4ac
+78150		20	wow-forever-japanese@00ed4ac
+78261	1	23	questcache@70888
+78270		23	wow-forever-japanese@00ed4ac
+78307		23	wow-forever-japanese@00ed4ac
+78676		35	wow-forever-japanese@00ed4ac
+78699	25	35	questcache@70938
+78823	26	40	questcache@71309
+78830		40	wow-forever-japanese@00ed4ac
+78916		25	wow-forever-japanese@00ed4ac
+78917		25	wow-forever-japanese@00ed4ac
+79007	14	22	questcache@71037
+79008		22	wow-forever-japanese@00ed4ac
+79090		60	wow-forever-japanese@00ed4ac
+79091		20	wow-forever-japanese@00ed4ac
+79092		20	wow-forever-japanese@00ed4ac
+79093		20	wow-forever-japanese@00ed4ac
+79094		20	wow-forever-japanese@00ed4ac
+79095		20	wow-forever-japanese@00ed4ac
+79096	1	20	questcache@71309
+79097		20	wow-forever-japanese@00ed4ac
+79098		60	wow-forever-japanese@00ed4ac
+79192		24	wow-forever-japanese@00ed4ac
+79229	30	40	questcache@71309
+79235	30	40	questcache@71309
+79236	30	40	questcache@71309
+79242		40	wow-forever-japanese@00ed4ac
+79358		43	wow-forever-japanese@00ed4ac
+79360		33	wow-forever-japanese@00ed4ac
+79361	30	43	questcache@70959
+79362		25	wow-forever-japanese@00ed4ac
+79363		27	wow-forever-japanese@00ed4ac
+79364		33	wow-forever-japanese@00ed4ac
+79365		40	wow-forever-japanese@00ed4ac
+79366	30	40	questcache@71037
+79442		40	wow-forever-japanese@00ed4ac
+79482		60	wow-forever-japanese@00ed4ac
+79483		60	wow-forever-japanese@00ed4ac
+79492		60	wow-forever-japanese@00ed4ac
+79495		60	wow-forever-japanese@00ed4ac
+79535		35	wow-forever-japanese@00ed4ac
+79536		35	wow-forever-japanese@00ed4ac
+79624	32	40	questcache@71037
+79637		40	wow-forever-japanese@00ed4ac
+79677		40	wow-forever-japanese@00ed4ac
+79678		40	wow-forever-japanese@00ed4ac
+79731		35	wow-forever-japanese@00ed4ac
+79939		40	wow-forever-japanese@00ed4ac
+79940		40	wow-forever-japanese@00ed4ac
+79945		40	wow-forever-japanese@00ed4ac
+79946		40	wow-forever-japanese@00ed4ac
+79947		35	wow-forever-japanese@00ed4ac
+79948		35	wow-forever-japanese@00ed4ac
+79949		35	wow-forever-japanese@00ed4ac
+79950		35	wow-forever-japanese@00ed4ac
+79951		35	wow-forever-japanese@00ed4ac
+79952		35	wow-forever-japanese@00ed4ac
+79963		40	wow-forever-japanese@00ed4ac
+79970		40	wow-forever-japanese@00ed4ac
+79974	14	32	questcache@70959
+79975		32	wow-forever-japanese@00ed4ac
+79976		32	wow-forever-japanese@00ed4ac
+79980		24	wow-forever-japanese@00ed4ac
+80001		40	wow-forever-japanese@00ed4ac
+80241		40	wow-forever-japanese@00ed4ac
+80324		40	wow-forever-japanese@00ed4ac
+80325		40	wow-forever-japanese@00ed4ac
+80411		50	wow-forever-japanese@00ed4ac
+80453		50	wow-forever-japanese@00ed4ac
+80454		50	wow-forever-japanese@00ed4ac
+80455		50	wow-forever-japanese@00ed4ac
+80526		50	wow-forever-japanese@00ed4ac
+81570	30	35	questcache@71139
+81730		27	wow-forever-japanese@00ed4ac
+81731		27	wow-forever-japanese@00ed4ac
+81732		27	wow-forever-japanese@00ed4ac
+81733		27	wow-forever-japanese@00ed4ac
+81734		27	wow-forever-japanese@00ed4ac
+81735		27	wow-forever-japanese@00ed4ac
+81736		27	wow-forever-japanese@00ed4ac
+81737		27	wow-forever-japanese@00ed4ac
+81738		27	wow-forever-japanese@00ed4ac
+81739		27	wow-forever-japanese@00ed4ac
+81740		27	wow-forever-japanese@00ed4ac
+81741		27	wow-forever-japanese@00ed4ac
+81742		27	wow-forever-japanese@00ed4ac
+81743		27	wow-forever-japanese@00ed4ac
+81744		27	wow-forever-japanese@00ed4ac
+81745		27	wow-forever-japanese@00ed4ac
+81746		27	wow-forever-japanese@00ed4ac
+81747		27	wow-forever-japanese@00ed4ac
+81762		50	wow-forever-japanese@00ed4ac
+81764		50	wow-forever-japanese@00ed4ac
+81765		50	wow-forever-japanese@00ed4ac
+81766		50	wow-forever-japanese@00ed4ac
+81768		42	wow-forever-japanese@00ed4ac
+81769		42	wow-forever-japanese@00ed4ac
+81770		42	wow-forever-japanese@00ed4ac
+81771		42	wow-forever-japanese@00ed4ac
+81772		42	wow-forever-japanese@00ed4ac
+81773		42	wow-forever-japanese@00ed4ac
+81774		42	wow-forever-japanese@00ed4ac
+81775		42	wow-forever-japanese@00ed4ac
+81776		42	wow-forever-japanese@00ed4ac
+81777		42	wow-forever-japanese@00ed4ac
+81778		42	wow-forever-japanese@00ed4ac
+81779		42	wow-forever-japanese@00ed4ac
+81780		42	wow-forever-japanese@00ed4ac
+81781		42	wow-forever-japanese@00ed4ac
+81782		42	wow-forever-japanese@00ed4ac
+81783		42	wow-forever-japanese@00ed4ac
+81784		42	wow-forever-japanese@00ed4ac
+81785		42	wow-forever-japanese@00ed4ac
+81786		52	wow-forever-japanese@00ed4ac
+81787		52	wow-forever-japanese@00ed4ac
+81788		52	wow-forever-japanese@00ed4ac
+81789		52	wow-forever-japanese@00ed4ac
+81790		53	wow-forever-japanese@00ed4ac
+81817		52	wow-forever-japanese@00ed4ac
+81820		52	wow-forever-japanese@00ed4ac
+81826		52	wow-forever-japanese@00ed4ac
+81830		52	wow-forever-japanese@00ed4ac
+81832		52	wow-forever-japanese@00ed4ac
+81833		52	wow-forever-japanese@00ed4ac
+81834		52	wow-forever-japanese@00ed4ac
+81835		52	wow-forever-japanese@00ed4ac
+81837		52	wow-forever-japanese@00ed4ac
+81838		52	wow-forever-japanese@00ed4ac
+81839		52	wow-forever-japanese@00ed4ac
+81850		52	wow-forever-japanese@00ed4ac
+81851		52	wow-forever-japanese@00ed4ac
+81852		52	wow-forever-japanese@00ed4ac
+81855		52	wow-forever-japanese@00ed4ac
+81856		52	wow-forever-japanese@00ed4ac
+81857		52	wow-forever-japanese@00ed4ac
+81858		52	wow-forever-japanese@00ed4ac
+81859		52	wow-forever-japanese@00ed4ac
+81860		52	wow-forever-japanese@00ed4ac
+81861		52	wow-forever-japanese@00ed4ac
+81863		52	wow-forever-japanese@00ed4ac
+81864		52	wow-forever-japanese@00ed4ac
+81865		52	wow-forever-japanese@00ed4ac
+81866		52	wow-forever-japanese@00ed4ac
+81867		52	wow-forever-japanese@00ed4ac
+81868		52	wow-forever-japanese@00ed4ac
+81870		52	wow-forever-japanese@00ed4ac
+81871		52	wow-forever-japanese@00ed4ac
+81872		52	wow-forever-japanese@00ed4ac
+81873		52	wow-forever-japanese@00ed4ac
+81874		52	wow-forever-japanese@00ed4ac
+81885		53	wow-forever-japanese@00ed4ac
+81900		54	wow-forever-japanese@00ed4ac
+81917		54	wow-forever-japanese@00ed4ac
+81919		54	wow-forever-japanese@00ed4ac
+81924		50	wow-forever-japanese@00ed4ac
+81947		45	wow-forever-japanese@00ed4ac
+81949		45	wow-forever-japanese@00ed4ac
+81952		45	wow-forever-japanese@00ed4ac
+81953		45	wow-forever-japanese@00ed4ac
+81954		45	wow-forever-japanese@00ed4ac
+81955		45	wow-forever-japanese@00ed4ac
+81956		45	wow-forever-japanese@00ed4ac
+82062		56	wow-forever-japanese@00ed4ac
+82068		52	wow-forever-japanese@00ed4ac
+82081		50	wow-forever-japanese@00ed4ac
+82084		45	wow-forever-japanese@00ed4ac
+82135		53	wow-forever-japanese@00ed4ac
+82208		45	wow-forever-japanese@00ed4ac
+82656		45	wow-forever-japanese@00ed4ac
+82657		45	wow-forever-japanese@00ed4ac
+82665		40	wow-forever-japanese@00ed4ac
+83934		60	wow-forever-japanese@00ed4ac
+84124		60	wow-forever-japanese@00ed4ac
+84135		60	wow-forever-japanese@00ed4ac
+84137		60	wow-forever-japanese@00ed4ac
+84138		60	wow-forever-japanese@00ed4ac
+84146		60	wow-forever-japanese@00ed4ac
+84147		60	wow-forever-japanese@00ed4ac
+84148		60	wow-forever-japanese@00ed4ac
+84149		60	wow-forever-japanese@00ed4ac
+84150		60	wow-forever-japanese@00ed4ac
+84151		60	wow-forever-japanese@00ed4ac
+84152		60	wow-forever-japanese@00ed4ac
+84153		60	wow-forever-japanese@00ed4ac
+84154		60	wow-forever-japanese@00ed4ac
+84155		60	wow-forever-japanese@00ed4ac
+84156		60	wow-forever-japanese@00ed4ac
+84157		60	wow-forever-japanese@00ed4ac
+84158		60	wow-forever-japanese@00ed4ac
+84159		60	wow-forever-japanese@00ed4ac
+84160		60	wow-forever-japanese@00ed4ac
+84161		60	wow-forever-japanese@00ed4ac
+84162		60	wow-forever-japanese@00ed4ac
+84163		60	wow-forever-japanese@00ed4ac
+84164		60	wow-forever-japanese@00ed4ac
+84165		60	wow-forever-japanese@00ed4ac
+84166		60	wow-forever-japanese@00ed4ac
+84167		60	wow-forever-japanese@00ed4ac
+84168		60	wow-forever-japanese@00ed4ac
+84169		60	wow-forever-japanese@00ed4ac
+84170		60	wow-forever-japanese@00ed4ac
+84171		60	wow-forever-japanese@00ed4ac
+84172		60	wow-forever-japanese@00ed4ac
+84173		60	wow-forever-japanese@00ed4ac
+84174		60	wow-forever-japanese@00ed4ac
+84175		60	wow-forever-japanese@00ed4ac
+84176		60	wow-forever-japanese@00ed4ac
+84177		60	wow-forever-japanese@00ed4ac
+84178		60	wow-forever-japanese@00ed4ac
+84179		60	wow-forever-japanese@00ed4ac
+84180		60	wow-forever-japanese@00ed4ac
+84181		60	wow-forever-japanese@00ed4ac
+84182		60	wow-forever-japanese@00ed4ac
+84183		60	wow-forever-japanese@00ed4ac
+84184		60	wow-forever-japanese@00ed4ac
+84185		60	wow-forever-japanese@00ed4ac
+84186		60	wow-forever-japanese@00ed4ac
+84187		60	wow-forever-japanese@00ed4ac
+84188		60	wow-forever-japanese@00ed4ac
+84189		60	wow-forever-japanese@00ed4ac
+84190		60	wow-forever-japanese@00ed4ac
+84191		60	wow-forever-japanese@00ed4ac
+84192		60	wow-forever-japanese@00ed4ac
+84193		60	wow-forever-japanese@00ed4ac
+84194		60	wow-forever-japanese@00ed4ac
+84195		60	wow-forever-japanese@00ed4ac
+84196		60	wow-forever-japanese@00ed4ac
+84197		60	wow-forever-japanese@00ed4ac
+84198		60	wow-forever-japanese@00ed4ac
+84199		60	wow-forever-japanese@00ed4ac
+84200		60	wow-forever-japanese@00ed4ac
+84201		60	wow-forever-japanese@00ed4ac
+84202		60	wow-forever-japanese@00ed4ac
+84203		60	wow-forever-japanese@00ed4ac
+84204		60	wow-forever-japanese@00ed4ac
+84205		60	wow-forever-japanese@00ed4ac
+84206		60	wow-forever-japanese@00ed4ac
+84207		60	wow-forever-japanese@00ed4ac
+84208		60	wow-forever-japanese@00ed4ac
+84209		60	wow-forever-japanese@00ed4ac
+84210		60	wow-forever-japanese@00ed4ac
+84211		60	wow-forever-japanese@00ed4ac
+84212		60	wow-forever-japanese@00ed4ac
+84213		62	wow-forever-japanese@00ed4ac
+84318		57	wow-forever-japanese@00ed4ac
+84319		58	wow-forever-japanese@00ed4ac
+84330		59	wow-forever-japanese@00ed4ac
+84332		59	wow-forever-japanese@00ed4ac
 84338			assente
-84395			assente
-84396			assente
-84397			assente
-84398			assente
-84399			assente
-84400			assente
-84401			assente
-84402			assente
+84377		60	wow-forever-japanese@00ed4ac
+84395		60	wow-forever-japanese@00ed4ac
+84396		60	wow-forever-japanese@00ed4ac
+84397		60	wow-forever-japanese@00ed4ac
+84398		60	wow-forever-japanese@00ed4ac
+84399		60	wow-forever-japanese@00ed4ac
+84400		60	wow-forever-japanese@00ed4ac
+84401		60	wow-forever-japanese@00ed4ac
+84402		60	wow-forever-japanese@00ed4ac
+84414		59	wow-forever-japanese@00ed4ac
 84495			assente
-86574			assente
-86576			assente
-86585			assente
-86613			assente
-86614			assente
-86667			assente
-86757			assente
-86758			assente
-86776			assente
-86784			assente
-87288			assente
-87318			assente
-87491			assente
-87760			assente
-88756			assente
-88757			assente
-88758			assente
+84550		60	wow-forever-japanese@00ed4ac
+84555		60	wow-forever-japanese@00ed4ac
+85712		40	wow-forever-japanese@00ed4ac
+85713		40	wow-forever-japanese@00ed4ac
+86574		24	wow-forever-japanese@00ed4ac
+86576		26	wow-forever-japanese@00ed4ac
+86577		55	wow-forever-japanese@00ed4ac
+86585		17	wow-forever-japanese@00ed4ac
+86611		55	wow-forever-japanese@00ed4ac
+86612		55	wow-forever-japanese@00ed4ac
+86613		18	wow-forever-japanese@00ed4ac
+86614		20	wow-forever-japanese@00ed4ac
+86615		41	wow-forever-japanese@00ed4ac
+86616		48	wow-forever-japanese@00ed4ac
+86620		41	wow-forever-japanese@00ed4ac
+86667		10	wow-forever-japanese@00ed4ac
+86746		53	wow-forever-japanese@00ed4ac
+86747		53	wow-forever-japanese@00ed4ac
+86752		53	wow-forever-japanese@00ed4ac
+86757		30	wow-forever-japanese@00ed4ac
+86758		16	wow-forever-japanese@00ed4ac
+86776		30	wow-forever-japanese@00ed4ac
+86777		53	wow-forever-japanese@00ed4ac
+86784	4	7	questcache@71309
+86791		53	wow-forever-japanese@00ed4ac
+86792		54	wow-forever-japanese@00ed4ac
+86796		54	wow-forever-japanese@00ed4ac
+86797		53	wow-forever-japanese@00ed4ac
+86798		55	wow-forever-japanese@00ed4ac
+86799		53	wow-forever-japanese@00ed4ac
+86804		53	wow-forever-japanese@00ed4ac
+86812		53	wow-forever-japanese@00ed4ac
+86813		53	wow-forever-japanese@00ed4ac
+86814		55	wow-forever-japanese@00ed4ac
+86925		53	wow-forever-japanese@00ed4ac
+86926		53	wow-forever-japanese@00ed4ac
+86927		53	wow-forever-japanese@00ed4ac
+87288		7	wow-forever-japanese@00ed4ac
+87295		52	wow-forever-japanese@00ed4ac
+87318		33	wow-forever-japanese@00ed4ac
+87346		55	wow-forever-japanese@00ed4ac
+87451		55	wow-forever-japanese@00ed4ac
+87491		30	wow-forever-japanese@00ed4ac
+87492		55	wow-forever-japanese@00ed4ac
+87494		55	wow-forever-japanese@00ed4ac
+87760		20	wow-forever-japanese@00ed4ac
+88756		31	wow-forever-japanese@00ed4ac
+88757		33	wow-forever-japanese@00ed4ac
+88758		33	wow-forever-japanese@00ed4ac
+88807		48	wow-forever-japanese@00ed4ac
+88809		52	wow-forever-japanese@00ed4ac
+88812		55	wow-forever-japanese@00ed4ac
+88813		55	wow-forever-japanese@00ed4ac
+88821		51	wow-forever-japanese@00ed4ac
+88857		47	wow-forever-japanese@00ed4ac
+88884		52	wow-forever-japanese@00ed4ac
+88917		52	wow-forever-japanese@00ed4ac
+89001		48	wow-forever-japanese@00ed4ac
+89013		48	wow-forever-japanese@00ed4ac
+89015		56	wow-forever-japanese@00ed4ac
+89037		52	wow-forever-japanese@00ed4ac
+89038		55	wow-forever-japanese@00ed4ac
+89053		55	wow-forever-japanese@00ed4ac
+89228		48	wow-forever-japanese@00ed4ac
 89381			assente
 89463			assente
+89470		55	wow-forever-japanese@00ed4ac
 90116			assente
-90902			assente
-91208			assente
-91209			assente
-91282			assente
-91285			assente
-91294			assente
-91316			assente
-91317			assente
-91723			assente
-91724			assente
-91725			assente
-91732			assente
-91733			assente
+90487		56	wow-forever-japanese@00ed4ac
+90647		57	wow-forever-japanese@00ed4ac
+90702		58	wow-forever-japanese@00ed4ac
+90750		55	wow-forever-japanese@00ed4ac
+90789		60	wow-forever-japanese@00ed4ac
+90813		53	wow-forever-japanese@00ed4ac
+90854		57	wow-forever-japanese@00ed4ac
+90865		58	wow-forever-japanese@00ed4ac
+90902		2	wow-forever-japanese@00ed4ac
+91208		4	wow-forever-japanese@00ed4ac
+91209		4	wow-forever-japanese@00ed4ac
+91282		11	wow-forever-japanese@00ed4ac
+91285		11	wow-forever-japanese@00ed4ac
+91294		11	wow-forever-japanese@00ed4ac
+91316		11	wow-forever-japanese@00ed4ac
+91317		12	wow-forever-japanese@00ed4ac
+91488		48	wow-forever-japanese@00ed4ac
+91497		53	wow-forever-japanese@00ed4ac
+91500		55	wow-forever-japanese@00ed4ac
+91531		55	wow-forever-japanese@00ed4ac
+91538		55	wow-forever-japanese@00ed4ac
+91547		55	wow-forever-japanese@00ed4ac
+91548		55	wow-forever-japanese@00ed4ac
+91564		57	wow-forever-japanese@00ed4ac
+91568		51	wow-forever-japanese@00ed4ac
+91569		53	wow-forever-japanese@00ed4ac
+91607		53	wow-forever-japanese@00ed4ac
+91608		48	wow-forever-japanese@00ed4ac
+91610		48	wow-forever-japanese@00ed4ac
+91611		56	wow-forever-japanese@00ed4ac
+91685		54	wow-forever-japanese@00ed4ac
+91688		59	wow-forever-japanese@00ed4ac
+91696		58	wow-forever-japanese@00ed4ac
+91697		57	wow-forever-japanese@00ed4ac
+91698		58	wow-forever-japanese@00ed4ac
+91723		8	wow-forever-japanese@00ed4ac
+91724		10	wow-forever-japanese@00ed4ac
+91725		10	wow-forever-japanese@00ed4ac
+91732		7	wow-forever-japanese@00ed4ac
+91733		10	wow-forever-japanese@00ed4ac
+91734		52	wow-forever-japanese@00ed4ac
+91735		52	wow-forever-japanese@00ed4ac
 91736			assente
-91738			assente
-91740			assente
-91741			assente
-91743			assente
-91745			assente
-91746			assente
-91751			assente
-91752			assente
-91753			assente
-91758			assente
-91772			assente
-91775			assente
-91777			assente
-91858			assente
-91859			assente
-91860			assente
-91861			assente
-91862			assente
-91899			assente
-91900			assente
-91901			assente
-91904			assente
-91905			assente
-91906			assente
-91920			assente
-91921			assente
-92109			assente
-92110			assente
-92124			assente
-92401			assente
-92415			assente
-92421			assente
-92422			assente
-92432			assente
-92434			assente
-92454			assente
-92456			assente
-92457			assente
-92458			assente
-92459			assente
-92460			assente
-92461			assente
-92462			assente
-92463			assente
-92464			assente
-92465			assente
-92466			assente
-92467			assente
-92468			assente
-92469			assente
-92470			assente
-92471			assente
-92472			assente
-92473			assente
-92474			assente
-92479			assente
-92480			assente
-92481			assente
-92482			assente
-92483			assente
-92484			assente
-92485			assente
-92489			assente
-92514			assente
-92515			assente
-92516			assente
-92517			assente
-92519			assente
+91737		52	wow-forever-japanese@00ed4ac
+91738		10	wow-forever-japanese@00ed4ac
+91740		11	wow-forever-japanese@00ed4ac
+91741		2	wow-forever-japanese@00ed4ac
+91743		2	wow-forever-japanese@00ed4ac
+91745		3	wow-forever-japanese@00ed4ac
+91746		12	wow-forever-japanese@00ed4ac
+91751		8	wow-forever-japanese@00ed4ac
+91752		3	wow-forever-japanese@00ed4ac
+91753		7	wow-forever-japanese@00ed4ac
+91754		56	wow-forever-japanese@00ed4ac
+91755		56	wow-forever-japanese@00ed4ac
+91758		4	wow-forever-japanese@00ed4ac
+91770		56	wow-forever-japanese@00ed4ac
+91772		4	wow-forever-japanese@00ed4ac
+91775		6	wow-forever-japanese@00ed4ac
+91777		7	wow-forever-japanese@00ed4ac
+91794		59	wow-forever-japanese@00ed4ac
+91858		22	wow-forever-japanese@00ed4ac
+91859		22	wow-forever-japanese@00ed4ac
+91860		22	wow-forever-japanese@00ed4ac
+91861		22	wow-forever-japanese@00ed4ac
+91862		22	wow-forever-japanese@00ed4ac
+91877		55	wow-forever-japanese@00ed4ac
+91881		57	wow-forever-japanese@00ed4ac
+91882		55	wow-forever-japanese@00ed4ac
+91883		59	wow-forever-japanese@00ed4ac
+91899		60	wow-forever-japanese@00ed4ac
+91900		60	wow-forever-japanese@00ed4ac
+91901		60	wow-forever-japanese@00ed4ac
+91904		60	wow-forever-japanese@00ed4ac
+91905		60	wow-forever-japanese@00ed4ac
+91906		60	wow-forever-japanese@00ed4ac
+91920	10	11	questcache@70862
+91921		11	wow-forever-japanese@00ed4ac
+91923		57	wow-forever-japanese@00ed4ac
+91952		55	wow-forever-japanese@00ed4ac
+92008		56	wow-forever-japanese@00ed4ac
+92009		56	wow-forever-japanese@00ed4ac
+92011		58	wow-forever-japanese@00ed4ac
+92014		57	wow-forever-japanese@00ed4ac
+92015		56	wow-forever-japanese@00ed4ac
+92016		60	wow-forever-japanese@00ed4ac
+92017		59	wow-forever-japanese@00ed4ac
+92020		55	wow-forever-japanese@00ed4ac
+92064		56	wow-forever-japanese@00ed4ac
+92065		60	wow-forever-japanese@00ed4ac
+92066		55	wow-forever-japanese@00ed4ac
+92067		55	wow-forever-japanese@00ed4ac
+92069		58	wow-forever-japanese@00ed4ac
+92070		55	wow-forever-japanese@00ed4ac
+92094		57	wow-forever-japanese@00ed4ac
+92100		58	wow-forever-japanese@00ed4ac
+92101		58	wow-forever-japanese@00ed4ac
+92102		58	wow-forever-japanese@00ed4ac
+92109		10	wow-forever-japanese@00ed4ac
+92110		10	wow-forever-japanese@00ed4ac
+92111		57	wow-forever-japanese@00ed4ac
+92124		2	wow-forever-japanese@00ed4ac
+92147		58	wow-forever-japanese@00ed4ac
+92169		59	wow-forever-japanese@00ed4ac
+92171		58	wow-forever-japanese@00ed4ac
+92189		57	wow-forever-japanese@00ed4ac
+92317		58	wow-forever-japanese@00ed4ac
+92328		56	wow-forever-japanese@00ed4ac
+92329		60	wow-forever-japanese@00ed4ac
+92335		59	wow-forever-japanese@00ed4ac
+92343		55	wow-forever-japanese@00ed4ac
+92344		55	wow-forever-japanese@00ed4ac
+92345		55	wow-forever-japanese@00ed4ac
+92346		55	wow-forever-japanese@00ed4ac
+92401	15	22	questcache@71309
+92415		22	wow-forever-japanese@00ed4ac
+92421	15	22	questcache@71309
+92422	15	22	questcache@71309
+92432		33	wow-forever-japanese@00ed4ac
+92433		57	wow-forever-japanese@00ed4ac
+92434	30	34	questcache@71139
+92446		60	wow-forever-japanese@00ed4ac
+92449		58	wow-forever-japanese@00ed4ac
+92454		1	wow-forever-japanese@00ed4ac
+92456	24	33	questcache@71139
+92457	24	33	questcache@71139
+92458	24	33	questcache@71139
+92459		33	wow-forever-japanese@00ed4ac
+92460		1	wow-forever-japanese@00ed4ac
+92461		1	wow-forever-japanese@00ed4ac
+92462		2	wow-forever-japanese@00ed4ac
+92463		3	wow-forever-japanese@00ed4ac
+92464		3	wow-forever-japanese@00ed4ac
+92465		3	wow-forever-japanese@00ed4ac
+92466		4	wow-forever-japanese@00ed4ac
+92467		4	wow-forever-japanese@00ed4ac
+92468		4	wow-forever-japanese@00ed4ac
+92469		4	wow-forever-japanese@00ed4ac
+92470		5	wow-forever-japanese@00ed4ac
+92471		4	wow-forever-japanese@00ed4ac
+92472		5	wow-forever-japanese@00ed4ac
+92473		4	wow-forever-japanese@00ed4ac
+92474		2	wow-forever-japanese@00ed4ac
+92479		1	wow-forever-japanese@00ed4ac
+92480		6	wow-forever-japanese@00ed4ac
+92481		2	wow-forever-japanese@00ed4ac
+92482		2	wow-forever-japanese@00ed4ac
+92483		2	wow-forever-japanese@00ed4ac
+92484		2	wow-forever-japanese@00ed4ac
+92485		2	wow-forever-japanese@00ed4ac
+92489	24	33	questcache@71139
+92500		58	wow-forever-japanese@00ed4ac
+92514		6	wow-forever-japanese@00ed4ac
+92515		6	wow-forever-japanese@00ed4ac
+92516		7	wow-forever-japanese@00ed4ac
+92517		7	wow-forever-japanese@00ed4ac
+92519	30	36	questcache@71309
 92521			assente
-92528			assente
-92529			assente
-92532			assente
+92528		8	wow-forever-japanese@00ed4ac
+92529		8	wow-forever-japanese@00ed4ac
+92532		2	wow-forever-japanese@00ed4ac
+92533		60	wow-forever-japanese@00ed4ac
 92534			assente
-92544			assente
-92550			assente
-92551			assente
-92553			assente
-92579			assente
-92595			assente
-92596			assente
-92597			assente
-92598			assente
-92640			assente
-92642			assente
-92643			assente
-92644			assente
-92645			assente
-92646			assente
-92679			assente
-92682			assente
-92683			assente
-92684			assente
-92685			assente
-92693			assente
-92698			assente
-92699			assente
-92700			assente
-92701			assente
-92703			assente
-92706			assente
-92707			assente
-92708			assente
-92709			assente
-92727			assente
-92741			assente
-92742			assente
-92743			assente
-92744			assente
-92745			assente
-92747			assente
-92748			assente
-92749			assente
-92750			assente
-92751			assente
-92752			assente
-92753			assente
-92754			assente
-92755			assente
-92814			assente
-92817			assente
-92818			assente
-92819			assente
-92834			assente
-92840			assente
-92841			assente
-92844			assente
-92846			assente
-92847			assente
-92849			assente
-92850			assente
-92860			assente
-92867			assente
-92871			assente
-92872			assente
-92873			assente
-92880			assente
-92881			assente
-92893			assente
-92894			assente
-92909			assente
-92910			assente
-92911			assente
-92947			assente
-93034			assente
-93035			assente
-93036			assente
-93037			assente
-93041			assente
-93044			assente
-93045			assente
-93058			assente
-93062			assente
-93065			assente
-93066			assente
-93072			assente
-93089			assente
-93090			assente
-93122			assente
-93125			assente
-93128			assente
-93129			assente
-93159			assente
-93160			assente
-93165			assente
-93172			assente
-93173			assente
-93176			assente
-93188			assente
-93196			assente
-93224			assente
-93225			assente
-93226			assente
-93227			assente
-93317			assente
-93318			assente
-93319			assente
-93320			assente
-93429			assente
-93430			assente
-93459			assente
-93461			assente
-93464			assente
-93465			assente
-93552			assente
-93585			assente
-93663			assente
-93680			assente
-93689			assente
-93735			assente
-93736			assente
-93737			assente
-93738			assente
-93739			assente
-93740			assente
-93746			assente
-93791			assente
-93797			assente
-93835			assente
-93836			assente
-93862			assente
-93926			assente
-93927			assente
-93928			assente
-93948			assente
-93949			assente
-93951			assente
-93958			assente
-93963			assente
-94003			assente
-94004			assente
-94006			assente
-94007			assente
-94013			assente
-94050			assente
-94212			assente
-94213			assente
-94214			assente
-94215			assente
-94216			assente
-94217			assente
-94218			assente
-94219			assente
-94220			assente
-94221			assente
-94222			assente
-94223			assente
-94224			assente
-94225			assente
-94226			assente
-94227			assente
-94228			assente
-94229			assente
-94230			assente
-94231			assente
-94232			assente
-94233			assente
-94234			assente
-94235			assente
-94236			assente
-94237			assente
-94238			assente
-94239			assente
-94240			assente
-94241			assente
-94242			assente
-94243			assente
-94244			assente
-94245			assente
-94246			assente
-94247			assente
-94248			assente
-94249			assente
-94250			assente
-94251			assente
-94252			assente
-94253			assente
-94254			assente
-94255			assente
-94256			assente
-94257			assente
-94258			assente
-94259			assente
-94260			assente
-94261			assente
-94262			assente
-94263			assente
-94264			assente
-94265			assente
-94266			assente
-94267			assente
-94268			assente
-94269			assente
-94270			assente
-94271			assente
-94272			assente
-94273			assente
-94274			assente
-94275			assente
-94276			assente
-94277			assente
-94278			assente
-94279			assente
-94280			assente
-94281			assente
-94282			assente
-94283			assente
-94284			assente
-94285			assente
-94286			assente
-94287			assente
-94288			assente
-94289			assente
-94290			assente
-94291			assente
-94292			assente
-94293			assente
-94294			assente
-94295			assente
-94296			assente
-94297			assente
-94298			assente
-94299			assente
-94300			assente
-94301			assente
-94302			assente
-94303			assente
-94304			assente
-94305			assente
-94306			assente
-94307			assente
-94308			assente
-94309			assente
-94310			assente
-94311			assente
-94312			assente
-94313			assente
-94314			assente
-94315			assente
-94316			assente
-94317			assente
-94318			assente
-94319			assente
-94320			assente
-94321			assente
-94322			assente
-94323			assente
-94324			assente
-94325			assente
-94326			assente
-94327			assente
-94328			assente
-94329			assente
-94330			assente
-94331			assente
-94332			assente
-94333			assente
-94334			assente
-94335			assente
-94336			assente
-94337			assente
-94338			assente
-94339			assente
-94340			assente
-94341			assente
-94342			assente
-94343			assente
-94344			assente
-94345			assente
-94346			assente
-94347			assente
-94348			assente
-94349			assente
-94350			assente
-94351			assente
-94352			assente
-94353			assente
-94354			assente
-94355			assente
-94356			assente
-94357			assente
-94358			assente
-94359			assente
-94360			assente
-94369			assente
-94373			assente
-94374			assente
-94375			assente
-94411			assente
-94413			assente
-94414			assente
-94427			assente
-94434			assente
-94435			assente
-94436			assente
-94438			assente
-94440			assente
-94441			assente
-94449			assente
-94465			assente
-94466			assente
-94467			assente
-94468			assente
-94472			assente
-94473			assente
-94484			assente
-94485			assente
-94486			assente
-94487			assente
-94488			assente
-94489			assente
-94490			assente
-94491			assente
-94493			assente
-94494			assente
-94495			assente
-94497			assente
-94499			assente
-94500			assente
-94501			assente
-94502			assente
-94503			assente
-94505			assente
-94559			assente
-94568			assente
-94616			assente
-94638			assente
-94773			assente
-94774			assente
-94775			assente
-94776			assente
-94777			assente
-94778			assente
-94779			assente
-94789			assente
-94792			assente
-94793			assente
-94817			assente
-94818			assente
-94819			assente
-94820			assente
-94821			assente
-94822			assente
-94823			assente
-94824			assente
-94825			assente
-94826			assente
-94863			assente
-94864			assente
-94872			assente
-94873			assente
-94896			assente
-94897			assente
-94898			assente
-94901			assente
-94902			assente
-94911			assente
-94912			assente
-94913			assente
-94914			assente
-94946			assente
-94947			assente
-94978			assente
-94979			assente
-95034			assente
-95036			assente
-95041			assente
-95042			assente
-95065			assente
-95111			assente
-95125			assente
-95126			assente
-95140			assente
-95161			assente
-95189			assente
-95195			assente
-95204			assente
-95212			assente
-95213			assente
-95214			assente
-95216			assente
-95217			assente
-95250			assente
-95314			assente
-95328			assente
-95349			assente
-95350			assente
-95384			assente
-95494			assente
-95495			assente
-95507			assente
-95508			assente
-95534			assente
-95621			assente
-95646			assente
-95647			assente
-95663			assente
-95664			assente
-95682			assente
-95697			assente
-95737			assente
-95748			assente
-95770			assente
-95771			assente
-95772			assente
-95773			assente
-95774			assente
-95775			assente
-95776			assente
-95787			assente
-95788			assente
-95795			assente
-95803			assente
-95805			assente
-95809			assente
-95810			assente
-95816			assente
-95817			assente
-95818			assente
-95819			assente
-95883			assente
-95884			assente
-95885			assente
-95981			assente
-95998			assente
-95999			assente
-96016			assente
-96031			assente
-96044			assente
-96045			assente
-96046			assente
-96047			assente
-96050			assente
-96055			assente
-96056			assente
-96057			assente
-96058			assente
-96059			assente
-96101			assente
-96102			assente
-96130			assente
-96135			assente
-96136			assente
-96137			assente
-96138			assente
-96139			assente
-96204			assente
-96222			assente
-96241			assente
-96243			assente
-96259			assente
-96260			assente
-96261			assente
-96264			assente
-96294			assente
-96339			assente
-96383			assente
-96390			assente
-96391			assente
-96392			assente
-96393			assente
-96394			assente
-96395			assente
-96403			assente
-96408			assente
-96604			assente
-96605			assente
-96606			assente
-96607			assente
-96608			assente
-96626			assente
-96627			assente
-96628			assente
-96629			assente
-96630			assente
-96634			assente
-96638			assente
-96646			assente
-96652			assente
-96655			assente
-96656			assente
-96658			assente
-96659			assente
-96661			assente
+92544		5	wow-forever-japanese@00ed4ac
+92550		8	wow-forever-japanese@00ed4ac
+92551		8	wow-forever-japanese@00ed4ac
+92553		6	wow-forever-japanese@00ed4ac
+92579		8	wow-forever-japanese@00ed4ac
+92591		59	wow-forever-japanese@00ed4ac
+92592		59	wow-forever-japanese@00ed4ac
+92593		59	wow-forever-japanese@00ed4ac
+92594		56	wow-forever-japanese@00ed4ac
+92595		6	wow-forever-japanese@00ed4ac
+92596		6	wow-forever-japanese@00ed4ac
+92597		4	wow-forever-japanese@00ed4ac
+92598		4	wow-forever-japanese@00ed4ac
+92609		57	wow-forever-japanese@00ed4ac
+92612		58	wow-forever-japanese@00ed4ac
+92640		11	wow-forever-japanese@00ed4ac
+92642		11	wow-forever-japanese@00ed4ac
+92643		11	wow-forever-japanese@00ed4ac
+92644		11	wow-forever-japanese@00ed4ac
+92645		11	wow-forever-japanese@00ed4ac
+92646		12	wow-forever-japanese@00ed4ac
+92679		9	wow-forever-japanese@00ed4ac
+92682		9	wow-forever-japanese@00ed4ac
+92683		9	wow-forever-japanese@00ed4ac
+92684		9	wow-forever-japanese@00ed4ac
+92685		9	wow-forever-japanese@00ed4ac
+92693		9	wow-forever-japanese@00ed4ac
+92698		9	wow-forever-japanese@00ed4ac
+92699		9	wow-forever-japanese@00ed4ac
+92700		9	wow-forever-japanese@00ed4ac
+92701		9	wow-forever-japanese@00ed4ac
+92702		56	wow-forever-japanese@00ed4ac
+92703		9	wow-forever-japanese@00ed4ac
+92706	15	20	questcache@71037
+92707	30	33	questcache@71139
+92708		12	wow-forever-japanese@00ed4ac
+92709		12	wow-forever-japanese@00ed4ac
+92727		10	wow-forever-japanese@00ed4ac
+92741		13	wow-forever-japanese@00ed4ac
+92742		12	wow-forever-japanese@00ed4ac
+92743		40	wow-forever-japanese@00ed4ac
+92744		12	wow-forever-japanese@00ed4ac
+92745		14	wow-forever-japanese@00ed4ac
+92747		15	wow-forever-japanese@00ed4ac
+92748		16	wow-forever-japanese@00ed4ac
+92749		16	wow-forever-japanese@00ed4ac
+92750		16	wow-forever-japanese@00ed4ac
+92751		16	wow-forever-japanese@00ed4ac
+92752		16	wow-forever-japanese@00ed4ac
+92753	9	18	questcache@70959
+92754		35	wow-forever-japanese@00ed4ac
+92755	30	35	questcache@71309
+92811		60	wow-forever-japanese@00ed4ac
+92812		60	wow-forever-japanese@00ed4ac
+92814	30	35	questcache@71309
+92817	30	35	questcache@71309
+92818		35	wow-forever-japanese@00ed4ac
+92819		18	wow-forever-japanese@00ed4ac
+92833		60	wow-forever-japanese@00ed4ac
+92834		11	wow-forever-japanese@00ed4ac
+92840		11	wow-forever-japanese@00ed4ac
+92841		40	wow-forever-japanese@00ed4ac
+92842		55	wow-forever-japanese@00ed4ac
+92844		42	wow-forever-japanese@00ed4ac
+92846		40	wow-forever-japanese@00ed4ac
+92847		42	wow-forever-japanese@00ed4ac
+92849		10	wow-forever-japanese@00ed4ac
+92850		10	wow-forever-japanese@00ed4ac
+92858		43	wow-forever-japanese@00ed4ac
+92859		60	wow-forever-japanese@00ed4ac
+92860		12	wow-forever-japanese@00ed4ac
+92867		39	wow-forever-japanese@00ed4ac
+92871		11	wow-forever-japanese@00ed4ac
+92872		38	wow-forever-japanese@00ed4ac
+92873		41	wow-forever-japanese@00ed4ac
+92878		43	wow-forever-japanese@00ed4ac
+92880		11	wow-forever-japanese@00ed4ac
+92881		11	wow-forever-japanese@00ed4ac
+92893		42	wow-forever-japanese@00ed4ac
+92894		40	wow-forever-japanese@00ed4ac
+92909		15	wow-forever-japanese@00ed4ac
+92910		15	wow-forever-japanese@00ed4ac
+92911		15	wow-forever-japanese@00ed4ac
+92914		43	wow-forever-japanese@00ed4ac
+92947		12	wow-forever-japanese@00ed4ac
+92959		56	wow-forever-japanese@00ed4ac
+92960		59	wow-forever-japanese@00ed4ac
+93016		43	wow-forever-japanese@00ed4ac
+93030		58	wow-forever-japanese@00ed4ac
+93034		38	wow-forever-japanese@00ed4ac
+93035		38	wow-forever-japanese@00ed4ac
+93036		8	wow-forever-japanese@00ed4ac
+93037		40	wow-forever-japanese@00ed4ac
+93041		38	wow-forever-japanese@00ed4ac
+93044		38	wow-forever-japanese@00ed4ac
+93045		38	wow-forever-japanese@00ed4ac
+93058		42	wow-forever-japanese@00ed4ac
+93062		42	wow-forever-japanese@00ed4ac
+93065		12	wow-forever-japanese@00ed4ac
+93066		43	wow-forever-japanese@00ed4ac
+93072		43	wow-forever-japanese@00ed4ac
+93089		13	wow-forever-japanese@00ed4ac
+93090		13	wow-forever-japanese@00ed4ac
+93122		43	wow-forever-japanese@00ed4ac
+93125		43	wow-forever-japanese@00ed4ac
+93127		60	wow-forever-japanese@00ed4ac
+93128		42	wow-forever-japanese@00ed4ac
+93129		43	wow-forever-japanese@00ed4ac
+93159		13	wow-forever-japanese@00ed4ac
+93160	8	13	questcache@70938
+93161		60	wow-forever-japanese@00ed4ac
+93162		50	wow-forever-japanese@00ed4ac
+93163		50	wow-forever-japanese@00ed4ac
+93165		13	wow-forever-japanese@00ed4ac
+93172	8	13	questcache@70938
+93173		11	wow-forever-japanese@00ed4ac
+93176	25	35	questcache@71037
+93188		43	wow-forever-japanese@00ed4ac
+93196		42	wow-forever-japanese@00ed4ac
+93197		58	wow-forever-japanese@00ed4ac
+93224	30	40	questcache@71309
+93225	30	40	questcache@71309
+93226	30	45	questcache@71309
+93227	30	45	questcache@71309
+93269		58	wow-forever-japanese@00ed4ac
+93317		9	wow-forever-japanese@00ed4ac
+93318		9	wow-forever-japanese@00ed4ac
+93319		7	wow-forever-japanese@00ed4ac
+93320		11	wow-forever-japanese@00ed4ac
+93341		43	wow-forever-japanese@00ed4ac
+93362		43	wow-forever-japanese@00ed4ac
+93383		57	wow-forever-japanese@00ed4ac
+93394		43	wow-forever-japanese@00ed4ac
+93404		49	wow-forever-japanese@00ed4ac
+93406		56	wow-forever-japanese@00ed4ac
+93407		60	wow-forever-japanese@00ed4ac
+93422		60	wow-forever-japanese@00ed4ac
+93429		35	wow-forever-japanese@00ed4ac
+93430	30	35	questcache@71037
+93443	36	36	questcache@71309
+93444		60	wow-forever-japanese@00ed4ac
+93450		42	wow-forever-japanese@00ed4ac
+93451		42	wow-forever-japanese@00ed4ac
+93459		13	wow-forever-japanese@00ed4ac
+93461		6	wow-forever-japanese@00ed4ac
+93464		38	wow-forever-japanese@00ed4ac
+93465		40	wow-forever-japanese@00ed4ac
+93510		58	wow-forever-japanese@00ed4ac
+93521		60	wow-forever-japanese@00ed4ac
+93546		42	wow-forever-japanese@00ed4ac
+93547		60	wow-forever-japanese@00ed4ac
+93551		58	wow-forever-japanese@00ed4ac
+93552		4	wow-forever-japanese@00ed4ac
+93567		58	wow-forever-japanese@00ed4ac
+93568		45	wow-forever-japanese@00ed4ac
+93572		55	wow-forever-japanese@00ed4ac
+93574		45	wow-forever-japanese@00ed4ac
+93584		60	wow-forever-japanese@00ed4ac
+93585		34	wow-forever-japanese@00ed4ac
+93594		43	wow-forever-japanese@00ed4ac
+93601		45	wow-forever-japanese@00ed4ac
+93604		45	wow-forever-japanese@00ed4ac
+93606		45	wow-forever-japanese@00ed4ac
+93609		45	wow-forever-japanese@00ed4ac
+93615		57	wow-forever-japanese@00ed4ac
+93617		57	wow-forever-japanese@00ed4ac
+93644		45	wow-forever-japanese@00ed4ac
+93663	30	35	questcache@71309
+93678		40	wow-forever-japanese@00ed4ac
+93679		55	wow-forever-japanese@00ed4ac
+93680	30	33	questcache@71139
+93684		55	wow-forever-japanese@00ed4ac
+93685		55	wow-forever-japanese@00ed4ac
+93686		55	wow-forever-japanese@00ed4ac
+93689		33	wow-forever-japanese@00ed4ac
+93733		60	wow-forever-japanese@00ed4ac
+93735		9	wow-forever-japanese@00ed4ac
+93736		9	wow-forever-japanese@00ed4ac
+93737		9	wow-forever-japanese@00ed4ac
+93738		9	wow-forever-japanese@00ed4ac
+93739		13	wow-forever-japanese@00ed4ac
+93740		11	wow-forever-japanese@00ed4ac
+93746		9	wow-forever-japanese@00ed4ac
+93747		56	wow-forever-japanese@00ed4ac
+93759		56	wow-forever-japanese@00ed4ac
+93773		58	wow-forever-japanese@00ed4ac
+93786	35	36	questcache@71309
+93787	36	36	questcache@71309
+93788	36	38	questcache@71309
+93791		10	wow-forever-japanese@00ed4ac
+93797		10	wow-forever-japanese@00ed4ac
+93825		57	wow-forever-japanese@00ed4ac
+93826		57	wow-forever-japanese@00ed4ac
+93827		58	wow-forever-japanese@00ed4ac
+93828		57	wow-forever-japanese@00ed4ac
+93830		57	wow-forever-japanese@00ed4ac
+93831		57	wow-forever-japanese@00ed4ac
+93832		58	wow-forever-japanese@00ed4ac
+93833		57	wow-forever-japanese@00ed4ac
+93834		57	wow-forever-japanese@00ed4ac
+93835		12	wow-forever-japanese@00ed4ac
+93836		12	wow-forever-japanese@00ed4ac
+93848		60	wow-forever-japanese@00ed4ac
+93862		60	wow-forever-japanese@00ed4ac
+93926		8	wow-forever-japanese@00ed4ac
+93927		8	wow-forever-japanese@00ed4ac
+93928		15	wow-forever-japanese@00ed4ac
+93948		9	wow-forever-japanese@00ed4ac
+93949		8	wow-forever-japanese@00ed4ac
+93951		7	wow-forever-japanese@00ed4ac
+93952		57	wow-forever-japanese@00ed4ac
+93958		12	wow-forever-japanese@00ed4ac
+93963		13	wow-forever-japanese@00ed4ac
+93971		45	wow-forever-japanese@00ed4ac
+93976	36	36	questcache@71309
+94003		10	wow-forever-japanese@00ed4ac
+94004		60	wow-forever-japanese@00ed4ac
+94006		10	wow-forever-japanese@00ed4ac
+94007		10	wow-forever-japanese@00ed4ac
+94013		10	wow-forever-japanese@00ed4ac
+94050		10	wow-forever-japanese@00ed4ac
+94212	1	60	questcache@71309
+94213		60	wow-forever-japanese@00ed4ac
+94214		60	wow-forever-japanese@00ed4ac
+94215		60	wow-forever-japanese@00ed4ac
+94216		60	wow-forever-japanese@00ed4ac
+94217		60	wow-forever-japanese@00ed4ac
+94218		60	wow-forever-japanese@00ed4ac
+94219		60	wow-forever-japanese@00ed4ac
+94220	1	60	questcache@71139
+94221	1	60	questcache@70938
+94222		60	wow-forever-japanese@00ed4ac
+94223		60	wow-forever-japanese@00ed4ac
+94224		60	wow-forever-japanese@00ed4ac
+94225		60	wow-forever-japanese@00ed4ac
+94226		60	wow-forever-japanese@00ed4ac
+94227		60	wow-forever-japanese@00ed4ac
+94228		60	wow-forever-japanese@00ed4ac
+94229		60	wow-forever-japanese@00ed4ac
+94230	1	60	questcache@70959
+94231		60	wow-forever-japanese@00ed4ac
+94232		60	wow-forever-japanese@00ed4ac
+94233		60	wow-forever-japanese@00ed4ac
+94234		60	wow-forever-japanese@00ed4ac
+94235		60	wow-forever-japanese@00ed4ac
+94236		60	wow-forever-japanese@00ed4ac
+94237		60	wow-forever-japanese@00ed4ac
+94238		60	wow-forever-japanese@00ed4ac
+94239		60	wow-forever-japanese@00ed4ac
+94240		60	wow-forever-japanese@00ed4ac
+94241		60	wow-forever-japanese@00ed4ac
+94242		60	wow-forever-japanese@00ed4ac
+94243	1	60	questcache@70959
+94244		60	wow-forever-japanese@00ed4ac
+94245		60	wow-forever-japanese@00ed4ac
+94246		60	wow-forever-japanese@00ed4ac
+94247		60	wow-forever-japanese@00ed4ac
+94248		60	wow-forever-japanese@00ed4ac
+94249		60	wow-forever-japanese@00ed4ac
+94250		60	wow-forever-japanese@00ed4ac
+94251		60	wow-forever-japanese@00ed4ac
+94252		60	wow-forever-japanese@00ed4ac
+94253		60	wow-forever-japanese@00ed4ac
+94254		60	wow-forever-japanese@00ed4ac
+94255		60	wow-forever-japanese@00ed4ac
+94256		60	wow-forever-japanese@00ed4ac
+94257		60	wow-forever-japanese@00ed4ac
+94258		60	wow-forever-japanese@00ed4ac
+94259		60	wow-forever-japanese@00ed4ac
+94260		60	wow-forever-japanese@00ed4ac
+94261		60	wow-forever-japanese@00ed4ac
+94262		60	wow-forever-japanese@00ed4ac
+94263		60	wow-forever-japanese@00ed4ac
+94264		60	wow-forever-japanese@00ed4ac
+94265		60	wow-forever-japanese@00ed4ac
+94266		60	wow-forever-japanese@00ed4ac
+94267		60	wow-forever-japanese@00ed4ac
+94268		60	wow-forever-japanese@00ed4ac
+94269		60	wow-forever-japanese@00ed4ac
+94270		60	wow-forever-japanese@00ed4ac
+94271		60	wow-forever-japanese@00ed4ac
+94272		60	wow-forever-japanese@00ed4ac
+94273		60	wow-forever-japanese@00ed4ac
+94274		60	wow-forever-japanese@00ed4ac
+94275		60	wow-forever-japanese@00ed4ac
+94276		60	wow-forever-japanese@00ed4ac
+94277		60	wow-forever-japanese@00ed4ac
+94278		60	wow-forever-japanese@00ed4ac
+94279		60	wow-forever-japanese@00ed4ac
+94280		60	wow-forever-japanese@00ed4ac
+94281		60	wow-forever-japanese@00ed4ac
+94282		60	wow-forever-japanese@00ed4ac
+94283		60	wow-forever-japanese@00ed4ac
+94284		60	wow-forever-japanese@00ed4ac
+94285		60	wow-forever-japanese@00ed4ac
+94286		60	wow-forever-japanese@00ed4ac
+94287		60	wow-forever-japanese@00ed4ac
+94288		60	wow-forever-japanese@00ed4ac
+94289		60	wow-forever-japanese@00ed4ac
+94290		60	wow-forever-japanese@00ed4ac
+94291		60	wow-forever-japanese@00ed4ac
+94292		60	wow-forever-japanese@00ed4ac
+94293		60	wow-forever-japanese@00ed4ac
+94294		60	wow-forever-japanese@00ed4ac
+94295		60	wow-forever-japanese@00ed4ac
+94296		60	wow-forever-japanese@00ed4ac
+94297		60	wow-forever-japanese@00ed4ac
+94298		60	wow-forever-japanese@00ed4ac
+94299		60	wow-forever-japanese@00ed4ac
+94300		60	wow-forever-japanese@00ed4ac
+94301		60	wow-forever-japanese@00ed4ac
+94302		60	wow-forever-japanese@00ed4ac
+94303		60	wow-forever-japanese@00ed4ac
+94304		60	wow-forever-japanese@00ed4ac
+94305		60	wow-forever-japanese@00ed4ac
+94306		60	wow-forever-japanese@00ed4ac
+94307		60	wow-forever-japanese@00ed4ac
+94308		60	wow-forever-japanese@00ed4ac
+94309		60	wow-forever-japanese@00ed4ac
+94310		60	wow-forever-japanese@00ed4ac
+94311		60	wow-forever-japanese@00ed4ac
+94312		60	wow-forever-japanese@00ed4ac
+94313		60	wow-forever-japanese@00ed4ac
+94314		60	wow-forever-japanese@00ed4ac
+94315		60	wow-forever-japanese@00ed4ac
+94316		60	wow-forever-japanese@00ed4ac
+94317		60	wow-forever-japanese@00ed4ac
+94318		60	wow-forever-japanese@00ed4ac
+94319		60	wow-forever-japanese@00ed4ac
+94320		60	wow-forever-japanese@00ed4ac
+94321		60	wow-forever-japanese@00ed4ac
+94322		60	wow-forever-japanese@00ed4ac
+94323		60	wow-forever-japanese@00ed4ac
+94324		60	wow-forever-japanese@00ed4ac
+94325		60	wow-forever-japanese@00ed4ac
+94326		60	wow-forever-japanese@00ed4ac
+94327		60	wow-forever-japanese@00ed4ac
+94328		60	wow-forever-japanese@00ed4ac
+94329		60	wow-forever-japanese@00ed4ac
+94330		60	wow-forever-japanese@00ed4ac
+94331		60	wow-forever-japanese@00ed4ac
+94332		60	wow-forever-japanese@00ed4ac
+94333		60	wow-forever-japanese@00ed4ac
+94334		60	wow-forever-japanese@00ed4ac
+94335		60	wow-forever-japanese@00ed4ac
+94336		60	wow-forever-japanese@00ed4ac
+94337		60	wow-forever-japanese@00ed4ac
+94338		60	wow-forever-japanese@00ed4ac
+94339		60	wow-forever-japanese@00ed4ac
+94340		60	wow-forever-japanese@00ed4ac
+94341		60	wow-forever-japanese@00ed4ac
+94342		60	wow-forever-japanese@00ed4ac
+94343		60	wow-forever-japanese@00ed4ac
+94344		60	wow-forever-japanese@00ed4ac
+94345		60	wow-forever-japanese@00ed4ac
+94346		60	wow-forever-japanese@00ed4ac
+94347		60	wow-forever-japanese@00ed4ac
+94348		60	wow-forever-japanese@00ed4ac
+94349		60	wow-forever-japanese@00ed4ac
+94350		60	wow-forever-japanese@00ed4ac
+94351		60	wow-forever-japanese@00ed4ac
+94352		60	wow-forever-japanese@00ed4ac
+94353		60	wow-forever-japanese@00ed4ac
+94354		60	wow-forever-japanese@00ed4ac
+94355		60	wow-forever-japanese@00ed4ac
+94356		60	wow-forever-japanese@00ed4ac
+94357		60	wow-forever-japanese@00ed4ac
+94358		60	wow-forever-japanese@00ed4ac
+94359		60	wow-forever-japanese@00ed4ac
+94360		60	wow-forever-japanese@00ed4ac
+94369		12	wow-forever-japanese@00ed4ac
+94373		4	wow-forever-japanese@00ed4ac
+94374		4	wow-forever-japanese@00ed4ac
+94375		4	wow-forever-japanese@00ed4ac
+94399		60	wow-forever-japanese@00ed4ac
+94400		60	wow-forever-japanese@00ed4ac
+94411		6	wow-forever-japanese@00ed4ac
+94413		6	wow-forever-japanese@00ed4ac
+94414		2	wow-forever-japanese@00ed4ac
+94427		12	wow-forever-japanese@00ed4ac
+94434		12	wow-forever-japanese@00ed4ac
+94435		12	wow-forever-japanese@00ed4ac
+94436		12	wow-forever-japanese@00ed4ac
+94438		12	wow-forever-japanese@00ed4ac
+94440		12	wow-forever-japanese@00ed4ac
+94441		12	wow-forever-japanese@00ed4ac
+94449		10	wow-forever-japanese@00ed4ac
+94465		11	wow-forever-japanese@00ed4ac
+94466		14	wow-forever-japanese@00ed4ac
+94467		14	wow-forever-japanese@00ed4ac
+94468		14	wow-forever-japanese@00ed4ac
+94472		4	wow-forever-japanese@00ed4ac
+94473		13	wow-forever-japanese@00ed4ac
+94479		56	wow-forever-japanese@00ed4ac
+94480	36	36	questcache@71309
+94481		38	wow-forever-japanese@00ed4ac
+94483	36	39	questcache@71309
+94484		11	wow-forever-japanese@00ed4ac
+94485		12	wow-forever-japanese@00ed4ac
+94486		11	wow-forever-japanese@00ed4ac
+94487		11	wow-forever-japanese@00ed4ac
+94488		11	wow-forever-japanese@00ed4ac
+94489		12	wow-forever-japanese@00ed4ac
+94490		12	wow-forever-japanese@00ed4ac
+94491		12	wow-forever-japanese@00ed4ac
+94493		11	wow-forever-japanese@00ed4ac
+94494		20	wow-forever-japanese@00ed4ac
+94495		22	wow-forever-japanese@00ed4ac
+94497		22	wow-forever-japanese@00ed4ac
+94499		22	wow-forever-japanese@00ed4ac
+94500		23	wow-forever-japanese@00ed4ac
+94501		23	wow-forever-japanese@00ed4ac
+94502		23	wow-forever-japanese@00ed4ac
+94503		23	wow-forever-japanese@00ed4ac
+94504		57	wow-forever-japanese@00ed4ac
+94505		23	wow-forever-japanese@00ed4ac
+94532	36	38	questcache@71309
+94533	36	40	questcache@71309
+94535	36	38	questcache@71309
+94556	36	42	questcache@71309
+94559		11	wow-forever-japanese@00ed4ac
+94568		11	wow-forever-japanese@00ed4ac
+94613		38	wow-forever-japanese@00ed4ac
+94614		38	wow-forever-japanese@00ed4ac
+94615		38	wow-forever-japanese@00ed4ac
+94616		20	wow-forever-japanese@00ed4ac
+94617		38	wow-forever-japanese@00ed4ac
+94618		38	wow-forever-japanese@00ed4ac
+94638		10	wow-forever-japanese@00ed4ac
+94668		41	wow-forever-japanese@00ed4ac
+94669		41	wow-forever-japanese@00ed4ac
+94670		41	wow-forever-japanese@00ed4ac
+94672		41	wow-forever-japanese@00ed4ac
+94678		38	wow-forever-japanese@00ed4ac
+94679		40	wow-forever-japanese@00ed4ac
+94680		41	wow-forever-japanese@00ed4ac
+94727		40	wow-forever-japanese@00ed4ac
+94733		41	wow-forever-japanese@00ed4ac
+94734		41	wow-forever-japanese@00ed4ac
+94737		41	wow-forever-japanese@00ed4ac
+94739		42	wow-forever-japanese@00ed4ac
+94744		43	wow-forever-japanese@00ed4ac
+94745		44	wow-forever-japanese@00ed4ac
+94748		44	wow-forever-japanese@00ed4ac
+94768	38	46	questcache@71309
+94773		10	wow-forever-japanese@00ed4ac
+94774		10	wow-forever-japanese@00ed4ac
+94775		10	wow-forever-japanese@00ed4ac
+94776		10	wow-forever-japanese@00ed4ac
+94777		10	wow-forever-japanese@00ed4ac
+94778		10	wow-forever-japanese@00ed4ac
+94779		10	wow-forever-japanese@00ed4ac
+94782		57	wow-forever-japanese@00ed4ac
+94789		30	wow-forever-japanese@00ed4ac
+94792		10	wow-forever-japanese@00ed4ac
+94793		10	wow-forever-japanese@00ed4ac
+94817		10	wow-forever-japanese@00ed4ac
+94818		20	wow-forever-japanese@00ed4ac
+94819		20	wow-forever-japanese@00ed4ac
+94820		20	wow-forever-japanese@00ed4ac
+94821		10	wow-forever-japanese@00ed4ac
+94822		10	wow-forever-japanese@00ed4ac
+94823		10	wow-forever-japanese@00ed4ac
+94824		10	wow-forever-japanese@00ed4ac
+94825		10	wow-forever-japanese@00ed4ac
+94826		10	wow-forever-japanese@00ed4ac
+94829		40	wow-forever-japanese@00ed4ac
+94832		58	wow-forever-japanese@00ed4ac
+94841	36	38	questcache@71309
+94842		38	wow-forever-japanese@00ed4ac
+94843		38	wow-forever-japanese@00ed4ac
+94857		39	wow-forever-japanese@00ed4ac
+94858		40	wow-forever-japanese@00ed4ac
+94861		39	wow-forever-japanese@00ed4ac
+94863		10	wow-forever-japanese@00ed4ac
+94864		10	wow-forever-japanese@00ed4ac
+94872	30	45	questcache@71309
+94873	30	45	questcache@71309
+94877		40	wow-forever-japanese@00ed4ac
+94879		40	wow-forever-japanese@00ed4ac
+94881		38	wow-forever-japanese@00ed4ac
+94884		41	wow-forever-japanese@00ed4ac
+94885		40	wow-forever-japanese@00ed4ac
+94886		44	wow-forever-japanese@00ed4ac
+94887		47	wow-forever-japanese@00ed4ac
+94888		44	wow-forever-japanese@00ed4ac
+94889		44	wow-forever-japanese@00ed4ac
+94890		46	wow-forever-japanese@00ed4ac
+94891		46	wow-forever-japanese@00ed4ac
+94892		47	wow-forever-japanese@00ed4ac
+94893		47	wow-forever-japanese@00ed4ac
+94894		45	wow-forever-japanese@00ed4ac
+94895	36	38	questcache@71309
+94896		11	wow-forever-japanese@00ed4ac
+94897		11	wow-forever-japanese@00ed4ac
+94898		11	wow-forever-japanese@00ed4ac
+94901		11	wow-forever-japanese@00ed4ac
+94902		11	wow-forever-japanese@00ed4ac
+94907		44	wow-forever-japanese@00ed4ac
+94911		10	wow-forever-japanese@00ed4ac
+94912		10	wow-forever-japanese@00ed4ac
+94913		10	wow-forever-japanese@00ed4ac
+94914		10	wow-forever-japanese@00ed4ac
+94923		38	wow-forever-japanese@00ed4ac
+94924		39	wow-forever-japanese@00ed4ac
+94925		39	wow-forever-japanese@00ed4ac
+94926		45	wow-forever-japanese@00ed4ac
+94927		44	wow-forever-japanese@00ed4ac
+94928		39	wow-forever-japanese@00ed4ac
+94929		38	wow-forever-japanese@00ed4ac
+94930	36	38	questcache@71309
+94931		38	wow-forever-japanese@00ed4ac
+94946		13	wow-forever-japanese@00ed4ac
+94947		13	wow-forever-japanese@00ed4ac
+94961	36	40	questcache@71309
+94962		42	wow-forever-japanese@00ed4ac
+94963		40	wow-forever-japanese@00ed4ac
+94964		43	wow-forever-japanese@00ed4ac
+94965		44	wow-forever-japanese@00ed4ac
+94968		45	wow-forever-japanese@00ed4ac
+94969		42	wow-forever-japanese@00ed4ac
+94971		40	wow-forever-japanese@00ed4ac
+94972		44	wow-forever-japanese@00ed4ac
+94973		41	wow-forever-japanese@00ed4ac
+94974		41	wow-forever-japanese@00ed4ac
+94975		42	wow-forever-japanese@00ed4ac
+94978		10	wow-forever-japanese@00ed4ac
+94979		10	wow-forever-japanese@00ed4ac
+94980		41	wow-forever-japanese@00ed4ac
+94981		41	wow-forever-japanese@00ed4ac
+94982		45	wow-forever-japanese@00ed4ac
+94983		42	wow-forever-japanese@00ed4ac
+94984		44	wow-forever-japanese@00ed4ac
+94992		38	wow-forever-japanese@00ed4ac
+94997		42	wow-forever-japanese@00ed4ac
+94998		42	wow-forever-japanese@00ed4ac
+94999		36	wow-forever-japanese@00ed4ac
+95006		58	wow-forever-japanese@00ed4ac
+95026		58	wow-forever-japanese@00ed4ac
+95027		57	wow-forever-japanese@00ed4ac
+95033	40	41	questcache@71309
+95034		24	wow-forever-japanese@00ed4ac
+95036	20	25	questcache@70959
+95041		10	wow-forever-japanese@00ed4ac
+95042		25	wow-forever-japanese@00ed4ac
+95056		42	wow-forever-japanese@00ed4ac
+95059		36	wow-forever-japanese@00ed4ac
+95062	36	36	questcache@71309
+95063		45	wow-forever-japanese@00ed4ac
+95064		39	wow-forever-japanese@00ed4ac
+95065		12	wow-forever-japanese@00ed4ac
+95066		39	wow-forever-japanese@00ed4ac
+95107		58	wow-forever-japanese@00ed4ac
+95108		58	wow-forever-japanese@00ed4ac
+95111		25	wow-forever-japanese@00ed4ac
+95118	36	41	questcache@71309
+95119	38	43	questcache@71309
+95120	36	42	questcache@71309
+95121	36	40	questcache@71309
+95122	38	44	questcache@71309
+95123	38	44	questcache@71309
+95124	38	45	questcache@71309
+95125		25	wow-forever-japanese@00ed4ac
+95126		25	wow-forever-japanese@00ed4ac
+95140	20	26	questcache@70959
+95141		38	wow-forever-japanese@00ed4ac
+95143		38	wow-forever-japanese@00ed4ac
+95144	36	38	questcache@71139
+95147		37	wow-forever-japanese@00ed4ac
+95148		37	wow-forever-japanese@00ed4ac
+95156		37	wow-forever-japanese@00ed4ac
+95161		22	wow-forever-japanese@00ed4ac
+95162		41	wow-forever-japanese@00ed4ac
+95163		40	wow-forever-japanese@00ed4ac
+95165	38	44	questcache@71309
+95181		42	wow-forever-japanese@00ed4ac
+95183		41	wow-forever-japanese@00ed4ac
+95184		38	wow-forever-japanese@00ed4ac
+95189	15	22	questcache@71309
+95194		53	wow-forever-japanese@00ed4ac
+95195		22	wow-forever-japanese@00ed4ac
+95196		53	wow-forever-japanese@00ed4ac
+95198		53	wow-forever-japanese@00ed4ac
+95204	15	22	questcache@71309
+95212		10	wow-forever-japanese@00ed4ac
+95213		10	wow-forever-japanese@00ed4ac
+95214		10	wow-forever-japanese@00ed4ac
+95216	15	22	questcache@71309
+95217		10	wow-forever-japanese@00ed4ac
+95218		56	wow-forever-japanese@00ed4ac
+95219		41	wow-forever-japanese@00ed4ac
+95248		59	wow-forever-japanese@00ed4ac
+95250		21	wow-forever-japanese@00ed4ac
+95254	36	42	questcache@71309
+95260	38	42	questcache@71309
+95261	38	42	questcache@71309
+95262		53	wow-forever-japanese@00ed4ac
+95263		53	wow-forever-japanese@00ed4ac
+95264		53	wow-forever-japanese@00ed4ac
+95267	38	42	questcache@71309
+95273		59	wow-forever-japanese@00ed4ac
+95278		45	wow-forever-japanese@00ed4ac
+95283		53	wow-forever-japanese@00ed4ac
+95284		53	wow-forever-japanese@00ed4ac
+95285		53	wow-forever-japanese@00ed4ac
+95288	38	43	questcache@71309
+95293	38	42	questcache@71309
+95294	38	42	questcache@71309
+95295	36	40	questcache@71309
+95296	36	40	questcache@71309
+95309		53	wow-forever-japanese@00ed4ac
+95312		40	wow-forever-japanese@00ed4ac
+95314	7	10	questcache@71309
+95315		38	wow-forever-japanese@00ed4ac
+95316		57	wow-forever-japanese@00ed4ac
+95317		57	wow-forever-japanese@00ed4ac
+95318		57	wow-forever-japanese@00ed4ac
+95319		57	wow-forever-japanese@00ed4ac
+95320		57	wow-forever-japanese@00ed4ac
+95321		40	wow-forever-japanese@00ed4ac
+95322		40	wow-forever-japanese@00ed4ac
+95325		40	wow-forever-japanese@00ed4ac
+95326		39	wow-forever-japanese@00ed4ac
+95327		40	wow-forever-japanese@00ed4ac
+95328		13	wow-forever-japanese@00ed4ac
+95329		38	wow-forever-japanese@00ed4ac
+95330		37	wow-forever-japanese@00ed4ac
+95349		13	wow-forever-japanese@00ed4ac
+95350		13	wow-forever-japanese@00ed4ac
+95378		58	wow-forever-japanese@00ed4ac
+95379		58	wow-forever-japanese@00ed4ac
+95380		57	wow-forever-japanese@00ed4ac
+95383		40	wow-forever-japanese@00ed4ac
+95384		40	wow-forever-japanese@00ed4ac
+95385		43	wow-forever-japanese@00ed4ac
+95417		40	wow-forever-japanese@00ed4ac
+95418		40	wow-forever-japanese@00ed4ac
+95420		40	wow-forever-japanese@00ed4ac
+95424		41	wow-forever-japanese@00ed4ac
+95425		42	wow-forever-japanese@00ed4ac
+95426		39	wow-forever-japanese@00ed4ac
+95427		41	wow-forever-japanese@00ed4ac
+95428		41	wow-forever-japanese@00ed4ac
+95431		41	wow-forever-japanese@00ed4ac
+95432		43	wow-forever-japanese@00ed4ac
+95433	36	46	questcache@71309
+95454		53	wow-forever-japanese@00ed4ac
+95472		40	wow-forever-japanese@00ed4ac
+95483		53	wow-forever-japanese@00ed4ac
+95494		18	wow-forever-japanese@00ed4ac
+95495		18	wow-forever-japanese@00ed4ac
+95507		18	wow-forever-japanese@00ed4ac
+95508		18	wow-forever-japanese@00ed4ac
+95511	40	40	questcache@71309
+95534	25	36	questcache@71139
+95555		50	wow-forever-japanese@00ed4ac
+95561		38	wow-forever-japanese@00ed4ac
+95562		41	wow-forever-japanese@00ed4ac
+95568		56	wow-forever-japanese@00ed4ac
+95569		56	wow-forever-japanese@00ed4ac
+95599		42	wow-forever-japanese@00ed4ac
+95601		40	wow-forever-japanese@00ed4ac
+95602		40	wow-forever-japanese@00ed4ac
+95603		38	wow-forever-japanese@00ed4ac
+95611		56	wow-forever-japanese@00ed4ac
+95613		38	wow-forever-japanese@00ed4ac
+95615		38	wow-forever-japanese@00ed4ac
+95621		18	wow-forever-japanese@00ed4ac
+95642		40	wow-forever-japanese@00ed4ac
+95643		40	wow-forever-japanese@00ed4ac
+95646	24	31	questcache@71037
+95647	24	31	questcache@71037
+95663	24	31	questcache@71309
+95664	24	31	questcache@71309
+95682	24	31	questcache@71309
+95697	24	31	questcache@71309
+95737		31	wow-forever-japanese@00ed4ac
+95748	30	40	questcache@71309
+95751		50	wow-forever-japanese@00ed4ac
+95753		45	wow-forever-japanese@00ed4ac
+95766		56	wow-forever-japanese@00ed4ac
+95769		57	wow-forever-japanese@00ed4ac
+95770	30	40	questcache@71309
+95771		10	wow-forever-japanese@00ed4ac
+95772	24	31	questcache@71037
+95773		37	wow-forever-japanese@00ed4ac
+95774		20	wow-forever-japanese@00ed4ac
+95775	30	40	questcache@71309
+95776		38	wow-forever-japanese@00ed4ac
+95786		40	wow-forever-japanese@00ed4ac
+95787		40	wow-forever-japanese@00ed4ac
+95788		40	wow-forever-japanese@00ed4ac
+95789	34	40	questcache@71309
+95790		60	wow-forever-japanese@00ed4ac
+95791	34	40	questcache@71309
+95792	36	42	questcache@71309
+95793		59	wow-forever-japanese@00ed4ac
+95795	24	31	questcache@71037
+95798		40	wow-forever-japanese@00ed4ac
+95799		40	wow-forever-japanese@00ed4ac
+95803		12	wow-forever-japanese@00ed4ac
+95805		4	wow-forever-japanese@00ed4ac
+95809	24	31	questcache@71309
+95810		31	wow-forever-japanese@00ed4ac
+95816		60	wow-forever-japanese@00ed4ac
+95817		60	wow-forever-japanese@00ed4ac
+95818		60	wow-forever-japanese@00ed4ac
+95819		60	wow-forever-japanese@00ed4ac
+95820		60	wow-forever-japanese@00ed4ac
+95821		60	wow-forever-japanese@00ed4ac
+95882	38	43	questcache@71309
+95883		23	wow-forever-japanese@00ed4ac
+95884	20	23	questcache@70888
+95885		23	wow-forever-japanese@00ed4ac
+95912		42	wow-forever-japanese@00ed4ac
+95913		38	wow-forever-japanese@00ed4ac
+95924		60	wow-forever-japanese@00ed4ac
+95925		60	wow-forever-japanese@00ed4ac
+95926		60	wow-forever-japanese@00ed4ac
+95928		60	wow-forever-japanese@00ed4ac
+95934	36	42	questcache@71309
+95935		43	wow-forever-japanese@00ed4ac
+95936	36	43	questcache@71309
+95943		38	wow-forever-japanese@00ed4ac
+95951	36	38	questcache@71309
+95955	36	39	questcache@71309
+95957		38	wow-forever-japanese@00ed4ac
+95961		38	wow-forever-japanese@00ed4ac
+95975		41	wow-forever-japanese@00ed4ac
+95981	10	20	questcache@71309
+95982	36	38	questcache@71309
+95983		38	wow-forever-japanese@00ed4ac
+95984		39	wow-forever-japanese@00ed4ac
+95986		41	wow-forever-japanese@00ed4ac
+95988		38	wow-forever-japanese@00ed4ac
+95991		42	wow-forever-japanese@00ed4ac
+95992	38	42	questcache@71309
+95998	4	6	questcache@71309
+95999		25	wow-forever-japanese@00ed4ac
+96003		60	wow-forever-japanese@00ed4ac
+96009		38	wow-forever-japanese@00ed4ac
+96010		41	wow-forever-japanese@00ed4ac
+96015		43	wow-forever-japanese@00ed4ac
+96016		40	wow-forever-japanese@00ed4ac
+96018		43	wow-forever-japanese@00ed4ac
+96020		35	wow-forever-japanese@00ed4ac
+96025		59	wow-forever-japanese@00ed4ac
+96026		41	wow-forever-japanese@00ed4ac
+96027		41	wow-forever-japanese@00ed4ac
+96028		40	wow-forever-japanese@00ed4ac
+96031		6	wow-forever-japanese@00ed4ac
+96044		6	wow-forever-japanese@00ed4ac
+96045		6	wow-forever-japanese@00ed4ac
+96046	4	6	questcache@71309
+96047	4	6	questcache@71309
+96050		6	wow-forever-japanese@00ed4ac
+96055		6	wow-forever-japanese@00ed4ac
+96056		6	wow-forever-japanese@00ed4ac
+96057		6	wow-forever-japanese@00ed4ac
+96058		6	wow-forever-japanese@00ed4ac
+96059		6	wow-forever-japanese@00ed4ac
+96060		42	wow-forever-japanese@00ed4ac
+96063	36	38	questcache@71309
+96067	36	40	questcache@71309
+96075		60	wow-forever-japanese@00ed4ac
+96076		60	wow-forever-japanese@00ed4ac
+96077		58	wow-forever-japanese@00ed4ac
+96078	30	40	questcache@71309
+96081		40	wow-forever-japanese@00ed4ac
+96082		40	wow-forever-japanese@00ed4ac
+96083		40	wow-forever-japanese@00ed4ac
+96084		40	wow-forever-japanese@00ed4ac
+96085		42	wow-forever-japanese@00ed4ac
+96087		60	wow-forever-japanese@00ed4ac
+96088		60	wow-forever-japanese@00ed4ac
+96101	4	6	questcache@71309
+96102		6	wow-forever-japanese@00ed4ac
+96103	36	38	questcache@71309
+96104	36	39	questcache@71309
+96105	36	41	questcache@71309
+96107	36	40	questcache@71309
+96108	36	40	questcache@71309
+96109	36	40	questcache@71309
+96125		43	wow-forever-japanese@00ed4ac
+96126		44	wow-forever-japanese@00ed4ac
+96130		5	wow-forever-japanese@00ed4ac
+96131		58	wow-forever-japanese@00ed4ac
+96135		40	wow-forever-japanese@00ed4ac
+96136		35	wow-forever-japanese@00ed4ac
+96137		25	wow-forever-japanese@00ed4ac
+96138		30	wow-forever-japanese@00ed4ac
+96139		23	wow-forever-japanese@00ed4ac
+96145		58	wow-forever-japanese@00ed4ac
+96204		22	wow-forever-japanese@00ed4ac
+96209		58	wow-forever-japanese@00ed4ac
+96222	35	42	questcache@71309
+96241	23	29	questcache@71037
+96243		4	wow-forever-japanese@00ed4ac
+96252		58	wow-forever-japanese@00ed4ac
+96255		58	wow-forever-japanese@00ed4ac
+96259	23	29	questcache@71037
+96260	23	29	questcache@71037
+96261		30	wow-forever-japanese@00ed4ac
+96262		57	wow-forever-japanese@00ed4ac
+96264		33	wow-forever-japanese@00ed4ac
+96265		60	wow-forever-japanese@00ed4ac
+96294		30	wow-forever-japanese@00ed4ac
+96296		58	wow-forever-japanese@00ed4ac
+96301		60	wow-forever-japanese@00ed4ac
+96302		60	wow-forever-japanese@00ed4ac
+96303		60	wow-forever-japanese@00ed4ac
+96321		58	wow-forever-japanese@00ed4ac
+96322		58	wow-forever-japanese@00ed4ac
+96332		53	wow-forever-japanese@00ed4ac
+96334		53	wow-forever-japanese@00ed4ac
+96335		53	wow-forever-japanese@00ed4ac
+96337		53	wow-forever-japanese@00ed4ac
+96339		60	wow-forever-japanese@00ed4ac
+96369		53	wow-forever-japanese@00ed4ac
+96381		53	wow-forever-japanese@00ed4ac
+96383		60	wow-forever-japanese@00ed4ac
+96390		13	wow-forever-japanese@00ed4ac
+96391		15	wow-forever-japanese@00ed4ac
+96392		13	wow-forever-japanese@00ed4ac
+96393		16	wow-forever-japanese@00ed4ac
+96394		15	wow-forever-japanese@00ed4ac
+96395		15	wow-forever-japanese@00ed4ac
+96403		15	wow-forever-japanese@00ed4ac
+96408		13	wow-forever-japanese@00ed4ac
+96435		58	wow-forever-japanese@00ed4ac
+96438		40	wow-forever-japanese@00ed4ac
+96449		40	wow-forever-japanese@00ed4ac
+96476		53	wow-forever-japanese@00ed4ac
+96494		59	wow-forever-japanese@00ed4ac
+96529		59	wow-forever-japanese@00ed4ac
+96550		58	wow-forever-japanese@00ed4ac
+96558		60	wow-forever-japanese@00ed4ac
+96559		57	wow-forever-japanese@00ed4ac
+96561		60	wow-forever-japanese@00ed4ac
+96603		60	wow-forever-japanese@00ed4ac
+96604	4	6	questcache@71309
+96605	4	6	questcache@71309
+96606	4	6	questcache@71309
+96607	4	6	questcache@71309
+96608	4	6	questcache@71309
+96609		52	wow-forever-japanese@00ed4ac
+96616		57	wow-forever-japanese@00ed4ac
+96622		57	wow-forever-japanese@00ed4ac
+96626	4	6	questcache@71309
+96627	4	6	questcache@71309
+96628	4	6	questcache@71309
+96629	4	6	questcache@71309
+96630	4	6	questcache@71309
+96634	4	6	questcache@71309
+96638	4	6	questcache@71309
+96646	4	6	questcache@71309
+96652	4	6	questcache@71309
+96655	4	6	questcache@71309
+96656	4	6	questcache@71309
+96658	4	6	questcache@71309
+96659	4	6	questcache@71309
+96661	4	6	questcache@71309
+96666		57	wow-forever-japanese@00ed4ac
+96674		56	wow-forever-japanese@00ed4ac
+96676		59	wow-forever-japanese@00ed4ac
 96735			assente
-96774			assente
-96779			assente
-96781			assente
-96782			assente
-96783			assente
-96784			assente
-96785			assente
-96786			assente
-96800			assente
-96821			assente
-96822			assente
-96825			assente
-96873			assente
-96874			assente
-96875			assente
-96876			assente
-96877			assente
-96895			assente
-96896			assente
-96897			assente
-96898			assente
-96899			assente
-96984			assente
-96986			assente
-96987			assente
-96988			assente
-97003			assente
-97005			assente
-97047			assente
-97048			assente
-97065			assente
-97066			assente
-97067			assente
-97220			assente
-97222			assente
-97223			assente
-97225			assente
-97234			assente
-97236			assente
-97237			assente
-97242			assente
-97243			assente
-97244			assente
-97245			assente
-97246			assente
-97249			assente
-97250			assente
-97253			assente
-97257			assente
-97263			assente
-97265			assente
-97275			assente
-97277			assente
-97279			assente
-97281			assente
-97282			assente
-97284			assente
-97286			assente
-97287			assente
-97288			assente
-97289			assente
-97290			assente
-97291			assente
-97292			assente
-97326			assente
-97328			assente
-97329			assente
-97331			assente
-97420			assente
-97485			assente
-97538			assente
-97539			assente
-97558			assente
-97583			assente
-97891			assente
-97894			assente
-97899			assente
-97900			assente
-97901			assente
-97902			assente
-97903			assente
-97904			assente
-97905			assente
-97906			assente
-97907			assente
-97908			assente
-97914			assente
-97915			assente
-97916			assente
-97917			assente
-97918			assente
-97919			assente
-97920			assente
-97921			assente
-97922			assente
-97923			assente
-97924			assente
-97925			assente
-97926			assente
-97927			assente
-97928			assente
-97929			assente
-97930			assente
-97931			assente
-97932			assente
-97933			assente
-97934			assente
-97935			assente
-97936			assente
-97937			assente
-97938			assente
-97939			assente
-97940			assente
-97941			assente
-97942			assente
-97943			assente
-97944			assente
-97946			assente
-97948			assente
-97949			assente
-97950			assente
-97951			assente
-97952			assente
-97953			assente
-97954			assente
-97955			assente
-97956			assente
-97957			assente
-97958			assente
-97959			assente
-97960			assente
-97961			assente
-97963			assente
-97964			assente
-97965			assente
-97967			assente
-97968			assente
-97969			assente
-97970			assente
-97971			assente
-97972			assente
-97973			assente
-97977			assente
-97979			assente
-97985			assente
-98013			assente
-98021			assente
-98024			assente
-98025			assente
-98027			assente
-98028			assente
-98042			assente
-98046			assente
-98059			assente
-98065			assente
-98067			assente
-98069			assente
-98070			assente
-98071			assente
-98072			assente
-98093			assente
-98094			assente
-98095			assente
-98155			assente
-98156			assente
-98189			assente
-98190			assente
-98191			assente
-98197			assente
-98208			assente
-98209			assente
-98216			assente
-98219			assente
-98221			assente
-98223			assente
-98230			assente
-98240			assente
-98245			assente
-98246			assente
-98247			assente
-98248			assente
-98251			assente
-98252			assente
-98282			assente
-98283			assente
-98284			assente
-98285			assente
-98286			assente
-98287			assente
-98291			assente
-98293			assente
-98297			assente
-98298			assente
-98299			assente
-98300			assente
-98310			assente
-98313			assente
-98319			assente
-98321			assente
-98322			assente
-98323			assente
-98326			assente
-98338			assente
-98340			assente
-98341			assente
-98342			assente
-98362			assente
-98372			assente
-98386			assente
-98387			assente
-98389			assente
-98391			assente
-98392			assente
-98393			assente
-98394			assente
-98396			assente
-98397			assente
-98398			assente
-98403			assente
-98404			assente
-98405			assente
-98407			assente
-98417			assente
-98418			assente
-98423			assente
-98424			assente
-98427			assente
-98430			assente
-98435			assente
-98447			assente
-98459			assente
-98461			assente
-98463			assente
-98471			assente
-98512			assente
-98517			assente
-98545			assente
-98574			assente
-98575			assente
-98576			assente
-98581			assente
-98601			assente
-98731			assente
-98738			assente
-98739			assente
-98815			assente
-98823			assente
-98824			assente
-98887			assente
-98889			assente
-98891			assente
-98893			assente
-98895			assente
-98897			assente
-98899			assente
-98901			assente
-98903			assente
-98904			assente
-98905			assente
-98906			assente
-98907			assente
-98908			assente
-98910			assente
-98913			assente
-98914			assente
-98915			assente
-98977			assente
-98983			assente
-99046			assente
-99047			assente
-99048			assente
-99049			assente
-99050			assente
-99051			assente
-99052			assente
-99053			assente
-99073			assente
-99079			assente
-99080			assente
-99081			assente
-99082			assente
-99101			assente
-99108			assente
-99123			assente
-99127			assente
-99128			assente
-99129			assente
-99130			assente
-99131			assente
-99134			assente
-99141			assente
-99142			assente
-99143			assente
-99144			assente
-99145			assente
-99152			assente
-99153			assente
-99156			assente
-99158			assente
-99159			assente
-99160			assente
-99161			assente
-99162			assente
-99191			assente
-99192			assente
-99196			assente
-99197			assente
-99260			assente
-99267			assente
-99411			assente
+96770		46	wow-forever-japanese@00ed4ac
+96771		45	wow-forever-japanese@00ed4ac
+96772		53	wow-forever-japanese@00ed4ac
+96773		41	wow-forever-japanese@00ed4ac
+96774	30	40	questcache@71309
+96775	42	46	questcache@71309
+96776		51	wow-forever-japanese@00ed4ac
+96779		24	wow-forever-japanese@00ed4ac
+96781		36	wow-forever-japanese@00ed4ac
+96782		36	wow-forever-japanese@00ed4ac
+96783		36	wow-forever-japanese@00ed4ac
+96784		36	wow-forever-japanese@00ed4ac
+96785		36	wow-forever-japanese@00ed4ac
+96786		36	wow-forever-japanese@00ed4ac
+96796		56	wow-forever-japanese@00ed4ac
+96797		54	wow-forever-japanese@00ed4ac
+96798		54	wow-forever-japanese@00ed4ac
+96799		54	wow-forever-japanese@00ed4ac
+96800		38	wow-forever-japanese@00ed4ac
+96811		54	wow-forever-japanese@00ed4ac
+96812		54	wow-forever-japanese@00ed4ac
+96821		6	wow-forever-japanese@00ed4ac
+96822		7	wow-forever-japanese@00ed4ac
+96825		6	wow-forever-japanese@00ed4ac
+96830		57	wow-forever-japanese@00ed4ac
+96833		56	wow-forever-japanese@00ed4ac
+96873		8	wow-forever-japanese@00ed4ac
+96874		10	wow-forever-japanese@00ed4ac
+96875		10	wow-forever-japanese@00ed4ac
+96876		8	wow-forever-japanese@00ed4ac
+96877		12	wow-forever-japanese@00ed4ac
+96895	10	12	questcache@71309
+96896	10	12	questcache@71309
+96897	10	12	questcache@71309
+96898	10	12	questcache@71309
+96899	10	12	questcache@71309
+96912		60	wow-forever-japanese@00ed4ac
+96913		60	wow-forever-japanese@00ed4ac
+96914		60	wow-forever-japanese@00ed4ac
+96930		58	wow-forever-japanese@00ed4ac
+96931		58	wow-forever-japanese@00ed4ac
+96939		58	wow-forever-japanese@00ed4ac
+96957		58	wow-forever-japanese@00ed4ac
+96959		59	wow-forever-japanese@00ed4ac
+96964		59	wow-forever-japanese@00ed4ac
+96971		59	wow-forever-japanese@00ed4ac
+96978		57	wow-forever-japanese@00ed4ac
+96979		57	wow-forever-japanese@00ed4ac
+96982	40	40	questcache@71309
+96983		60	wow-forever-japanese@00ed4ac
+96984	24	33	questcache@71139
+96986	24	33	questcache@71309
+96987	24	33	questcache@71309
+96988	24	33	questcache@71309
+96989	40	40	questcache@71309
+96991		59	wow-forever-japanese@00ed4ac
+96992		57	wow-forever-japanese@00ed4ac
+96994	40	40	questcache@71309
+96996	40	40	questcache@71309
+96997	40	40	questcache@71309
+96998		58	wow-forever-japanese@00ed4ac
+96999		58	wow-forever-japanese@00ed4ac
+97000		57	wow-forever-japanese@00ed4ac
+97001		57	wow-forever-japanese@00ed4ac
+97003	15	21	questcache@71309
+97005		21	wow-forever-japanese@00ed4ac
+97006		60	wow-forever-japanese@00ed4ac
+97007		57	wow-forever-japanese@00ed4ac
+97009		59	wow-forever-japanese@00ed4ac
+97010		59	wow-forever-japanese@00ed4ac
+97017	40	40	questcache@71309
+97018	40	40	questcache@71309
+97022		40	wow-forever-japanese@00ed4ac
+97045	40	40	questcache@71309
+97046	40	40	questcache@71309
+97047		38	wow-forever-japanese@00ed4ac
+97048		38	wow-forever-japanese@00ed4ac
+97049		60	wow-forever-japanese@00ed4ac
+97065		60	wow-forever-japanese@00ed4ac
+97066		60	wow-forever-japanese@00ed4ac
+97067		60	wow-forever-japanese@00ed4ac
+97074	40	40	questcache@71309
+97119		57	wow-forever-japanese@00ed4ac
+97130		40	wow-forever-japanese@00ed4ac
+97168		60	wow-forever-japanese@00ed4ac
+97169		60	wow-forever-japanese@00ed4ac
+97170	40	40	questcache@71309
+97171	40	40	questcache@71309
+97173		59	wow-forever-japanese@00ed4ac
+97174		60	wow-forever-japanese@00ed4ac
+97175		60	wow-forever-japanese@00ed4ac
+97176		60	wow-forever-japanese@00ed4ac
+97177		60	wow-forever-japanese@00ed4ac
+97178		60	wow-forever-japanese@00ed4ac
+97179		60	wow-forever-japanese@00ed4ac
+97180		60	wow-forever-japanese@00ed4ac
+97182		60	wow-forever-japanese@00ed4ac
+97183		60	wow-forever-japanese@00ed4ac
+97184		60	wow-forever-japanese@00ed4ac
+97185		60	wow-forever-japanese@00ed4ac
+97186		60	wow-forever-japanese@00ed4ac
+97188	40	40	questcache@71309
+97194	40	40	questcache@71309
+97196	34	41	questcache@71309
+97197		55	wow-forever-japanese@00ed4ac
+97198		59	wow-forever-japanese@00ed4ac
+97200	40	40	questcache@71309
+97203	40	40	questcache@71309
+97204	40	40	questcache@71309
+97205	40	40	questcache@71309
+97220		15	wow-forever-japanese@00ed4ac
+97222		15	wow-forever-japanese@00ed4ac
+97223		9	wow-forever-japanese@00ed4ac
+97225		9	wow-forever-japanese@00ed4ac
+97234		18	wow-forever-japanese@00ed4ac
+97236		5	wow-forever-japanese@00ed4ac
+97237		18	wow-forever-japanese@00ed4ac
+97242		15	wow-forever-japanese@00ed4ac
+97243		10	wow-forever-japanese@00ed4ac
+97244		10	wow-forever-japanese@00ed4ac
+97245		10	wow-forever-japanese@00ed4ac
+97246		15	wow-forever-japanese@00ed4ac
+97249		15	wow-forever-japanese@00ed4ac
+97250	18	23	questcache@71139
+97253		15	wow-forever-japanese@00ed4ac
+97257		10	wow-forever-japanese@00ed4ac
+97263		2	wow-forever-japanese@00ed4ac
+97264		58	wow-forever-japanese@00ed4ac
+97265	28	33	questcache@71309
+97270		60	wow-forever-japanese@00ed4ac
+97275		15	wow-forever-japanese@00ed4ac
+97277		6	wow-forever-japanese@00ed4ac
+97279		2	wow-forever-japanese@00ed4ac
+97281		11	wow-forever-japanese@00ed4ac
+97282		10	wow-forever-japanese@00ed4ac
+97284		33	wow-forever-japanese@00ed4ac
+97286		20	wow-forever-japanese@00ed4ac
+97287	24	33	questcache@71139
+97288	15	21	questcache@71309
+97289	15	21	questcache@71309
+97290	15	21	questcache@71309
+97291	15	21	questcache@71309
+97292	15	21	questcache@71309
+97319		55	wow-forever-japanese@00ed4ac
+97326		15	wow-forever-japanese@00ed4ac
+97327		60	wow-forever-japanese@00ed4ac
+97328		35	wow-forever-japanese@00ed4ac
+97329		35	wow-forever-japanese@00ed4ac
+97331		35	wow-forever-japanese@00ed4ac
+97332		41	wow-forever-japanese@00ed4ac
+97378		50	wow-forever-japanese@00ed4ac
+97386		44	wow-forever-japanese@00ed4ac
+97403		59	wow-forever-japanese@00ed4ac
+97404		59	wow-forever-japanese@00ed4ac
+97405		44	wow-forever-japanese@00ed4ac
+97411		60	wow-forever-japanese@00ed4ac
+97412		60	wow-forever-japanese@00ed4ac
+97413		60	wow-forever-japanese@00ed4ac
+97414		60	wow-forever-japanese@00ed4ac
+97420		36	wow-forever-japanese@00ed4ac
+97446	40	40	questcache@71309
+97447		60	wow-forever-japanese@00ed4ac
+97448		60	wow-forever-japanese@00ed4ac
+97449		60	wow-forever-japanese@00ed4ac
+97450		60	wow-forever-japanese@00ed4ac
+97453		38	wow-forever-japanese@00ed4ac
+97485		10	wow-forever-japanese@00ed4ac
+97490		60	wow-forever-japanese@00ed4ac
+97530		47	wow-forever-japanese@00ed4ac
+97534		45	wow-forever-japanese@00ed4ac
+97536		45	wow-forever-japanese@00ed4ac
+97538	20	26	questcache@71139
+97539	30	36	questcache@71139
+97540		50	wow-forever-japanese@00ed4ac
+97558	6	11	questcache@71309
+97583		1	wow-forever-japanese@00ed4ac
+97617		40	wow-forever-japanese@00ed4ac
+97663	34	40	questcache@71309
+97821		42	wow-forever-japanese@00ed4ac
+97883		60	wow-forever-japanese@00ed4ac
+97884	36	40	questcache@71139
+97891	9	16	questcache@71309
+97894		17	wow-forever-japanese@00ed4ac
+97899		6	wow-forever-japanese@00ed4ac
+97900		6	wow-forever-japanese@00ed4ac
+97901		6	wow-forever-japanese@00ed4ac
+97902		6	wow-forever-japanese@00ed4ac
+97903	4	6	questcache@71309
+97904		6	wow-forever-japanese@00ed4ac
+97905		6	wow-forever-japanese@00ed4ac
+97906		6	wow-forever-japanese@00ed4ac
+97907	4	6	questcache@71309
+97908		6	wow-forever-japanese@00ed4ac
+97914		17	wow-forever-japanese@00ed4ac
+97915		6	wow-forever-japanese@00ed4ac
+97916		6	wow-forever-japanese@00ed4ac
+97917		6	wow-forever-japanese@00ed4ac
+97918		6	wow-forever-japanese@00ed4ac
+97919	4	6	questcache@71309
+97920		6	wow-forever-japanese@00ed4ac
+97921		6	wow-forever-japanese@00ed4ac
+97922		6	wow-forever-japanese@00ed4ac
+97923	4	6	questcache@71309
+97924		6	wow-forever-japanese@00ed4ac
+97925		6	wow-forever-japanese@00ed4ac
+97926		17	wow-forever-japanese@00ed4ac
+97927		6	wow-forever-japanese@00ed4ac
+97928		6	wow-forever-japanese@00ed4ac
+97929		6	wow-forever-japanese@00ed4ac
+97930		6	wow-forever-japanese@00ed4ac
+97931	4	6	questcache@71309
+97932		6	wow-forever-japanese@00ed4ac
+97933		6	wow-forever-japanese@00ed4ac
+97934		6	wow-forever-japanese@00ed4ac
+97935	4	6	questcache@71309
+97936		6	wow-forever-japanese@00ed4ac
+97937		6	wow-forever-japanese@00ed4ac
+97938		6	wow-forever-japanese@00ed4ac
+97939		6	wow-forever-japanese@00ed4ac
+97940		6	wow-forever-japanese@00ed4ac
+97941		6	wow-forever-japanese@00ed4ac
+97942	4	6	questcache@71309
+97943		6	wow-forever-japanese@00ed4ac
+97944		6	wow-forever-japanese@00ed4ac
+97946		6	wow-forever-japanese@00ed4ac
+97948	4	6	questcache@71309
+97949		6	wow-forever-japanese@00ed4ac
+97950		6	wow-forever-japanese@00ed4ac
+97951		6	wow-forever-japanese@00ed4ac
+97952		6	wow-forever-japanese@00ed4ac
+97953		6	wow-forever-japanese@00ed4ac
+97954		6	wow-forever-japanese@00ed4ac
+97955	4	6	questcache@71309
+97956		6	wow-forever-japanese@00ed4ac
+97957		6	wow-forever-japanese@00ed4ac
+97958		6	wow-forever-japanese@00ed4ac
+97959	4	6	questcache@71309
+97960		6	wow-forever-japanese@00ed4ac
+97961		6	wow-forever-japanese@00ed4ac
+97963		6	wow-forever-japanese@00ed4ac
+97964		6	wow-forever-japanese@00ed4ac
+97965	4	6	questcache@71309
+97967		6	wow-forever-japanese@00ed4ac
+97968		6	wow-forever-japanese@00ed4ac
+97969		6	wow-forever-japanese@00ed4ac
+97970	4	6	questcache@71309
+97971		6	wow-forever-japanese@00ed4ac
+97972		6	wow-forever-japanese@00ed4ac
+97973		6	wow-forever-japanese@00ed4ac
+97977		3	wow-forever-japanese@00ed4ac
+97979		1	wow-forever-japanese@00ed4ac
+97985	25	33	questcache@71309
+97986		57	wow-forever-japanese@00ed4ac
+97987		57	wow-forever-japanese@00ed4ac
+97988		57	wow-forever-japanese@00ed4ac
+98013		20	wow-forever-japanese@00ed4ac
+98021		13	wow-forever-japanese@00ed4ac
+98024		13	wow-forever-japanese@00ed4ac
+98025		13	wow-forever-japanese@00ed4ac
+98027		26	wow-forever-japanese@00ed4ac
+98028		21	wow-forever-japanese@00ed4ac
+98042		17	wow-forever-japanese@00ed4ac
+98046		11	wow-forever-japanese@00ed4ac
+98059		27	wow-forever-japanese@00ed4ac
+98065		11	wow-forever-japanese@00ed4ac
+98067		11	wow-forever-japanese@00ed4ac
+98069	25	30	questcache@71309
+98070	25	30	questcache@71309
+98071		27	wow-forever-japanese@00ed4ac
+98072		27	wow-forever-japanese@00ed4ac
+98093		23	wow-forever-japanese@00ed4ac
+98094	19	25	questcache@71309
+98095	19	25	questcache@71309
+98096		47	wow-forever-japanese@00ed4ac
+98109		57	wow-forever-japanese@00ed4ac
+98155		29	wow-forever-japanese@00ed4ac
+98156		29	wow-forever-japanese@00ed4ac
+98166	40	40	questcache@71309
+98189		25	wow-forever-japanese@00ed4ac
+98190		25	wow-forever-japanese@00ed4ac
+98191		25	wow-forever-japanese@00ed4ac
+98192		43	wow-forever-japanese@00ed4ac
+98197		22	wow-forever-japanese@00ed4ac
+98203		49	wow-forever-japanese@00ed4ac
+98205		44	wow-forever-japanese@00ed4ac
+98208		29	wow-forever-japanese@00ed4ac
+98209		29	wow-forever-japanese@00ed4ac
+98215		44	wow-forever-japanese@00ed4ac
+98216		31	wow-forever-japanese@00ed4ac
+98219		30	wow-forever-japanese@00ed4ac
+98221		28	wow-forever-japanese@00ed4ac
+98223		31	wow-forever-japanese@00ed4ac
+98230		29	wow-forever-japanese@00ed4ac
+98231		44	wow-forever-japanese@00ed4ac
+98233		42	wow-forever-japanese@00ed4ac
+98240		29	wow-forever-japanese@00ed4ac
+98245		29	wow-forever-japanese@00ed4ac
+98246		29	wow-forever-japanese@00ed4ac
+98247	10	60	questcache@71309
+98248	10	60	questcache@71309
+98251		23	wow-forever-japanese@00ed4ac
+98252		23	wow-forever-japanese@00ed4ac
+98282		22	wow-forever-japanese@00ed4ac
+98283		30	wow-forever-japanese@00ed4ac
+98284		6	wow-forever-japanese@00ed4ac
+98285		6	wow-forever-japanese@00ed4ac
+98286		6	wow-forever-japanese@00ed4ac
+98287		6	wow-forever-japanese@00ed4ac
+98291		30	wow-forever-japanese@00ed4ac
+98293		30	wow-forever-japanese@00ed4ac
+98297		34	wow-forever-japanese@00ed4ac
+98298	9	16	questcache@70888
+98299	9	20	questcache@70888
+98300		34	wow-forever-japanese@00ed4ac
+98310		32	wow-forever-japanese@00ed4ac
+98313		32	wow-forever-japanese@00ed4ac
+98319		8	wow-forever-japanese@00ed4ac
+98321		7	wow-forever-japanese@00ed4ac
+98322		8	wow-forever-japanese@00ed4ac
+98323		8	wow-forever-japanese@00ed4ac
+98325		60	wow-forever-japanese@00ed4ac
+98326		9	wow-forever-japanese@00ed4ac
+98338		33	wow-forever-japanese@00ed4ac
+98340		20	wow-forever-japanese@00ed4ac
+98341		20	wow-forever-japanese@00ed4ac
+98342		20	wow-forever-japanese@00ed4ac
+98362		20	wow-forever-japanese@00ed4ac
+98372		60	wow-forever-japanese@00ed4ac
+98386		21	wow-forever-japanese@00ed4ac
+98387		21	wow-forever-japanese@00ed4ac
+98389	2	4	questcache@71309
+98391		10	wow-forever-japanese@00ed4ac
+98392		12	wow-forever-japanese@00ed4ac
+98393		20	wow-forever-japanese@00ed4ac
+98394		20	wow-forever-japanese@00ed4ac
+98396		20	wow-forever-japanese@00ed4ac
+98397		20	wow-forever-japanese@00ed4ac
+98398		12	wow-forever-japanese@00ed4ac
+98403		12	wow-forever-japanese@00ed4ac
+98404		20	wow-forever-japanese@00ed4ac
+98405		20	wow-forever-japanese@00ed4ac
+98407		17	wow-forever-japanese@00ed4ac
+98417		28	wow-forever-japanese@00ed4ac
+98418		30	wow-forever-japanese@00ed4ac
+98423		16	wow-forever-japanese@00ed4ac
+98424		10	wow-forever-japanese@00ed4ac
+98427		12	wow-forever-japanese@00ed4ac
+98430		8	wow-forever-japanese@00ed4ac
+98435		10	wow-forever-japanese@00ed4ac
+98447		27	wow-forever-japanese@00ed4ac
+98459		21	wow-forever-japanese@00ed4ac
+98461		21	wow-forever-japanese@00ed4ac
+98462		60	wow-forever-japanese@00ed4ac
+98463		33	wow-forever-japanese@00ed4ac
+98471		35	wow-forever-japanese@00ed4ac
+98477		60	wow-forever-japanese@00ed4ac
+98512		11	wow-forever-japanese@00ed4ac
+98517		10	wow-forever-japanese@00ed4ac
+98545	10	12	questcache@71309
+98574		1	wow-forever-japanese@00ed4ac
+98575		1	wow-forever-japanese@00ed4ac
+98576		1	wow-forever-japanese@00ed4ac
+98581		1	wow-forever-japanese@00ed4ac
+98601		1	wow-forever-japanese@00ed4ac
+98685		60	wow-forever-japanese@00ed4ac
+98731		20	wow-forever-japanese@00ed4ac
+98738		20	wow-forever-japanese@00ed4ac
+98739		20	wow-forever-japanese@00ed4ac
+98815	24	28	questcache@71037
+98823	24	31	questcache@71309
+98824	24	31	questcache@71037
+98830		60	wow-forever-japanese@00ed4ac
+98887	30	39	questcache@71309
+98889		49	wow-forever-japanese@00ed4ac
+98891		59	wow-forever-japanese@00ed4ac
+98893		60	wow-forever-japanese@00ed4ac
+98895		39	wow-forever-japanese@00ed4ac
+98897		49	wow-forever-japanese@00ed4ac
+98899		59	wow-forever-japanese@00ed4ac
+98901		60	wow-forever-japanese@00ed4ac
+98903		39	wow-forever-japanese@00ed4ac
+98904		49	wow-forever-japanese@00ed4ac
+98905		60	wow-forever-japanese@00ed4ac
+98906		39	wow-forever-japanese@00ed4ac
+98907		49	wow-forever-japanese@00ed4ac
+98908		60	wow-forever-japanese@00ed4ac
+98910		39	wow-forever-japanese@00ed4ac
+98913		39	wow-forever-japanese@00ed4ac
+98914		49	wow-forever-japanese@00ed4ac
+98915		60	wow-forever-japanese@00ed4ac
+98918		60	wow-forever-japanese@00ed4ac
+98919		60	wow-forever-japanese@00ed4ac
+98977		60	wow-forever-japanese@00ed4ac
+98983		60	wow-forever-japanese@00ed4ac
+99046		9	wow-forever-japanese@00ed4ac
+99047		9	wow-forever-japanese@00ed4ac
+99048		9	wow-forever-japanese@00ed4ac
+99049		9	wow-forever-japanese@00ed4ac
+99050		10	wow-forever-japanese@00ed4ac
+99051	8	11	questcache@70862
+99052		11	wow-forever-japanese@00ed4ac
+99053		10	wow-forever-japanese@00ed4ac
+99073		10	wow-forever-japanese@00ed4ac
+99079		9	wow-forever-japanese@00ed4ac
+99080		11	wow-forever-japanese@00ed4ac
+99081		9	wow-forever-japanese@00ed4ac
+99082		11	wow-forever-japanese@00ed4ac
+99101		9	wow-forever-japanese@00ed4ac
+99108		6	wow-forever-japanese@00ed4ac
+99123		8	wow-forever-japanese@00ed4ac
+99127		7	wow-forever-japanese@00ed4ac
+99128		7	wow-forever-japanese@00ed4ac
+99129		7	wow-forever-japanese@00ed4ac
+99130		7	wow-forever-japanese@00ed4ac
+99131		7	wow-forever-japanese@00ed4ac
+99134	4	6	questcache@71309
+99141	4	6	questcache@71309
+99142	5	11	questcache@71309
+99143		7	wow-forever-japanese@00ed4ac
+99144		7	wow-forever-japanese@00ed4ac
+99145		1	wow-forever-japanese@00ed4ac
+99152	10	12	questcache@71309
+99153	10	12	questcache@71309
+99156	10	13	questcache@71309
+99158		8	wow-forever-japanese@00ed4ac
+99159		8	wow-forever-japanese@00ed4ac
+99160		8	wow-forever-japanese@00ed4ac
+99161		8	wow-forever-japanese@00ed4ac
+99162		8	wow-forever-japanese@00ed4ac
+99187		58	wow-forever-japanese@00ed4ac
+99191		60	wow-forever-japanese@00ed4ac
+99192		60	wow-forever-japanese@00ed4ac
+99196	12	60	questcache@71037
+99197	26	60	questcache@71037
+99201		60	wow-forever-japanese@00ed4ac
+99202		60	wow-forever-japanese@00ed4ac
+99203		60	wow-forever-japanese@00ed4ac
+99204		60	wow-forever-japanese@00ed4ac
+99205		60	wow-forever-japanese@00ed4ac
+99206		60	wow-forever-japanese@00ed4ac
+99207		60	wow-forever-japanese@00ed4ac
+99208		60	wow-forever-japanese@00ed4ac
+99209		60	wow-forever-japanese@00ed4ac
+99210		60	wow-forever-japanese@00ed4ac
+99211		60	wow-forever-japanese@00ed4ac
+99212		60	wow-forever-japanese@00ed4ac
+99213		60	wow-forever-japanese@00ed4ac
+99214		60	wow-forever-japanese@00ed4ac
+99215		60	wow-forever-japanese@00ed4ac
+99216		60	wow-forever-japanese@00ed4ac
+99217		60	wow-forever-japanese@00ed4ac
+99218		60	wow-forever-japanese@00ed4ac
+99233		60	wow-forever-japanese@00ed4ac
+99234		60	wow-forever-japanese@00ed4ac
+99257		43	wow-forever-japanese@00ed4ac
+99258		43	wow-forever-japanese@00ed4ac
+99260		10	wow-forever-japanese@00ed4ac
+99267		60	wow-forever-japanese@00ed4ac
+99326	40	40	questcache@71309
+99366		60	wow-forever-japanese@00ed4ac
+99367		60	wow-forever-japanese@00ed4ac
+99411		7	wow-forever-japanese@00ed4ac
+99435		60	wow-forever-japanese@00ed4ac
+99670		60	wow-forever-japanese@00ed4ac

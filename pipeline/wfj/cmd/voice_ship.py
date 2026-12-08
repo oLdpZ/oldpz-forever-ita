@@ -9,7 +9,7 @@
       every pack (one with no line of the scope is not built). Ships only the takes in step with the Italian
       the addon ships now (the recorded fingerprint is the take's current one) and whose file in the store is
       the recorded one; the others are left out and listed, with counts. Fails, writing nothing, when a pack's
-      audio comes to more than 420 MB. --version defaults to today's date.
+      audio comes to more than 450 MB. --version defaults to today's date.
 
 The store is --store, else $VOICE_ROOT.
 """
@@ -37,7 +37,7 @@ from wfj.emit import voice_pack
 from wfj.emit.voice_pack import FOLDER, Entry
 from wfj.paths import data_root
 
-LIMIT = 420 * 1024 * 1024  # bytes of audio: the pack's ceiling
+LIMIT = 450 * 1024 * 1024  # bytes of audio: the pack's ceiling (CurseForge refuses about 500 MB)
 STEM = re.compile(r"^[A-Za-z0-9_-]+$")  # what the addon accepts of a file name (`^[%w%-_]+%.mp3$`)
 PACKS = Path("pipeline") / "voice-packs.toml"  # the packs the whole game is split into
 LEVELS = Path("pipeline") / "quest_levels.tsv"  # the quest levels the packs are split by
