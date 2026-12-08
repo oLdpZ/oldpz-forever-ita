@@ -42,7 +42,7 @@ describe("item tooltip carry-overs", function()
       modifierHeld = WFJ.Modifier.isDown,
       lookup = function(kind, id)
         if kind == "ui" then local r = rows[id]; return r and { ja = r[1], status = r[3] } end
-        if kind == "item.description" and id == 7000 then return { ja = RUN_JA, status = "." } end
+        if kind == "item.description" and (id == 7000 or id == 7001) then return { ja = RUN_JA, status = "." } end
         return nil
       end,
       marker = function(n) return WFJ.Settings.get("marker." .. n) end,
@@ -51,7 +51,7 @@ describe("item tooltip carry-overs", function()
     }))
     -- the addon's translation lookup (Core/Lookup): item 7000 has a translation, every other item none
     WFJ.Lookup = { get = function(kind, id)
-      if kind == "item.description" and id == 7000 then return { ja = RUN_JA, status = "." } end
+      if kind == "item.description" and (id == 7000 or id == 7001) then return { ja = RUN_JA, status = "." } end
       return nil
     end }
     WFJ.Tooltip.init()
@@ -131,5 +131,24 @@ describe("item tooltip carry-overs", function()
       "Equip: Increases spell power by 12." })
     assert.are.equal(RUN_JA, left(3):GetText())
     assert.is_nil(WFJ.SurfaceState.get("tooltip.GameTooltip", "ui.L3"))
+  end)
+
+  it("a translated item's own stat line its translation does not cover keeps its ui record", function()
+    -- Emblem of Slamming: the item's text is its Use spell alone; the attack power is a stat of the item itself
+    Stub.setItemTooltip(tt, "|Hitem:7001:0:0:0|h[Emblem]|h", { "Emblem", "Trinket",
+      "Equip: Increases spell power by 12.", "Use: Restores 500 health." })
+    assert.are.equal("装備時: 呪文パワーが12上昇。", left(3):GetText())
+    assert.are.equal(RUN_JA, left(4):GetText())
+    Stub.keys.alt = true; WFJ.Modifier.refresh()
+    assert.are.equal("Equip: Increases spell power by 12.", left(3):GetText())
+    assert.are.equal("Use: Restores 500 health.", left(4):GetText())
+  end)
+
+  it("a translated run whose stat lines outnumber the uncovered parts stays one record", function()
+    -- two stat lines, one part more than the translation: which one it covers is unknown, so the run stays whole
+    Stub.setItemTooltip(tt, "|Hitem:7001:0:0:0|h[Emblem]|h", { "Emblem", "Trinket",
+      "Equip: Increases spell power by 12.", "Equip: Improves your chance to hit by 1%." })
+    assert.are.equal(RUN_JA, left(3):GetText())
+    assert.are.equal(" ", left(4):GetText())
   end)
 end)

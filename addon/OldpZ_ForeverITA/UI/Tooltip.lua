@@ -190,19 +190,25 @@ end
 -- first line is empty is refused: an empty English is never a translation target (addon-modules §7).
 local runColors -- below anySecretOf, which it needs
 
-local function showRun(surface, area, kind, id, lines, first, last, refit, runArgs, tag, peeled)
+-- `skip`: run lines that are not the item's text (uncoveredStatLines), left out of the record.
+local function showRun(surface, area, kind, id, lines, first, last, refit, runArgs, tag, peeled, skip)
   tag = tag or "desc"
+  skip = skip or {}
+  while first <= last and skip[first] do first = first + 1 end
+  if first > last then return 0 end
   local texts = {}
-  for i = first, last do texts[#texts + 1] = peeled and peeled[i] or lines[i].text end
+  for i = first, last do
+    if not skip[i] then texts[#texts + 1] = peeled and peeled[i] or lines[i].text end
+  end
   local n = 0
   -- line 1 is the name: never replaced, never a number source, but a name the Japanese may legitimately use
   if WFJ.Render.show(surface, tag, lines[first].fs, lines[first].text, area, kind, id,
       { lines = texts, nameScope = lines[1] and lines[1].text or nil, refit = refit, args = runArgs,
-        partColors = runColors(lines, first, last) }) then
+        partColors = runColors(lines, first, last, skip) }) then
     n = n + 1
   end
   for i = first + 1, last do
-    if WFJ.Render.show(surface, tag .. "." .. i, lines[i].fs, lines[i].text, area, kind, id,
+    if not skip[i] and WFJ.Render.show(surface, tag .. "." .. i, lines[i].fs, lines[i].text, area, kind, id,
         { follow = tag, refit = refit }) then n = n + 1 end
   end
   return n
@@ -297,6 +303,44 @@ local function showEquipLines(surface, id, lines, first, last, refit)
   return matched, n
 end
 
+-- The non-empty parts of a text, split at its line breaks. → count
+local function partCount(text)
+  local n = 0
+  for part in (text:gsub("\r", "") .. "\n"):gmatch("(.-)\n") do
+    if part ~= "" then n = n + 1 end
+  end
+  return n
+end
+
+-- "Equip:" stat lines inside the run of a TRANSLATED item that its translation does not cover. The item's text is
+-- its Use / Equip spells and its flavour (pipeline client-text, ADR-021); a stat the item carries itself
+-- (ItemSparse, "Equip: Increases attack power by 40.") is printed by the client inside the same green run but is
+-- no part of that text, so the translation would blank it as a companion. Such lines are taken out of the run when
+-- the count says so: the run has more parts than the translation, and exactly that many of its lines are
+-- "<Equip:> <ITEM_MOD_* template>". Any other count (a spell whose own text is a stat template, which the
+-- translation does cover) leaves the run whole. → { [i] = key, args } | nil
+function Tooltip.uncoveredStatLines(id, lines, first, last, peeled)
+  local index = WFJ.UIIndex
+  local lookup = WFJ.Lookup and WFJ.Lookup.get
+  if not index or type(index.statLine) ~= "function" or type(lookup) ~= "function" then return nil end
+  local entry = lookup("item.description", id)
+  if type(entry) ~= "table" then return nil end
+  local ja = entry.ja
+  if ja == nil and type(entry.variants) == "table" then ja = entry.variants[1] end
+  if type(ja) ~= "string" or ja == "" then return nil end
+  local runParts, stats, count = 0, {}, 0
+  for i = first, last do
+    local text = peeled and peeled[i] or lines[i].text
+    if text ~= "" then
+      runParts = runParts + partCount(text)
+      local key, args = index:statLine(text)
+      if key then stats[i] = { key = key, args = args }; count = count + 1 end
+    end
+  end
+  if count == 0 or runParts - partCount(ja) ~= count then return nil end
+  return stats
+end
+
 -- A line text the client marks secret (Forever: FontString:GetText is SecretReturnsForAspect Text) may not be
 -- compared or matched by addon code (an action button's tooltip in combat holds only secret lines); `type()` of one
 -- is still "string", so it is asked about explicitly.
@@ -336,7 +380,7 @@ end
 -- The colours of a run's non-empty parts (each line, split at the line breaks inside it) for Render's partColors:
 -- nil where a part has the first line's colour, "ffRRGGBB" where it differs (the gold flavour text under a green
 -- Use: line). → colors | nil (all one colour, or a colour the client keeps secret)
-function runColors(lines, first, last)
+function runColors(lines, first, last, skip)
   local function hex(fs)
     if type(fs.GetTextColor) ~= "function" then return nil end
     local r, g, b = fs:GetTextColor()
@@ -347,7 +391,7 @@ function runColors(lines, first, last)
   if not base then return nil end
   local colors, differs = { n = 0 }, false
   for i = first, last do
-    if lines[i].text ~= "" then
+    if lines[i].text ~= "" and not (skip and skip[i]) then
       local c = hex(lines[i].fs)
       if not c then return nil end
       for part in (lines[i].text .. "\n"):gmatch("(.-)\n") do
@@ -545,11 +589,18 @@ local function show(frame, area, kind, id, lines, first, last, name, runArgs, le
     -- Decided on what matched, not on what was written: hovered with the modifier held, the Equip records are
     -- captured but write nothing, and the run's record must still not take their lines.
     local matched, written = 0, 0
+    local skip
     if first and kind == "item.description" then
       matched, written = showEquipLines(surface, id, lines, first, last, refit)
+      -- a translated item: its own stat lines the translation does not cover keep their own ui record
+      skip = matched == 0 and Tooltip.uncoveredStatLines(id, lines, first, last, peeled) or nil
+      for i, s in pairs(skip or {}) do
+        if WFJ.Render.show(surface, "ui.L" .. i, lines[i].fs, lines[i].text, "ui", "ui", s.key,
+            { args = s.args, refit = refit }) then written = written + 1 end
+      end
     end
     if first and matched == 0 then
-      written = showRun(surface, area, kind, id, lines, first, last, refit, runArgs, nil, peeled)
+      written = written + showRun(surface, area, kind, id, lines, first, last, refit, runArgs, nil, peeled, skip)
     end
     if learn then
       written = written + showRun(surface, area, kind, learn.id, lines, learn.row, learn.row, refit, nil, "learn")
