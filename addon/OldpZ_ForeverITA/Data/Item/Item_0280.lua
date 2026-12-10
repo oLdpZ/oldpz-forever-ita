@@ -9,6 +9,8 @@ WFJ.Data.add("item", {
   [280074] = { "Aumenta del $N1% i danni da fuoco subiti e del $N2% la velocità di movimento per $D1.", 0x11d99fba, "u" },
   [280080] = { "I tuoi attacchi hanno una probabilità di attivare Cera, che infligge $N1 danni da arcano, o Affievolimento, che conferisce $N2 Forza per $D1.", 0x92f3b255, "u" },
   [280081] = { "Riduce del $N1% la probabilità che gli effetti di paura ti colpiscano.", 0xd3bb670e, "u" },
+  [280206] = { "Infligge $N1 danni da sacro al bersaglio. Infligge $N2 volte i danni ai Non Morti e ai demoni.", 0x6d51a01e, "u" },
+  [280213] = { "Riduce del $N1% la probabilità che gli effetti di paura ti colpiscano.", 0xd3bb670e, "u" },
   [280310] = { "Permette di vedere molto lontano.", 0x4c99356d, "u" },
   [280311] = { "Permette di vedere molto lontano.", 0x4c99356d, "u" },
   [280312] = { "Permette di vedere molto lontano.", 0x4c99356d, "u" },
@@ -26,6 +28,7 @@ WFJ.Data.add("item", {
   [280394] = { "Attiva un Goaz Warder.", 0x3e261b23, "u" },
   [280456] = { "Ti insegna a evocare questo compagno.", 0x42caee1b, "u" },
   [280544] = { "Ti insegna a evocare questa cavalcatura.", 0x720161a4, "u" },
+  [280579] = { "Ti insegna a evocare questa cavalcatura.", 0x720161a4, "u" },
   [280604] = { "Aumenta i danni inflitti da Assalto della Tempesta del $N1%.", 0x631b983b, "u" },
   [280605] = { "Aumenta la probabilità di critico di ⟦Healing Wave=Ondata di Cura⟧ e ⟦Lesser Healing Wave=Ondata di Cura Inferiore⟧ del $N1%.", 0x710ee120, "u" },
   [280607] = { "Aumenta la probabilità di critico di ⟦Lightning Bolt=Dardo Fulminante⟧ del $N1%.", 0x9a0e8a22, "u" },
@@ -44,4 +47,5 @@ WFJ.Data.add("item", {
   [280801] = { "Ti insegna a evocare questo compagno.", 0x42caee1b, "u" },
   [280803] = { "Ti insegna a evocare questo compagno.", 0x42caee1b, "u" },
   [280805] = { "Certi artigli sono più adatti a uccidere che a cucinare.", 0xcd1f6d29, "u" },
+  [280988] = { "Aumenta ⟦Feral Combat=Combattimento Ferino⟧ di $N1.", 0x3029c093, "u" },
 })

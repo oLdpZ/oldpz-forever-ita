@@ -9,6 +9,7 @@ WFJ.Data.add("spell", {
   [1297369] = { "Rimuove $N1 effetto di veleno.", "Rimuove $N1 effetto di veleno.", 0xac41a7c7, 0xac41a7c7, "uu" },
   [1297370] = { "I tuoi incantesimi di cura hanno il $N1% di probabilità di rimuovere $N2 effetto di veleno dal bersaglio.", nil, 0x163f309d, nil, "um" },
   [1297378] = { "Quando vieni colpito in combattimento, infligge $N1 danni da natura all'attaccante.", nil, 0xa5e49310, nil, "um" },
+  [1297431] = { "La lava erutta violentemente dal terreno, infliggendo $N1 danni da fuoco.", nil, 0xef6f24bb, nil, "um" },
   [1297442] = { "Competenza nei tirapugni aumentata di $N1.", nil, 0xcffc0304, nil, "um" },
   [1297448] = { "Aumenta il tuo livello effettivo di individuazione della furtività di $N1 per $D1, poi lo riduce di $N3 per $D2.", "Individuazione della furtività aumentata.", 0x3f0ad502, 0x2751c8b9, "uu" },
   [1297449] = { nil, "Individuazione della furtività ridotta.", nil, 0x2e151c40, "mu" },

@@ -1,7 +1,7 @@
 {"id": 472119, "field": "text", "en": "Wounded Soldier treated", "hash": "138cd076622f55ed", "src": "wdb@1.60.1.71037"}
 {"id": 472122, "field": "text", "en": "Contaminant eliminated", "hash": "5091aa981befa78d", "src": "wdb@1.60.1.71037"}
-{"id": 472272, "field": "text", "en": "Sit near the campfire", "hash": "d2953d4747208297", "src": "wdb@1.60.1.71309"}
-{"id": 472273, "field": "text", "en": "Gain the Boosted Rest buff", "hash": "801ef2f5803d205e", "src": "wdb@1.60.1.71309"}
+{"id": 472272, "field": "text", "en": "Sit near the campfire", "hash": "d2953d4747208297", "src": "wdb@1.60.1.71346"}
+{"id": 472273, "field": "text", "en": "Gain the Boosted Rest buff", "hash": "801ef2f5803d205e", "src": "wdb@1.60.1.71346"}
 {"id": 472284, "field": "text", "en": "Raise your tailoring skill to 20", "hash": "f38e72c6170a545b", "src": "wdb@1.60.1.70450"}
 {"id": 472684, "field": "text", "en": "Vessel Workstation disrupted", "hash": "c24eb6e62cc5df97", "src": "wdb@1.60.1.71037"}
 {"id": 472685, "field": "text", "en": "Disease Workstation disrupted", "hash": "584f73ac51db0dbc", "src": "wdb@1.60.1.71037"}
@@ -21,6 +21,6 @@
 {"id": 472986, "field": "text", "en": "Find Varian Wrynn", "hash": "d68a9c063320f877", "src": "wdb@1.60.1.71037"}
 {"id": 472989, "field": "text", "en": "Ghansurok baited with Nightsaber meat", "hash": "1115aeec2195a22b", "src": "wdb@1.60.1.71037"}
 {"id": 472990, "field": "text", "en": "Read the note on the ground", "hash": "ce08dc301abc7175", "src": "wdb@1.60.1.71037"}
-{"id": 472995, "field": "text", "en": "Find Mason Connery's Treasure", "hash": "81f8c97166f75d23", "src": "wdb@1.60.1.71037"}
+{"id": 472995, "field": "text", "en": "Find Mason Connery's Treasure", "hash": "81f8c97166f75d23", "src": "wdb@1.60.1.71346"}
 {"id": 472997, "field": "text", "en": "Find Mason Connery's Treasure", "hash": "81f8c97166f75d23", "src": "wdb@1.60.1.71037"}
 {"id": 472999, "field": "text", "en": "Find Mason Connery's Treasure", "hash": "81f8c97166f75d23", "src": "wdb@1.60.1.71037"}

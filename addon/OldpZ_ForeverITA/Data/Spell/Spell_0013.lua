@@ -264,7 +264,7 @@ WFJ.Data.add("spell", {
   [13809] = { "Piazza una trappola di gelo che crea una lastra di ghiaccio intorno a sé per $D1 quando il primo nemico si avvicina. Tutti i nemici entro $N2 m vengono rallentati del $N3% finché restano nell'area d'effetto. La trappola dura $D2. Può essere attiva una sola trappola di gelo alla volta.", nil, 0x921945ad, nil, "um" },
   [13810] = { nil, "Velocità di movimento ridotta del $N1%.", nil, 0x79a1e3df, "mu" },
   [13812] = { nil, "$N1 danni da fuoco ogni $N2 s.", nil, 0xa1772ba6, "mu" },
-  [13813] = { "Piazza una trappola di fuoco che esplode quando un nemico si avvicina, infliggendo $N1 danni da fuoco e altri $N2 danni da fuoco in $D1 a tutti i bersagli entro $N4 m. La trappola dura $D2. Può essere attiva una sola trappola di fuoco alla volta.", nil, 0x17fdbf4b, nil, "um" },
+  [13813] = { "Piazza una trappola di fuoco che esplode quando un nemico si avvicina, infliggendo $N1 danni da fuoco e altri $N2 danni da fuoco in $D1 a tutti i bersagli entro $N4 m. La trappola dura $D2. Può essere attiva una sola trappola di fuoco alla volta.", nil, 0x18df6fc6, nil, "um" },
   [13815] = { "Incanta in modo permanente dei guanti per conferire +$N1 Agilità.", nil, 0xa7a442ec, nil, "um" },
   [13817] = { "Incanta in modo permanente uno scudo per conferire +$N1 Tempra.", nil, 0xa3c7d65c, nil, "um" },
   [13819] = { "Evoca un cavallo da guerra da usare come cavalcatura.", { "Velocità a terra aumentata del $N1%. ", shape = { "1/0" } }, 0x0e0de767, 0x2195529a, "uu" },

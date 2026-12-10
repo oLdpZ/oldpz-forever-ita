@@ -25,5 +25,5 @@ WFJ.Data.add("spell", {
   [1287840] = { "Aumenta del $N1% la probabilità d'impatto degli incantesimi per $D1.", "Probabilità d'impatto degli incantesimi aumentata del $N1%.", 0x18dbbc83, 0xdaedfbaa, "uu" },
   [1287842] = { "Aumenta la salute massima di $N1 per $D1. L'effetto è raddoppiato nelle roccaforti e nelle città.", "Salute aumentata di $N1.", 0x2ff64b55, 0x9cbb49a4, "uu" },
   [1287963] = { "Evoca in un punto preciso un anello di luce che dura $D1. Rivela i fantasmi del passato.", nil, 0x0773cb4c, nil, "um" },
-  [1287976] = { "Scaglia una freccia avvelenata contro un bersaglio, infliggendo $N1 danni da natura e $N2 danni da natura ogni $D1 per $D2.", "$N1 danni da natura inflitti ogni $D1.", 0xc2e1f96b, 0xd8c7b0a1, "uu" },
+  [1287976] = { "Scaglia una freccia seghettata contro un bersaglio, infliggendo $N1 danni fisici e $N2 danni fisici ogni $D1 per $D2.", "$N1 danni fisici inflitti ogni $D1.", 0x92c9f16d, 0x30744182, "uu" },
 })

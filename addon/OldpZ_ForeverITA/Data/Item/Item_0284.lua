@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("item", {
   [284040] = { "Riduce i danni da caduta.", 0x879f36dd, "u" },
+  [284042] = { "Invoca la volontà degli Shen'dorei, aumentando lo Spirito di $N1 e permettendo al $N2% della rigenerazione totale della salute di continuare durante il combattimento per $D1.\nColei che risveglia l'alba", 0xfc0edd69, "u" },
   [284050] = { "Colpisce il bersaglio con Puntura Velenosa, infliggendo $N1 danni ogni $D1 per $D2.", 0xeb8de5e3, "u" },
   [284067] = { "Ricordi di un tempo prima della tragedia.", 0x576000cb, "u" },
   [284086] = { "Chiunque la ⟦Scarlet Crusade=Crociata Scarlatta⟧ ritenesse giusto uccidere vedeva solo occhi vuoti prima di morire.", 0xd99dd785, "u" },

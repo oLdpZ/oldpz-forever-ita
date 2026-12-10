@@ -56,5 +56,5 @@ WFJ.Data.add("spell", {
   [1272959] = { "Balza su un bersaglio, infliggendo $N1 danni da natura e rallentando il bersaglio e tutte le unità entro $N2 m del $N3% per $D1.", nil, 0xdb7fd1e6, nil, "um" },
   [1272962] = { "Balza su un bersaglio, infliggendo $N1 danni da natura e rallentando il bersaglio e tutte le unità entro $N2 m del $N3% per $D1.", "Rallentato del $N1% per $D1.", 0xdd3a6d21, 0x5aad331a, "uu" },
   [1272973] = { "Lancia una potente maledizione sul bersaglio, che subisce $N1 danni da ombra dopo $D1.", "Infligge $N1 danni da ombra dopo $D1.", 0x4cf4d517, 0x8b5908b1, "uu" },
-  [1272982] = { "Squarcia il bersaglio, facendolo sanguinare per il $N1% di danni ogni $D1 per $D2.", "Subisci $N1 danni ogni $D1.", 0x3a5d14a4, 0x106fe86e, "uu" },
+  [1272982] = { "Squarcia il bersaglio, facendolo sanguinare per $N1 danni ogni $D1 per $D2.", "Subisci $N1 danni ogni $D1.", 0x5a465062, 0x106fe86e, "uu" },
 })

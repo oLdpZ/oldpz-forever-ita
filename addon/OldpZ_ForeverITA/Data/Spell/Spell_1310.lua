@@ -44,6 +44,7 @@ WFJ.Data.add("spell", {
   [1310499] = { "Cura un alleato ogni $D1 per $D2.", "Danni curati ogni $D1.", 0x61f0e6eb, 0x7668097c, "uu" },
   [1310502] = { "Cura un alleato ogni $D1 per $D2.", "Danni curati ogni $D1.", 0x61f0e6eb, 0x7668097c, "uu" },
   [1310503] = { "Aumenta l'Armatura del bersaglio alleato di $N1, tutti gli attributi di $N2 e tutte le resistenze di $N3 per $D1.", "Armatura aumentata di $N1, tutti gli attributi di $N2 e tutte le resistenze di $N3.", 0x48c4c0cd, 0x4ce7615d, "uu" },
+  [1310530] = { "Ragnatele appiccicose bloccano i piedi del bersaglio, riducendone la velocità di movimento del $N1% finché resta nella ragnatela.", "Velocità di movimento ridotta del $N1%.", 0xa1c608c6, 0x7558307f, "uu" },
   [1310532] = { "I tuoi attacchi in mischia e a distanza contro i nemici afflitti da ⟦Hunter's Mark=Marchio del Cacciatore⟧ hanno il $N1% di probabilità di permettere l'attivazione di Morso della Mangusta. Dura $D1.", nil, 0x07396d22, nil, "um" },
   [1310533] = { "Morso della Mangusta fa anche sanguinare il bersaglio, infliggendo in $D1 danni pari al $N1% dei danni inflitti da Morso della Mangusta.", nil, 0x416f9d13, nil, "um" },
   [1310536] = { "Ferisce il bersaglio facendolo sanguinare, infliggendo $N1 danni in $D1.", "$N1 danni da sanguinamento subiti ogni $D1.", 0x47f171f5, 0x980052f1, "uu" },

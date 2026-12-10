@@ -21,6 +21,8 @@ WFJ.Data.add("item", {
   [228138] = { "Un romanzo consunto con note scritte a mano a margine. Un'interessante aggiunta alla collezione di qualsiasi biblioteca.", 0xde96d1d4, "u" },
   [228140] = { "Una controversa raccolta di appunti che mette in dubbio i pericoli del Flagello. Un'ottima aggiunta alla collezione di qualsiasi biblioteca.", 0x7079326e, "u" },
   [228141] = { "Una guida per principianti ai primi passi nell'arte di rianimare i morti. Un'ottima aggiunta alla collezione di qualsiasi biblioteca.", 0x26a1bec9, "u" },
+  [228162] = { "Inganna i nemici con un sosia, spingendo le creature vicine ad attaccarlo per $D1.", 0x96d3cac5, "u" },
+  [228166] = { "Scassina una serratura difficile.\nLa dama Prestor ne ha fatto buon uso.", 0x4d5aedba, "u" },
   [228175] = { "⟦Holy Shock=Folgore Sacra⟧ riduce di $D2 il tempo di lancio della tua prossima ⟦Holy Light=Luce Sacra⟧ lanciata entro $D1.", 0xc809364f, "u" },
   [228176] = { "Aumenta del $N1% la probabilità di critico di ⟦Lightning Bolt=Dardo Fulminante⟧.", 0x3efa5777, "u" },
   [228189] = { "Trasforma il membro del gruppo bersaglio in un amico.", 0x4617e15e, "u" },

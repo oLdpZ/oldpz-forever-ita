@@ -24,6 +24,7 @@ WFJ.Data.add("spell", {
   [1311604] = { "Infligge $N1 danni da sacro.", nil, 0x4e0fafde, nil, "um" },
   [1311605] = { "Cura $N1 danni.", nil, 0xac953362, nil, "um" },
   [1311606] = { "Colpisce il bersaglio con energia sacra, infliggendo $N1 danni da sacro a un nemico o curando un alleato di $N2.", nil, 0xd6df89f7, nil, "um" },
+  [1311628] = { "Richiama una tormenta che dura $D1, infliggendo $N2 danni da gelo ogni $D2 a tutti i nemici nell'area.", "Infligge $N1 danni da gelo ogni $D1.", 0xfc9386f5, 0x1b1f6a2c, "uu" },
   [1311647] = { "Infligge danni da sacro aggiuntivi con gli attacchi in mischia.", nil, 0x9f64934d, nil, "um" },
   [1311649] = { "Ti pervade di furia divina per $D1, facendo infliggere ai tuoi attacchi in mischia $N2 danni da sacro aggiuntivi. Con uno scudo equipaggiato, ogni attacco conferisce anche uno scudo assorbente pari al $N3% dei danni da sacro inflitti. Sul Paladino può essere attivo un solo Sigillo alla volta.\n\nLiberare l'energia di questo Sigillo infligge $N4 danni da sacro a un nemico e lo costringe ad attaccarti per $D2.", "Gli attacchi in mischia infliggono $N1 danni da sacro aggiuntivi.", 0x0b14db50, 0x8e809b34, "uu" },
   [1311650] = { "Sottopone il bersaglio al Giudizio, infliggendo danni da sacro.", nil, 0x2d426ec2, nil, "um" },

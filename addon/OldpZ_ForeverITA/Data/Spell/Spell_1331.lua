@@ -7,6 +7,7 @@ WFJ.Data.add("spell", {
   [1331092] = { "Riduce di $N1 la potenza d'attacco in mischia dei nemici vicini per $D1.", "Potenza d'attacco in mischia ridotta di $N1.", 0x7d2c8920, 0x100ea0c6, "uu" },
   [1331318] = { "Colpisce il terreno con violenza, infliggendo $N1 danni ai nemici vicini.", nil, 0x5f3f516b, nil, "um" },
   [1331324] = { "Aumenta di $N1 i danni da fuoco subiti da un nemico per $D1.", "Danni da fuoco inflitti aumentati di $N1.", 0x47f59a65, 0x6062b330, "uu" },
+  [1331365] = { "I rovi stritolano la vittima, uccidendola all'istante.", nil, 0x5b6ffd98, nil, "um" },
   [1331671] = { "A riposo.", "A riposo.", 0x8bafdcca, 0x8bafdcca, "uu" },
   [1331725] = { "Applicata alla canna da pesca, aumenta Pesca di $N1 per $N2 minuti.", nil, 0x026590ab, nil, "um" },
   [1331727] = { "Aumenta Pesca di $N1.", nil, 0x325349e2, nil, "um" },

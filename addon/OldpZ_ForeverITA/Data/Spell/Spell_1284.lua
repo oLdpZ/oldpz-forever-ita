@@ -11,5 +11,6 @@ WFJ.Data.add("spell", {
   [1284560] = { "Stai portando la bandiera dei ⟦Darkspear=Lanciascura⟧.\nPortala a un qualsiasi punto controllato per ottenere Punti Vittoria.", "Hai la bandiera dei ⟦Darkspear=Lanciascura⟧.\nPorta questa bandiera in un qualsiasi punto controllato per ottenere Punti Vittoria.", 0x4d8866b3, 0x4d8866b3, "uu" },
   [1284701] = { "Usa la Concoction of Cleansing sugli animali che hanno subito esperimenti con la cenere vile.", nil, 0x8ab34ce5, nil, "um" },
   [1284734] = { "Aumenta del $N1% la velocità di corsa e di nuoto.", "Velocità di corsa e di nuoto aumentata del $N1%.", 0x8cde9701, 0x9f1cfad8, "uu" },
+  [1284777] = { "Riporta in vita un personaggio morto con $N1 salute e $N2 mana. Non utilizzabile in combattimento.", nil, 0xe77fdb08, nil, "um" },
   [1284783] = { "Aumenta in modo permanente la tua reputazione con i mezzorsi di Barkskin Burrow.", nil, 0x900cff67, nil, "um" },
 })

@@ -12,6 +12,7 @@ WFJ.Data.add("item", {
   [282080] = { "Quando subisci un colpo in combattimento, infligge $N1 danni da fuoco all'aggressore.", 0xddbd4603, "u" },
   [282085] = { "Bagnato nel sangue del grande draco Hematos.", 0x0e13a081, "u" },
   [282285] = { "Fondi la chiave in una forgia per ottenere $N1 Lingotti di Bronzo.", 0x8a94dcd7, "u" },
+  [282291] = { "Ti insegna a evocare questa mascotte.", 0x42caee1b, "u" },
   [282315] = { "L'elsa è incredibilmente antica, ma il metallo che affiora sotto la polvere e lo sporco brilla ancora intensamente. Prima di spezzarsi, quest'arma era chiaramente un capolavoro.", 0xf7c48cda, "u" },
   [282337] = { "L'ultimo resto dell'antico difensore elementale di una città degli ⟦Highborne=Alti Nobili⟧.", 0x21d434b4, "u" },
   [282550] = { "Funge da ⟦Arclight Spanner=Chiave ad Arco⟧.", 0x9fbfe437, "u" },

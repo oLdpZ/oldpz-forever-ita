@@ -21,6 +21,7 @@ WFJ.Data.add("spell", {
   [1304778] = { nil, "Tempra aumentata del $N1%.", nil, 0x0852e08c, "mu" },
   [1304780] = { nil, "Agilità aumentata del $N1%.", nil, 0x41f6cfd1, "mu" },
   [1304782] = { nil, "Forza aumentata del $N1%.", nil, 0x1edb61ed, "mu" },
+  [1304936] = { "Infligge $N1 danni da gelo ai nemici vicini entro $N2 m.", nil, 0xa2f549cc, nil, "um" },
   [1304982] = { nil, "Impossibile da uccidere senza una Stone of Binding.", nil, 0xf2d6e0a6, "mu" },
   [1304986] = { nil, "Impossibile da uccidere senza una Stone of Binding.", nil, 0xf2d6e0a6, "mu" },
   [1304989] = { nil, "Impossibile da uccidere senza una Stone of Binding.", nil, 0xf2d6e0a6, "mu" },

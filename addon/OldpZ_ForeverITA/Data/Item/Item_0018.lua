@@ -24,6 +24,8 @@ WFJ.Data.add("item", {
   [18172] = { "Aggiunge in modo permanente 5 alla resistenza alla natura di un oggetto per le spalle.", 0x9ef2e9e4, "u" },
   [18173] = { "Aggiunge in modo permanente 5 alla resistenza all'ombra di un oggetto per le spalle.", 0x631f5035, "u" },
   [18182] = { "Aggiunge in modo permanente 5 alla resistenza a tutte le scuole di magia di un oggetto per le spalle.", 0xd092f3b9, "u" },
+  [18202] = { "Riduce la velocità di movimento del nemico del $N1% e lo fa sanguinare per $N2 danni in $D1.", 0xc429504f, "u" },
+  [18203] = { "Aumenta la velocità d'attacco del $N1% per $D1.", 0x639916cb, "u" },
   [18209] = { "Riduce la probabilità d'impatto degli attacchi del bersaglio del $N1% per $D1.", 0xa940a1d6, "u" },
   [18227] = { "Molto usato.", 0xe3e1b6f8, "u" },
   [18228] = { "Si tratta di una firma, o di qualcuno che ha versato dell'inchiostro in modo artistico.", 0x9fc35435, "u" },
