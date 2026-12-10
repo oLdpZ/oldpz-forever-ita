@@ -19,8 +19,10 @@ local UI = {
     "装備時: 呪文と効果によるダメージと回復量が最大%1$d増加。" },
   TOOLTIP_ITEM_STAT_CRIT_PERCENT_INCREASE = { "Equip: Improves your chance to get a critical strike by %1$.1f%%.",
     "装備時: クリティカル率が%1$.1f%%上昇。" },
+  TOOLTIP_ITEM_STAT_SKILL_FISHING_INCREASE = { "Equip: Increased Fishing +%1$d.", "装備時: 釣りスキル+%1$d。" },
 }
 local RUN_JA = "【装備】翻訳済みの説明。"
+local TRANSLATED = { [7000] = true, [7001] = true, [19022] = true } -- items with a translation
 
 describe("item tooltip carry-overs", function()
   local WFJ, tt
@@ -42,7 +44,7 @@ describe("item tooltip carry-overs", function()
       modifierHeld = WFJ.Modifier.isDown,
       lookup = function(kind, id)
         if kind == "ui" then local r = rows[id]; return r and { ja = r[1], status = r[3] } end
-        if kind == "item.description" and (id == 7000 or id == 7001) then return { ja = RUN_JA, status = "." } end
+        if kind == "item.description" and TRANSLATED[id] then return { ja = RUN_JA, status = "." } end
         return nil
       end,
       marker = function(n) return WFJ.Settings.get("marker." .. n) end,
@@ -51,7 +53,7 @@ describe("item tooltip carry-overs", function()
     }))
     -- the addon's translation lookup (Core/Lookup): item 7000 has a translation, every other item none
     WFJ.Lookup = { get = function(kind, id)
-      if kind == "item.description" and (id == 7000 or id == 7001) then return { ja = RUN_JA, status = "." } end
+      if kind == "item.description" and TRANSLATED[id] then return { ja = RUN_JA, status = "." } end
       return nil
     end }
     WFJ.Tooltip.init()
@@ -150,5 +152,19 @@ describe("item tooltip carry-overs", function()
       "Equip: Increases spell power by 12.", "Equip: Improves your chance to hit by 1%." })
     assert.are.equal(RUN_JA, left(3):GetText())
     assert.are.equal(" ", left(4):GetText())
+  end)
+
+  it("a stat line in the stats block is not the item's text: the flavour quote further down is", function()
+    -- Nat Pagle's Extreme Angler FC-5000: Forever prints the fishing skill as a stat above the durability, the
+    -- item's text (its flavour alone) after the requirements; the translation belongs on the quote
+    Stub.setItemTooltip(tt, "|Hitem:19022:0:0:0|h[Nat Pagle's Extreme Angler FC-5000]|h", {
+      "Nat Pagle's Extreme Angler FC-5000", "Binds when equipped", "Two-Hand",
+      "Equip: Increased Fishing +25.", "Durability 55 / 55", "Requires Fishing (100)", '"Limited Edition"' })
+    assert.are.equal("装備時: 釣りスキル+25。", left(4):GetText())
+    assert.are.equal(RUN_JA, left(7):GetText())
+    assert.are.same({ 4, 4 }, { WFJ.Tooltip.itemRun({ "n", "Equip: Increased Fishing +25.", "Durability 55 / 55",
+      '"Limited Edition"' }) })
+    -- a stat-only run with nothing after it stays the run (an untranslated item's Equip lines, as before)
+    assert.are.same({ 2, 2 }, { WFJ.Tooltip.itemRun({ "n", "Equip: Increased Fishing +25.", "Durability 55 / 55" }) })
   end)
 end)

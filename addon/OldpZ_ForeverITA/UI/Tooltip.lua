@@ -110,11 +110,10 @@ function Tooltip.lines(frame, side)
   return out
 end
 
--- Item: the maximal contiguous run of description lines, scanning from line 2. → first, last | nil
-function Tooltip.itemRun(texts)
-  local pre = prefixes()
+-- One maximal contiguous run of description lines starting at or after `from`. → first, last | nil
+local function runFrom(texts, pre, from)
   local first
-  for i = 2, #texts do
+  for i = from, #texts do
     if isDescription(texts[i], pre) then first = i; break end
   end
   if not first then return nil end
@@ -123,6 +122,35 @@ function Tooltip.itemRun(texts)
     local nxt = last + 1
     while nxt <= #texts and texts[nxt] == "" do nxt = nxt + 1 end -- blank lines inside the run belong to it
     if nxt <= #texts and isDescription(texts[nxt], pre) then last = nxt else break end
+  end
+  return first, last
+end
+
+-- A run whose every non-empty line is one of the item's own stat lines ("Equip: Increased Fishing +25.",
+-- UIStrings statLine), never its text.
+local function statsOnly(texts, first, last)
+  local index = WFJ.UIIndex
+  if not index or type(index.statLine) ~= "function" then return false end
+  for i = first, last do
+    if texts[i] ~= "" and not index:statLine(texts[i]) then return false end
+  end
+  return true
+end
+
+-- Item: the maximal contiguous run of description lines, scanning from line 2. → first, last | nil
+-- Forever prints some of an item's own stats as "Equip:" lines in the stats block, above the durability, apart
+-- from the item's text further down (Nat Pagle's Extreme Angler FC-5000: "Equip: Increased Fishing +25." there,
+-- its flavour quote after the requirements). A run of stat lines alone is passed over when another run follows:
+-- that one is the item's text, and the stat lines are structural ui lines. With nothing after it, it stays the
+-- run (an untranslated item's Equip lines, showEquipLines).
+function Tooltip.itemRun(texts)
+  local pre = prefixes()
+  local first, last = runFrom(texts, pre, 2)
+  if not first then return nil end
+  while statsOnly(texts, first, last) do
+    local f2, l2 = runFrom(texts, pre, last + 1)
+    if not f2 then break end
+    first, last = f2, l2
   end
   return first, last
 end
