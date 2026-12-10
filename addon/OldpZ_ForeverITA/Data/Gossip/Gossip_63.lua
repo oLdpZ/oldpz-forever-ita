@@ -10,6 +10,7 @@ WFJ.Data.add("gossip", {
   ["632419adfa2ea29d"] = { "Ero proprio accanto a te, imbecille. So cosa cerchi.", "." },
   ["632ab041747c7123"] = { "Potresti darmi qualche moneta?", "." },
   ["632e58a8ef571d76"] = { "Cerchi una conoscenza più elevata. Tepa è benedetta da tale conoscenza. Dovrebbe essere qui vicino, da qualche parte...", "." },
+  ["63305c425fdf09ed"] = { "Dato che pratichi l'Ingegneria dei Goblin e sei in regola, posso rinnovare una tessera scaduta per la quota di due monete d'oro. Una volta pagata, ti verrà rilasciata una nuova tessera di socio, che ti darà accesso agli schemi d'Ingegneria dei Goblin presso gli istruttori adatti.\n\nQuesta tessera dura due settimane di attività, al termine delle quali la quota sarà di nuovo dovuta! Se vuoi accedere agli schemi, dovrai metterti in pari con la quota.", "." },
   ["63331c68673d9178"] = { "Sì, dev'essere Austil de Mon. Se ne sta sempre nella taverna all'estremità sud-est della città. Si chiama ⟦Gallows' End Tavern=Taverna dell'Impiccato⟧, non puoi sbagliare.", "." },
   ["635624c4e75949ab"] = { "Magnifico! Le farò mandare subito con un corriere a ⟦Undercity=Sepulcra⟧!\n\nQuanto a te, ecco la paga, come promesso. Tieniti il resto, sudicia bestia!", "." },
   ["635c53166c8f9498"] = { "Una richiesta? Intendi la sua minaccia a malapena velata? Torna da Elaadrin e digli che, se ha qualcosa da dire, può venire a dirmelo di persona.", "." },

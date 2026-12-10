@@ -42,6 +42,7 @@ WFJ.Data.add("gossip", {
   ["0ed841a149622da7"] = { "Grazie per avermi aiutato. Da qui conosco la strada.", "." },
   ["0edc101af75766bd"] = { "Hai trovato prove sul luogo della ⟦Shady Rest Inn=Locanda Ombracalma⟧?", "." },
   ["0edead8039ca1667"] = { "Stai in guardia, {name}!", "." },
+  ["0edf6ec79a9a09db"] = { "Niente di meglio di una bella vista sul porto per accaparrarsi per primi i carichi in arrivo.", "." },
   ["0ee1dc59a551b570"] = { "Un caposaldo della ⟦Thorium Brotherhood=Fratellanza del Torio⟧.\n\nI cristalli d'arcanite si estraggono da ricchi filoni di torio. Grazie all'abilità di potenti alchimisti, nascono i Lingotti d'Arcanite.\n\nCerca un minatore, se non lo sei... e trova un buon alchimista! Ti serviranno entrambi.", "." },
   ["0ee4efaa2a2e9e69"] = { "Il buon dottore salva la situazione! URRÀ!", "." },
   ["0ee6d6682fe61ba1"] = { "Se il tuo forte è la sartoria, Vizzklick avrà di sicuro quello che ti serve. Dai un'occhiata in giro, {name}, e fammi sapere se vuoi comprare qualcosa!", "." },

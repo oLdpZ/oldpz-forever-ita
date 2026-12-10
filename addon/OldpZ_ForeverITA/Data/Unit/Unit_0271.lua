@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("unit", {
   [271334] = { "Artigliomarcio Impazzito", nil, 0x83ee1d56, nil, ".m" },
+  [271348] = { "Vincolatore d'Anime delle Fauci di Drago", nil, 0xaa536c2b, nil, ".m" },
   [271351] = { "Bonificatore delle Fauci di Drago", nil, 0x7f5735f8, nil, ".m" },
   [271446] = { "Draco Rosso", nil, 0xd4291be3, nil, ".m" },
   [271460] = { nil, nil, 0x0a6e9c24, nil, "em" },

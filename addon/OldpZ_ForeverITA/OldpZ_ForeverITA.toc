@@ -541,6 +541,7 @@ Data\Unit\Unit_0214.lua
 Data\Unit\Unit_0215.lua
 Data\Unit\Unit_0216.lua
 Data\Unit\Unit_0218.lua
+Data\Unit\Unit_0220.lua
 Data\Unit\Unit_0227.lua
 Data\Unit\Unit_0230.lua
 Data\Unit\Unit_0242.lua

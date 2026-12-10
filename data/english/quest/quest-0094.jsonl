@@ -1035,6 +1035,7 @@
 {"id": 94973, "field": "title", "en": "Krol'dok Moulding", "hash": "305b1b168e16ed93", "src": "wdb@1.60.1.71037"}
 {"id": 94973, "field": "objectives", "en": "Find someone in Rog'mar who may know about the mould.", "hash": "6dfc23b7362b1a91", "src": "wdb@1.60.1.71037"}
 {"id": 94973, "field": "description", "en": "<The moulding appears to be for a key.>", "hash": "5b0f1c4a0435963a", "src": "wdb@1.60.1.71037"}
+{"id": 94973, "field": "completion", "en": "A curious find, $N. If this is from the stronghold it must be important.", "hash": "6078ac36316a112c", "src": "collector@1.60.1.71309"}
 {"id": 94974, "field": "title", "en": "Key Ingredients", "hash": "e6ec6354664ad7d8", "src": "wdb@1.60.1.71037"}
 {"id": 94974, "field": "objectives", "en": "Bring $1oa Thick Leather and $2oa Iron Bar to Kreza Darkthorn.", "hash": "5b6e5eda4ff3336b", "src": "wdb@1.60.1.71037"}
 {"id": 94974, "field": "description", "en": "The moulding is crude and worn, but we may be able to fashion a key.\r\n\r\nIt may take some time to gather the components necessary. I'll keep these embers running hot while you gather the materials.", "hash": "3c76f064b3f29686", "src": "wdb@1.60.1.71037"}

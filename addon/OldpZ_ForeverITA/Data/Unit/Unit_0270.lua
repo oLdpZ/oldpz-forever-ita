@@ -8,4 +8,5 @@ WFJ.Data.add("unit", {
   [270582] = { nil, nil, 0x520499a6, nil, "em" },
   [270664] = { "Sputaveleno Telatossica", nil, 0x473e5c43, nil, ".m" },
   [270667] = { "Sacerdote di Farholde", nil, 0xa2bea504, nil, ".m" },
+  [270780] = { nil, nil, 0x0af967d5, nil, "em" },
 })

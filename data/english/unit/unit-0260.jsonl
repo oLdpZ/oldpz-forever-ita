@@ -8,6 +8,7 @@
 {"id": 260390, "field": "name", "en": "Captain Bentcoin", "hash": "039fac2bb7574f84", "src": "collector@1.60.1.71309"}
 {"id": 260391, "field": "name", "en": "Captain Haynes", "hash": "20daad9d6d8d633e", "src": "collector@1.60.1.71309"}
 {"id": 260405, "field": "name", "en": "Wharfmaster Steamfizzle", "hash": "6dcdf2f7581785ba", "src": "collector@1.60.1.71139"}
+{"id": 260419, "field": "name", "en": "Slugjaw", "hash": "c56d62b990bdafd4", "src": "collector@1.60.1.71309"}
 {"id": 260487, "field": "name", "en": "Gritta Chumwater", "hash": "c072294c80ef9113", "src": "collector@1.60.1.71139"}
 {"id": 260525, "field": "name", "en": "Tallow Sparksocket", "hash": "baf25aff76d028e3", "src": "collector@1.60.1.71139"}
 {"id": 260540, "field": "name", "en": "Jasper Geartoggle", "hash": "3e0851ac33fda360", "src": "collector@1.60.1.71139"}
@@ -22,6 +23,7 @@
 {"id": 260570, "field": "name", "en": "Stitch Pinwizzle", "hash": "eb43d9a2cac67ae2", "src": "collector@1.60.1.71139"}
 {"id": 260803, "field": "name", "en": "Highland Spider", "hash": "b19636035d6a0cfb", "src": "collector@1.60.1.71037"}
 {"id": 260809, "field": "name", "en": "Highland Tortoise", "hash": "43015d3919d68597", "src": "collector@1.60.1.71037"}
+{"id": 260857, "field": "name", "en": "Tazzik", "hash": "3e9409987fedc442", "src": "collector@1.60.1.71309"}
 {"id": 260863, "field": "name", "en": "Sentry Rivers", "hash": "d5dd0a1efcbe8dbd", "src": "collector@1.60.1.71309"}
 {"id": 260864, "field": "name", "en": "Sentry Tillman", "hash": "2ae73d40f6a6d8c3", "src": "collector@1.60.1.71309"}
 {"id": 260968, "field": "name", "en": "Twilight Mauler", "hash": "3196985b78a3bc8c", "src": "collector@1.60.1.71139"}

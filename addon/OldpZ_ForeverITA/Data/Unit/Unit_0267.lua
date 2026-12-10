@@ -12,4 +12,5 @@ WFJ.Data.add("unit", {
   [267357] = { "⟦Red Skeletal Horse=Cavallo Scheletrico Rosso⟧", nil, 0x8c7fb5c5, nil, ".m" },
   [267358] = { "⟦Blue Skeletal Horse=Cavallo Scheletrico Blu⟧", nil, 0x9675b392, nil, ".m" },
   [267364] = { "⟦Brown Skeletal Horse=Cavallo Scheletrico Bruno⟧", nil, 0xd6fd7eb0, nil, ".m" },
+  [267525] = { "Wizzik Frizzapolvere", nil, 0x7e72c4ba, nil, ".m" },
 })
