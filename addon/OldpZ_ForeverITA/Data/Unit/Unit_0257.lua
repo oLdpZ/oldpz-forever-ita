@@ -8,6 +8,7 @@ WFJ.Data.add("unit", {
   [257080] = { "Guardia della Cavalleria", nil, 0x5df4f610, nil, ".m" },
   [257292] = { nil, nil, 0x4c20878d, nil, "em" },
   [257294] = { "Lizi Pizzicafischio", nil, 0xbcea175f, nil, ".m" },
+  [257429] = { "⟦Shadowforge Digger=Scavatore di Forgiascura⟧ Furioso", nil, 0xe55f767a, nil, ".m" },
   [257551] = { "Valreaa Valvento", nil, 0x3a1c51c8, nil, ".m" },
   [257554] = { "Halaan Occhio di Falco", nil, 0xb61ebf1d, nil, ".m" },
   [257861] = { "Ammiraglia Lamora", nil, 0x7f2fde5c, nil, ".m" },

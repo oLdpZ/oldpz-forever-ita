@@ -38,6 +38,7 @@ WFJ.Data.add("gossip", {
   ["d79cd13e91baba32"] = { "Grazie, {name}! Finalmente libertà!!!", "." },
   ["d79e417dae9a4c65"] = { "È bello rivederti, Erland. Qual è il tuo rapporto?", "." },
   ["d79e8a9d5e4ba315"] = { "Buona fortuna con Arugal. Ora devo tornare in fretta da Hadrec.", "." },
+  ["d7a70cb3657d0a0d"] = { "La battaglia nella ⟦Warsong Gulch=Forra dei Cantaguerra⟧ infuria ancora, {name}. Fai la tua parte per scacciare le ⟦Silverwing Sentinels=Sentinelle Alargentea⟧ dalle nostre terre!", "." },
   ["d7aa48f0c3c0ef20"] = { "Ah sì, è Seikwa che devi trovare. Credo di averla vista l'ultima volta davanti alla locanda.", "." },
   ["d7afb8aaed90a6f4"] = { "Non posso addestrarti.", "." },
   ["d7b1179974d2ed60"] = { "Quando il lavoro di un fabbro raggiunge il tuo livello di maestria, gli offro una scelta.\n\nNon sei obbligat<o/a> a scegliere, ma te lo consiglio: dopotutto, vuoi restare una recluta per sempre? Sono i forgiatori di armature e di armi più esperti a rifornire i nostri eserciti, a vincere le nostre guerre e a guadagnarsi la gloria!\n\nMa attenzione, {name}. Una volta fatta la scelta e completati i compiti richiesti, non si torna indietro. Si può percorrere un solo cammino.", "." },

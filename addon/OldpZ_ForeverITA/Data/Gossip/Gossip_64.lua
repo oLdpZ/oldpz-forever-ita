@@ -22,6 +22,7 @@ WFJ.Data.add("gossip", {
   ["647f5818e0183cc3"] = { "È proprio Reethe. Andiamo a sentire cos'ha da dire, eh?", "." },
   ["6483dc2f27b87439"] = { "Pesce tanto buono. Tu viene imparare pesce? Mangia pesce? Mmmmm...", "." },
   ["648554f1b64a5b0e"] = { "Ho la tua bambola! Marameo!", "." },
+  ["6486ac15d3ee5a76"] = { "Ben fatto, {class}! Hai contribuito a garantire all'Orda il possesso della ⟦Warsong Gulch=Forra dei Cantaguerra⟧!", "." },
   ["648b9487e6f5f3e5"] = { "%s batte le mani con entusiasmo.", "." },
   ["648c113eee9bfd16"] = { "Vediamo, vediamo. Avevo quei numeri qui da qualche parte. Ah sì, eccoli! Finora l'⟦Alliance=Alleanza⟧ ha raccolto $2047w stranglekelp sui $2048w necessari. Qui dice anche che abbiamo $2053w Fiori di Loto Purpureo su $2055w e $2057w Lacrime di Arthas sulle $2058w necessarie.", "." },
   ["649078b2dce9d490"] = { "La tua armatura è pronta, {name}.", "." },

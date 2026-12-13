@@ -18,7 +18,7 @@ Funziona solo con **World of Warcraft: Forever**. Non è per WoW Classic né per
 |---|---|
 | Missioni | 5.846 |
 | Righe di dialogo dei PNG | 11.809 |
-| Pagine di libri | 927 |
+| Pagine di libri | 928 |
 | Pagine di lettere | 208 |
 | Tooltip degli oggetti | 10.673 |
 | Tooltip delle abilità | 20.085 |

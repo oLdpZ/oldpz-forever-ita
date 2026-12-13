@@ -4,5 +4,7 @@ WFJ.Data.add("unit", {
   [269068] = { "Eylah Corno Solare", nil, 0x28273c23, nil, ".m" },
   [269152] = { "Tylana Zoccolo Nudo", nil, 0x7e6a573c, nil, ".m" },
   [269175] = { "Erbaccia Carnivora", nil, 0x1f538a78, nil, ".m" },
+  [269452] = { "Melma Eccitabile", nil, 0xb1e898f3, nil, ".m" },
+  [269577] = { nil, nil, 0x31adc869, nil, "em" },
   [269647] = { nil, nil, 0x39ddf38c, nil, "em" },
 })

@@ -986,7 +986,7 @@
 {"id": 8428, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.15.9.69722"}
 {"id": 8428, "field": "objectives", "en": "Bring 3 Warsong Gulch Marks of Honor to a Horde Warbringer outside the battlegrounds.", "hash": "cff9743ef61a4a09", "src": "wdb@1.15.9.69722"}
 {"id": 8428, "field": "description", "en": "The battle in Warsong Gulch against the Silverwing Sentinels is of great importance.  Under the guise of protecting a forest that doesn't belong to them, the Alliance seeks to deny the Horde one of our largest sources for lumber.$B$BDo not let this happen, $N!  Come back to me with proof of serving the Horde in a worthy manner!\r\n", "hash": "134a3898207f42ec", "src": "wdb@1.15.9.69722"}
-{"id": 8428, "field": "progress", "en": "The battle in Warsong Gulch against the Silverwing Sentinels is of great importance. Under the guise of protecting a forest that doesn't belong to them, the Alliance seeks to deny the Horde one of our largest sources for lumber.$B$BDo not let this happen, $N! Come back to me with proof of serving the Horde in a worthy manner!", "hash": "134a3898207f42ec", "src": "vmangos@13b49dc"}
+{"id": 8428, "field": "progress", "en": "Bring 3 Warsong Gulch Marks of Honor to a Horde Warbringer outside the battlegrounds.", "hash": "cff9743ef61a4a09", "src": "collector@1.60.1.71346"}
 {"id": 8428, "field": "completion", "en": "Excellent! You've shown your worth by defending our operations in Warsong Gulch! May word of your honor spread far and wide across our lands.", "hash": "f832f61bb589eaa4", "src": "vmangos@13b49dc"}
 {"id": 8429, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.15.9.69722"}
 {"id": 8429, "field": "objectives", "en": "Bring 3 Warsong Gulch Marks of Honor to a Horde Warbringer outside the battlegrounds.", "hash": "cff9743ef61a4a09", "src": "wdb@1.15.9.69722"}
@@ -1001,6 +1001,8 @@
 {"id": 8431, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.60.1.71037"}
 {"id": 8432, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.60.1.71037"}
 {"id": 8433, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.60.1.71037"}
+{"id": 8433, "field": "progress", "en": "The battle in Warsong Gulch rages on, $N. Do your part to drive the Silverwing Sentinels out of our lands!", "hash": "d7a70cb3657d0a0d", "src": "collector@1.60.1.71346"}
+{"id": 8433, "field": "completion", "en": "Well done, $C! You've helped ensure the Horde's ownership over Warsong Gulch!", "hash": "6486ac15d3ee5a76", "src": "collector@1.60.1.71346"}
 {"id": 8434, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.60.1.71037"}
 {"id": 8435, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.60.1.71037"}
 {"id": 8436, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "wdb@1.60.1.71346"}
@@ -1026,6 +1028,8 @@
 {"id": 8440, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "collector@1.60.1.71037"}
 {"id": 8440, "field": "progress", "en": "The war against the Alliance scum demands resources, $N! We cannot allow our stockpiles to run dry in the middle of a battle. Continue to ensure Arathi Basin remains in our hands!", "hash": "6512dfccf148f76c", "src": "collector@1.60.1.71037"}
 {"id": 8441, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "wdb@1.60.1.71037"}
+{"id": 8441, "field": "progress", "en": "The war against the Alliance scum demands resources, $N! We cannot allow our stockpiles to run dry in the middle of a battle. Continue to ensure Arathi Basin remains in our hands!", "hash": "6512dfccf148f76c", "src": "collector@1.60.1.71346"}
+{"id": 8441, "field": "completion", "en": "Excellent work, $N! As long as Arathi Basin stays under our control our supplies will be well stocked.", "hash": "3c72d78a1cd7d423", "src": "collector@1.60.1.71346"}
 {"id": 8442, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "wdb@1.60.1.71037"}
 {"id": 8443, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "wdb@1.60.1.71037"}
 {"id": 8444, "field": "title", "en": "<NYI> <TXT> gossip shade of ambermoon", "hash": "9c0150fad386bb41", "src": "pfquest@7786596"}

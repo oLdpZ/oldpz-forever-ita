@@ -55,5 +55,6 @@ WFJ.Data.add("gossip", {
   ["cfedf86221f4c830"] = { "Buona fortuna, {name}. E ricorda: cerca Muiredon dopo aver portato a termine il compito.", "." },
   ["cff2e4b2869246cc"] = { "%s distrugge la picca!", "." },
   ["cff6852b997e52d9"] = { "Il potere della ⟦Tear of the Moons=Lacrima delle Lune⟧ è mio! Mio, ho detto!", "." },
+  ["cff9743ef61a4a09"] = { "Porta 3 Marchi d'Onore della ⟦Warsong Gulch=Forra dei Cantaguerra⟧ a un araldo della guerra dell'Orda fuori dai campi di battaglia.", "." },
   ["cffd875bf424fbf8"] = { "Cra cra.", "." },
 })

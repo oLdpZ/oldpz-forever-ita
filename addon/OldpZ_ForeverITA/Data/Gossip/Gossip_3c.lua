@@ -25,6 +25,7 @@ WFJ.Data.add("gossip", {
   ["3c6b0d4ac3004df1"] = { "Druidi e i vostri sciocchi cambi di forma. Vediamoli all'opera!", "." },
   ["3c6f43ff5bdd4ac8"] = { "Che lusinga, ma davvero non mi interessa... Cosa? Vuoi sapere dove imparare l'incantamento? Oh, che imbarazzo! Be', dovresti... di sicuro potresti... andare da, ehm... Taladan! Sì, va' da Taladan, nella ⟦Craftsmen's Terrace=Terrazza degli Artigiani⟧!", "." },
   ["3c717724dff46365"] = { "%s ti prosciuga il mana e si trasforma in pietra.", "." },
+  ["3c72d78a1cd7d423"] = { "Ottimo lavoro, {name}! Finché il ⟦Arathi Basin=Bacino d'Arathi⟧ resterà sotto il nostro controllo, le nostre scorte saranno ben fornite.", "." },
   ["3c7a1a4d568c2f59"] = { "Ne è stato aperto uno sulla Terrazza dei Mercanti. Se prendi il sentiero che dalla banca porta a sud-est, dovrebbe essere facile da trovare.", "." },
   ["3c7f8fb3e95d1eba"] = { "L'influenza della Shattered Hand domina queste terre. Siamo il velo che copre Kalimdor: i protettori, la polizia, i giudici, la giuria e, alla fine, i boia. Vediamo tutto, sappiamo tutto.\n\nSei <cresciuto/cresciuta> molto nel tempo che hai passato al servizio della Hand, {name}. È giunto il momento di mandarti sul campo.\n\nSei <pronto/pronta> ad affrontare la tua prossima missione?", "." },
   ["3c7fe1a48c7f29f7"] = { "Ops! Era un po' fuori. Non ho nemmeno colpito il bersaglio!", "." },
