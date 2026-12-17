@@ -282,7 +282,8 @@ local function build()
   -- Blizzard_Minimap/Classic/MinimapTracking_Simple.xml]; scaled to our 52 px border (×0.8125): 20×20 at 5, -5
   icon:SetSize(20, 20)
   icon:SetPoint("TOPLEFT", 5, -5)
-  b.icon = icon
+  -- kept on the module, never on the button: the button is a child of the client's minimap
+  MinimapButton.iconTexture = icon
   local border = b:CreateTexture(nil, "OVERLAY")
   border:SetTexture("Interface\\Minimap\\MiniMap-TrackingBorder")
   border:SetSize(52, 52)
@@ -293,8 +294,8 @@ local function build()
   b:SetScript("OnClick", function(self, mouseButton)
     -- the mouse-up that ends a drag is not a click: a click within DRAG_GRACE seconds of the drag's end is dropped;
     -- the flag is time-based, so a client that sends no click after a drag never swallows the next one
-    local stop = self.dragStoppedAt
-    self.dragStoppedAt = nil
+    local stop = MinimapButton.dragStoppedAt
+    MinimapButton.dragStoppedAt = nil
     if stop and (GetTime() - stop) <= MinimapButton.DRAG_GRACE then return end
     MinimapButton.click(self, mouseButton)
   end)
@@ -305,7 +306,7 @@ local function build()
   b:SetScript("OnDragStop", function(self)
     self:SetScript("OnUpdate", nil)
     MinimapButton.setAngle(MinimapButton.cursorAngle())
-    self.dragStoppedAt = GetTime()
+    MinimapButton.dragStoppedAt = GetTime()
   end)
   b:SetScript("OnEnter", function(self) MinimapButton.showTooltip(self) end)
   b:SetScript("OnLeave", function() MinimapButton.hideTooltip() end)

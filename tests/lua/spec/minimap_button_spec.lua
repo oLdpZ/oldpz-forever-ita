@@ -45,8 +45,8 @@ describe("the minimap button", function()
     assert.is_true(b:IsShown())
     assert.are.same(at(MB.DEFAULT_ANGLE), b.point)
     assert.is_nil(db.minimap)
-    assert.are.equal(MB.ICON, b.icon.texture)
-    assert.are.equal("OFI_MinimapButtonIcon", b.icon.name) -- the `<name>Icon` the template's press moves
+    assert.are.equal(MB.ICON, MB.iconTexture.texture)
+    assert.are.equal("OFI_MinimapButtonIcon", MB.iconTexture.name) -- the `<name>Icon` the template's press moves
   end)
 
   it("a drag moves it around the rim and saves the angle; the mouse-up that ends it is no click", function()

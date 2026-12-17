@@ -52,6 +52,21 @@ local UI = {
   VOICE_CHAT_SERVICE_LEGACY = { "Legacy", "レガシー" },
   VOICE_CHAT_TTS_STT_ENABLED = { "Text-to-Speech and Speech-to-Text enabled", "読み上げと音声入力を有効にしました" },
   DEATH_RECAP_TEXT = { "You died.", "死亡しました。" }, -- the label of DEATH_RECAP_LINK's death: link
+  -- lines the C client writes itself that players' English Collectors found in chat
+  FACTION_STANDING_CHANGED = { "You are now %s with %s.", "%2$sとの評判が%1$sになりました。" },
+  FACTION_STANDING_LABEL5 = { "Friendly", "友好" },
+  FEEDPET_LOG_FIRSTPERSON = { "Your pet begins eating the %s.", "あなたのペットが%sを食べ始めた。" },
+  WHO_LIST_FORMAT = { "|Hplayer:%s|h[%s]|h: Level %d %s %s - %s", "|Hplayer:%s|h[%s]|h: レベル %d %s %s - %s" },
+  WHO_LIST_GUILD_FORMAT = { "|Hplayer:%s|h[%s]|h: Level %d %s %s <%s> - %s",
+    "|Hplayer:%s|h[%s]|h: レベル %d %s %s <%s> - %s" },
+  WHO_NUM_RESULTS = { "%d |4player:players; total", "合計%d人" },
+  HELP_TEXT_LINE2 = { "- 'x' to sit/stand", "- 'x'で座る・立つ" },
+  CHAT_HELP_TEXT_LINE3 = { "/chat, /chathelp - This help", "/chat, /chathelp - このヘルプ" },
+  DUEL_COUNTDOWN = { "Duel starting: %d", "決闘開始まで：%d" },
+  GAMEPAD_CONNECTED = { "GamePad %d connected: %s", "ゲームパッド%dが接続されました：%s" },
+  BATTLE_PET_NEW_PET = { "%s has been added to your pet journal!", "%sがペット図鑑に追加されました！" },
+  TARGET_ICON_SET = { "|Hplayer:%s|h[%s]|h sets |TInterface\\TargetingFrame\\UI-RaidTargetingIcon_%d:0|t on %s.",
+    "|Hplayer:%s|h[%s]|hが|TInterface\\TargetingFrame\\UI-RaidTargetingIcon_%d:0|tを%sに付けました。" },
 }
 local NAMES = { "CHAT_FRAMES", "ChatTypeInfo", "ChatFrame1", "ChatFrame2", "FCF_OpenTemporaryWindow",
   "issecretvalue" }
@@ -147,6 +162,35 @@ describe("SYSTEM chat lines", function()
     H.uiTeardown()
     Stub.keys.alt = false
     for _, n in ipairs(NAMES) do _G[n] = nil end
+  end)
+
+  it("the chat lines players' Collectors found are Japanese, their values kept as the client wrote them", function()
+    local f = _G.ChatFrame1
+    f:AddMessage("You are now Friendly with Darnassus.", 0.5, 0.5, 1, FACTION)
+    assert.are.equal("Darnassusとの評判が友好になりました。", f:Last())
+    system(f, "Your pet begins eating the Tough Jerky.")
+    assert.are.equal("あなたのペットがTough Jerkyを食べ始めた。", f:Last())
+    system(f, "|Hplayer:Reyn|h[Reyn]|h: Level 12 Night Elf Druid - Teldrassil")
+    assert.are.equal("|Hplayer:Reyn|h[Reyn]|h: レベル 12 Night Elf Druid - Teldrassil", f:Last())
+    system(f, "|Hplayer:Reyn|h[Reyn]|h: Level 12 Night Elf Druid <Sleepy Owls> - Teldrassil")
+    assert.are.equal("|Hplayer:Reyn|h[Reyn]|h: レベル 12 Night Elf Druid <Sleepy Owls> - Teldrassil", f:Last())
+    system(f, "3 players total")
+    assert.are.equal("合計3人", f:Last())
+    system(f, "1 player total")
+    assert.are.equal("合計1人", f:Last())
+    system(f, "- 'x' to sit/stand")
+    assert.are.equal("- 'x'で座る・立つ", f:Last())
+    system(f, "/chat, /chathelp - This help")
+    assert.are.equal("/chat, /chathelp - このヘルプ", f:Last())
+    system(f, "Duel starting: 3")
+    assert.are.equal("決闘開始まで：3", f:Last())
+    system(f, "GamePad 1 connected: Xbox Controller")
+    assert.are.equal("ゲームパッド1が接続されました：Xbox Controller", f:Last())
+    system(f, "Mechanical Squirrel has been added to your pet journal!")
+    assert.are.equal("Mechanical Squirrelがペット図鑑に追加されました！", f:Last())
+    system(f, "|Hplayer:Reyn|h[Reyn]|h sets |TInterface\\TargetingFrame\\UI-RaidTargetingIcon_8:0|t on Hogger.")
+    assert.are.equal("|Hplayer:Reyn|h[Reyn]|hが|TInterface\\TargetingFrame\\UI-RaidTargetingIcon_8:0|tをHoggerに付けました。",
+      f:Last())
   end)
 
   it("a server notice is its ServerMessages row, the time kept as the client wrote it", function()
@@ -382,24 +426,31 @@ describe("SYSTEM chat lines", function()
       local m = chatFrame()
       assert.are.equal(1, WFJ.ChatSystem.hookKeyed(m, keys))
       assert.are.equal(0, WFJ.ChatSystem.hookKeyed(m, keys)) -- once
+      -- the stored line stays the client's English: the Japanese goes on the visible line at the redraw
+      local function shown(i) m:Refresh(); return m.visibleLines[i]:GetText() end
       m:AddMessage("Today", 0.4, 0.4, 0.4)
-      assert.are.equal("今日", m:Last())
+      assert.are.equal("Today", m:Last())
+      assert.are.equal("今日", shown(2))
       m:AddMessage("Message of the Day: \"Raid at 8. Bring flasks!\"", 1, 1, 0)
-      assert.are.equal("今日のメッセージ: 「Raid at 8. Bring flasks!」", m:Last())
+      assert.are.equal("Message of the Day: \"Raid at 8. Bring flasks!\"", m:Last())
+      assert.are.equal("今日のメッセージ: 「Raid at 8. Bring flasks!」", shown(2))
       m:BackFillMessage("Unread Messages", 1, 0.5, 0)
-      assert.are.equal("未読メッセージ", m.history[1].message)
+      assert.are.equal("Unread Messages", m.history[1].message)
       for _, text in ipairs({ "[Thrall]: Today", "Today", "Your party is full.", "[Jaina]: Unread Messages" }) do
         m:AddMessage(text == "Today" and "[Bob]: Today" or text, 1, 1, 1) -- members' lines, and a non-key English
         assert.are.equal(text == "Today" and "[Bob]: Today" or text, m:Last())
+        assert.are.equal(text == "Today" and "[Bob]: Today" or text, shown(2))
       end
-      m:Refresh()
-      m.visibleLines = { Stub.fontString(""), Stub.fontString("") }
       m.history[#m.history + 1] = m.history[1] -- the backfilled separator scrolled into view
       m:Refresh()
       assert.are.equal("未読メッセージ", m.visibleLines[2]:GetText())
       alt(WFJ, true)
       assert.are.equal("Unread Messages", m.visibleLines[2]:GetText())
       alt(WFJ, false)
+      assert.are.equal("未読メッセージ", m.visibleLines[2]:GetText())
+      -- a sweep keeps the pair while the frame still holds the English
+      WFJ.ChatSystem.sweep()
+      m:Refresh()
       assert.are.equal("未読メッセージ", m.visibleLines[2]:GetText())
     end)
 
@@ -421,7 +472,8 @@ describe("SYSTEM chat lines", function()
     assert.are.equal(0, calls)
     assert.are.equal(memo, index.memoCount)
     m:AddMessage("Message of the Day: \"Raid at 8.\"", 1, 1, 0) -- the MOTD prefix passes, then is matched by key
-    assert.are.equal("今日のメッセージ: 「Raid at 8.」", m:Last())
+    m:Refresh()
+    assert.are.equal("今日のメッセージ: 「Raid at 8.」", m.visibleLines[2]:GetText())
     assert.is_true(calls > 0)
     index.match, index.matchOnly = match, matchOnly
   end)

@@ -123,7 +123,8 @@ end
 local function resize(row)
   if type(row) ~= "table" then return end
   if row.GreetingText then
-    if row.SetSize then row:SetSize(GREETING_WIDTH, row.GreetingText:GetHeight()) end
+    local height = Compat.measure(row.GreetingText, "GetHeight")
+    if row.SetSize and height then row:SetSize(GREETING_WIDTH, height) end
   elseif type(row.Resize) == "function" then
     row:Resize()
   end
@@ -226,7 +227,8 @@ end
 local function measureGreetingBody(fs, text)
   if measure.greetingApplied then
     local f = measure.greetingFont
-    fs:SetFont(f.path, f.size, f.flags)
+    -- a widget that had no face when it was read has none to put back, and SetFont raises on a face that is nil
+    if f.path ~= nil then fs:SetFont(f.path, f.size, f.flags) end
     measure.greetingApplied = false
   end
   local en = apiText()
@@ -255,7 +257,8 @@ local function measureOptionBody(button, opt)
   local changed = false
   if measure.optionApplied then
     local f = measure.optionFont
-    fs:SetFont(f.path, f.size, f.flags)
+    -- a widget that had no face when it was read has none to put back, and SetFont raises on a face that is nil
+    if f.path ~= nil then fs:SetFont(f.path, f.size, f.flags) end
     measure.optionApplied, changed = false, true
   end
   local en = type(opt) == "table" and opt.name or nil

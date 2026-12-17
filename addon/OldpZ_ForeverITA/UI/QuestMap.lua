@@ -846,8 +846,8 @@ function QuestMap.sizeModule(module)
 end
 -- post-hook on a tracker module's UpdateHeight
 local function onModuleHeight(module)
-  if type(module) ~= "table" or type(module.GetHeight) ~= "function" then return end
-  moduleBase[module] = module:GetHeight()
+  if type(module) ~= "table" then return end
+  moduleBase[module] = Compat.measure(module, "GetHeight")
   QuestMap.sizeModule(module)
 end
 
@@ -856,7 +856,8 @@ function QuestMap.sizeBlock(block)
   if type(block) ~= "table" or type(block.height) ~= "number" or type(block.SetHeight) ~= "function" then return end
   if not extra[block] then return end
   local want = block.height + extraOf(block)
-  if type(block.GetHeight) == "function" and math.abs(block:GetHeight() - want) <= 0.5 then return end
+  local now = Compat.measure(block, "GetHeight")
+  if now and math.abs(now - want) <= 0.5 then return end
   block:SetHeight(want)
   if blockModule[block] then QuestMap.sizeModule(blockModule[block]) end
 end
@@ -871,8 +872,7 @@ local function blockRefit(block)
   if fn then return fn end
   fn = function()
     local fs = block.HeaderText
-    if type(fs) ~= "table" or type(fs.GetHeight) ~= "function" then return end
-    local h, base = fs:GetHeight(), headerBase[block]
+    local h, base = Compat.measure(fs, "GetHeight"), headerBase[block]
     if type(h) ~= "number" or type(base) ~= "number" then return end
     local e = extra[block] or { lines = {} }
     extra[block] = e
@@ -889,7 +889,7 @@ end
 function QuestMap.onBlockHeader(block)
   if type(block) ~= "table" then return 0 end
   local fs = block.HeaderText
-  if type(fs) == "table" and type(fs.GetHeight) == "function" then headerBase[block] = fs:GetHeight() end
+  headerBase[block] = Compat.measure(fs, "GetHeight")
   extra[block] = { header = 0, lines = {} }
   local n = showTitle(TRACKER, block.id, fs, blockRefit(block))
   WFJ.Render.updateBanner(TRACKER)
@@ -913,11 +913,11 @@ local function lineRefit(block, line)
   fn = { block = block }
   fn.run = function()
     local fs = line.Text
-    if type(fs) ~= "table" or type(fs.GetHeight) ~= "function" or type(line.GetHeight) ~= "function" then return end
-    local h, base = fs:GetHeight(), lineHeights[line]
+    local h, base = Compat.measure(fs, "GetHeight"), lineHeights[line]
     if type(h) ~= "number" or type(base) ~= "number" then return end
     local sized = lineSizes[line] or base
-    if math.abs(line:GetHeight() - sized) > 0.5 then return end
+    local now = Compat.measure(line, "GetHeight")
+    if not now or math.abs(now - sized) > 0.5 then return end
     -- a freed line keeps its text and our record, but it is no longer this block's
     if line.parentBlock ~= block or not line.used then return end
     if h == sized then return end
@@ -938,7 +938,7 @@ function QuestMap.onAddObjective(block, objectiveKey)
   local line = type(lines) == "table" and lines[objectiveKey] or nil
   if type(line) ~= "table" or type(line.Text) ~= "table" then return 0 end
   local fs = line.Text
-  if type(fs.GetHeight) == "function" then lineHeights[line], lineSizes[line] = fs:GetHeight(), nil end
+  lineHeights[line], lineSizes[line] = Compat.measure(fs, "GetHeight"), nil
   if extra[block] then extra[block].lines[line] = nil end -- re-added: measured again from the English
   local recKey, refit = trackerObjectiveKey(line), lineRefit(block, line)
   local n = QuestMap.showObjective(TRACKER_OBJECTIVES, recKey, fs, refit)
@@ -982,7 +982,7 @@ function QuestMap.onContentObjective(block, objectiveKey)
   local line = type(lines) == "table" and lines[objectiveKey] or nil
   if type(line) ~= "table" or type(line.Text) ~= "table" then return 0 end
   local fs = line.Text
-  if type(fs.GetHeight) == "function" then lineHeights[line], lineSizes[line] = fs:GetHeight(), nil end
+  lineHeights[line], lineSizes[line] = Compat.measure(fs, "GetHeight"), nil
   if extra[block] then extra[block].lines[line] = nil end -- re-added: measured again from the English
   local n = WFJ.Labels.show(TRACKER_OBJECTIVES, trackerObjectiveKey(line), fs, lineRefit(block, line), CONTENT_ONLY)
   WFJ.Render.updateBanner(TRACKER_OBJECTIVES)
@@ -1072,6 +1072,17 @@ local function dashed(fs, dash)
   return a
 end
 
+-- One tooltip line written as QUEST_DASH .. an objective (the quest log title's tooltip here; the map's quest, blob
+-- and task pins through UI/MapPins: questdataprovider.lua:252–267, questblobdataprovider.lua:226,
+-- gametooltip.lua:705–723): the dash kept, the rest through showObjective. → 1 | 0 (not a dash line, or no match)
+function QuestMap.showDashed(surface, recKey, fs, refit)
+  local dash = Compat.resolve("QUEST_DASH")
+  local text = type(fs) == "table" and type(fs.GetText) == "function" and fs:GetText() or nil
+  if type(text) ~= "string" or Compat.secret(text) then return 0 end
+  if type(dash) ~= "string" or dash == "" or #text <= #dash or text:sub(1, #dash) ~= dash then return 0 end
+  return QuestMap.showObjective(surface, recKey, dashed(fs, dash), refit)
+end
+
 -- The EventRegistry callback (owner, button, questID). Line 1 is the quest's title (the list row's lookup); the
 -- description line under it is the quest's objectives (GetQuestLogQuestText) or, once finished, its completion line
 -- (questmapframe.lua:2243–2252), each shown only when it is that quest's own English. → the number of lines shown
@@ -1099,7 +1110,7 @@ function QuestMap.onTitleTooltip(_, button, questID)
     local skip = type(text) ~= "string" or text:match("^%s*$")
       or (rec and rec.fs == fs and (rec.applied == text or (rec.applied == nil and rec.en == text)))
     if not skip and #text > #dash and text:sub(1, #dash) == dash then
-      n = n + QuestMap.showObjective(help.SURFACE, "L" .. i, dashed(fs, dash), help.refit)
+      n = n + QuestMap.showDashed(help.SURFACE, "L" .. i, fs, help.refit)
     elseif not skip then
       local shown = QuestMap.showObjective(help.SURFACE, "L" .. i, fs, help.refit)
       if shown == 0 and type(questID) == "number" and text == objectives then

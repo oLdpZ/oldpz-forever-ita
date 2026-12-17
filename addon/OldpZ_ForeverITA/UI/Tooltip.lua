@@ -397,12 +397,7 @@ end
 
 -- The same over loose values, which may hold a nil before a secret (a list would stop at the hole).
 local function anySecretOf(...)
-  local isSecret = Compat.resolve("issecretvalue")
-  if type(isSecret) ~= "function" then return false end
-  for i = 1, select("#", ...) do
-    if isSecret((select(i, ...))) then return true end
-  end
-  return false
+  return Compat.anySecret(...)
 end
 
 -- The colours of a run's non-empty parts (each line, split at the line breaks inside it) for Render's partColors:
@@ -467,11 +462,8 @@ local GEOMETRY = { { "w", "GetWidth" }, { "sw", "GetStringWidth" }, { "ww", "Get
 local function geometry(widget)
   local parts = {}
   for _, g in ipairs(GEOMETRY) do
-    local fn = widget[g[2]]
-    if type(fn) == "function" then
-      local ok, v = pcall(fn, widget)
-      if ok and type(v) == "number" and not anySecretOf(v) then parts[#parts + 1] = ("%s=%.1f"):format(g[1], v) end
-    end
+    local ok, v = pcall(Compat.measure, widget, g[2])
+    if ok and type(v) == "number" then parts[#parts + 1] = ("%s=%.1f"):format(g[1], v) end
   end
   if type(widget.GetFont) == "function" then -- the face a wrap was measured in
     local ok, path, size = pcall(widget.GetFont, widget)
@@ -565,8 +557,8 @@ local function callNote(method, fs)
 end
 local function wrappedLine(frame)
   for _, l in ipairs(Tooltip.lines(frame)) do
-    local ok, n = pcall(l.fs.GetNumLines, l.fs)
-    if ok and type(n) == "number" and not anySecretOf(n) and n > 1 then return l.fs end
+    local ok, n = pcall(Compat.measure, l.fs, "GetNumLines")
+    if ok and type(n) == "number" and n > 1 then return l.fs end
   end
   return nil
 end
@@ -589,8 +581,8 @@ function Tooltip.installCallTrace()
         if type(fs[m]) == "function" then
           hooksecurefunc(fs, m, function(self)
             if not Tooltip.trace then return end
-            local ok, n = pcall(self.GetNumLines, self)
-            if ok and type(n) == "number" and not anySecretOf(n) and n > 1 then callNote(m, self) end
+            local ok, n = pcall(Compat.measure, self, "GetNumLines")
+            if ok and type(n) == "number" and n > 1 then callNote(m, self) end
           end)
         end
       end
@@ -725,7 +717,7 @@ local function actionIdOf(frame, want)
   local info = Compat.resolve("GetActionInfo")
   if type(slot) ~= "number" or anySecretOf(slot) or type(info) ~= "function" then return nil end
   local ok, kind, id = pcall(info, slot)
-  if not ok or kind ~= want or type(id) ~= "number" or anySecretOf(id) then return nil end
+  if not ok or anySecretOf(kind, id) or kind ~= want or type(id) ~= "number" then return nil end
   return id
 end
 

@@ -19,6 +19,32 @@ local function readFont(fs)
   return { path = path, size = size, flags = flags }
 end
 
+-- Writes `text` on a widget without running a client mixin's own SetText in the addon's name. A client FontString
+-- can carry a Lua SetText of its mixin that writes fields on the widget (AutoScalingFontStringMixin keeps
+-- baseLineHeight [verified: forever blizzard_sharedxml/secureutil.lua:54-74]); called from the addon, those fields
+-- are written by the addon, and the client's next SetText on the widget reads them and runs tainted. So a widget
+-- whose table holds its own SetText gets the widget type's plain SetText, and its mixin's fit afterwards only when
+-- the fit writes no field (the mixin has measured the line before). Ported from the Japanese project (0.15.1).
+local function setText(fs, text)
+  local mt = type(rawget) == "function" and rawget(fs, "SetText") ~= nil and getmetatable(fs) or nil
+  local index = type(mt) == "table" and mt.__index or nil
+  local native = type(index) == "table" and index.SetText or nil
+  if type(native) ~= "function" then return fs:SetText(text) end
+  native(fs, text)
+  if type(rawget(fs, "ScaleTextToFit")) == "function" and rawget(fs, "baseLineHeight") ~= nil then
+    fs:ScaleTextToFit()
+  end
+end
+SurfaceState.setText = setText
+
+-- The original font back on a widget. A widget that had no face when it was captured (a button whose text region
+-- did not exist yet: a mail row's expiry text) has none to put back, and SetFont raises on a face that is nil: it
+-- keeps the applied face, which draws the client's letters too.
+local function putBack(fs, font)
+  if font.path == nil then return end
+  fs:SetFont(font.path, font.size, font.flags)
+end
+
 local function sameFont(a, b)
   if a == nil or b == nil then return a == b end
   return a.path == b.path and a.size == b.size and a.flags == b.flags
@@ -39,7 +65,7 @@ function SurfaceState.capture(surface, key, fs, en, meta)
     if rec.fs == fs then
       origFont, carriedFont = rec.font, rec.appliedFont
     elseif rec.appliedFont then
-      rec.fs:SetFont(rec.font.path, rec.font.size, rec.font.flags)
+      putBack(rec.fs, rec.font)
     end
   end
   for _, sb in pairs(records) do
@@ -82,10 +108,10 @@ function SurfaceState.apply(surface, key, text, font)
       if fontOk ~= false then rec.appliedFont = font end
     end
   elseif rec.appliedFont then
-    rec.fs:SetFont(rec.font.path, rec.font.size, rec.font.flags)
+    putBack(rec.fs, rec.font)
     rec.appliedFont = nil
   end
-  rec.fs:SetText(text)
+  setText(rec.fs, text)
   rec.applied = text
   rec.last = { text = text, font = font }
   return true, fontOk
@@ -112,12 +138,12 @@ function SurfaceState.restore(surface, key)
   if not rec then return false end
   local wrote = false
   if rec.applied ~= nil then
-    rec.fs:SetText(rec.en)
+    setText(rec.fs, rec.en)
     rec.applied = nil
     wrote = true
   end
   if rec.appliedFont then
-    rec.fs:SetFont(rec.font.path, rec.font.size, rec.font.flags)
+    putBack(rec.fs, rec.font)
     rec.appliedFont = nil
     wrote = true
   end
@@ -153,12 +179,12 @@ function SurfaceState.drop(surface, key)
   if not rec then return false end
   local wrote = false
   local current = rec.fs:GetText()
-  if rec.applied ~= nil and not SurfaceState.secret(current) and current == rec.applied then
-    rec.fs:SetText(rec.en)
+  if not SurfaceState.secret(current) and rec.applied ~= nil and current == rec.applied then
+    setText(rec.fs, rec.en)
     wrote = true
   end
   if rec.appliedFont then
-    rec.fs:SetFont(rec.font.path, rec.font.size, rec.font.flags)
+    putBack(rec.fs, rec.font)
     wrote = true
   end
   records[surface][key] = nil
@@ -185,7 +211,7 @@ function SurfaceState.discard(surface)
   local n = 0
   for _, rec in pairs(b) do
     n = n + 1
-    if rec.appliedFont then rec.fs:SetFont(rec.font.path, rec.font.size, rec.font.flags) end -- no text is read
+    if rec.appliedFont then putBack(rec.fs, rec.font) end -- no text is read
   end
   records[surface] = nil
   return n

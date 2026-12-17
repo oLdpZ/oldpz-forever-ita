@@ -46,7 +46,9 @@
 --   when nothing qualifies) and HideUnownedCheckbox.text = PROFESSIONS_HIDE_UNOWNED_REAGENTS (recipeflyout.lua:
 --   165–167). The global is post-hooked; the flyout is found among the owner's children by those two fields.
 -- Help tooltips: LinkButton → GameTooltip:SetText(LINK_TRADESKILL_TOOLTIP) (blizzard_professionscrafting.lua:18–21);
---   FirstCraftBonus → PROFESSIONS_FIRST_CRAFT_DESCRIPTION (schematicform.lua:171–175); the form itself owns the
+--   FirstCraftBonus → PROFESSIONS_FIRST_CRAFT_DESCRIPTION (schematicform.lua:171–175); FavoriteButton →
+--   BATTLE_PET_FAVORITE | BATTLE_PET_UNFAVORITE (SetFavoriteTooltip, :152–156, on enter and on click), each on the
+--   window's form and on the chat link's (InspectRecipeFrame, the same template); the form itself owns the
 --   required-tool / crafting-station hyperlink tooltip, PROFESSIONS_REQUIREMENT_TOOL | _TABLE (:1536–1544). Each
 --   owner is restricted to its keys.
 -- Composites (ADR-038):
@@ -84,6 +86,7 @@ local Compat = WFJ.Compat
 local ADDON = "Blizzard_Professions"
 local PAGE = "ProfessionsFrame.CraftingPage"
 local FORM = PAGE .. ".SchematicForm"
+local INSPECT = "InspectRecipeFrame.SchematicForm" -- the recipe a chat link opens: the same form template
 
 Crafting.NEVER_TOUCH = { PAGE .. ".RecipeList.SearchBox", PAGE .. ".MinimizedSearchBox",
   PAGE .. ".CreateMultipleInputBox", FORM .. ".OutputText", FORM .. ".OutputSubText", FORM .. ".Description",
@@ -99,7 +102,8 @@ local CANDIDATES = {
   reagents = { FORM .. ".Reagents.Label" }, optionalReagents = { FORM .. ".OptionalReagents.Label" },
   finishingReagents = { FORM .. ".FinishingReagents.Label" }, firstCraft = { FORM .. ".FirstCraftBonus.Text" },
   recipeSource = { FORM .. ".RecipeSourceButton.Text" }, cooldown = { FORM .. ".Cooldown" },
-  firstCraftBonus = { FORM .. ".FirstCraftBonus" },
+  firstCraftBonus = { FORM .. ".FirstCraftBonus" }, favorite = { FORM .. ".FavoriteButton" },
+  inspectBonus = { INSPECT .. ".FirstCraftBonus" }, inspectFavorite = { INSPECT .. ".FavoriteButton" },
   listBox = { PAGE .. ".RecipeList.ScrollBox" }, scrollUtil = { "ScrollUtil" },
   openFlyout = { "OpenProfessionsItemFlyout" },
   requiredTools = { FORM .. ".RequiredTools" }, recraftTools = { FORM .. ".RecraftingRequiredTools" },
@@ -121,6 +125,7 @@ local SKILL_UP = only("PROFESSIONS_SKILL_UP_EASY", "PROFESSIONS_SKILL_UP_MEDIUM"
 local ENCHANT_SLOT = only("PROFESSIONS_ADD_ENCHANT")
 local ENCHANT_TIP = only("ENCHANT_TARGET_TOOLTIP_CLICK_TO_ADD")
 local FIRST_CRAFT_TIP = only("PROFESSIONS_FIRST_CRAFT_DESCRIPTION")
+local FAVORITE_TIP = only("BATTLE_PET_FAVORITE", "BATTLE_PET_UNFAVORITE")
 local REQUIREMENT_TIP = only("PROFESSIONS_REQUIREMENT_TOOL", "PROFESSIONS_REQUIREMENT_TABLE")
 local FLYOUT_EMPTY = only("PROFESSIONS_PICKER_NO_AVAILABLE_REAGENTS")
 local FLYOUT_HIDE = only("PROFESSIONS_HIDE_UNOWNED_REAGENTS")
@@ -235,9 +240,10 @@ end
 local function fitDescription()
   local form = get("form")
   local fs = type(form) == "table" and form.Description or nil
-  if type(fs) == "table" and type(fs.SetHeight) == "function" and type(fs.GetStringHeight) == "function" then
+  if type(fs) == "table" and type(fs.SetHeight) == "function" then
     fs:SetHeight(600)
-    fs:SetHeight(fs:GetStringHeight() + 1)
+    local height = Compat.measure(fs, "GetStringHeight")
+    if height then fs:SetHeight(height + 1) end
   end
 end
 function Crafting.showDescription()
@@ -384,8 +390,12 @@ function Crafting.setup()
   local link = get("linkButton")
   if type(link) == "table" then WFJ.HelpTooltip.register(link, LINK) end
   if type(form) == "table" then WFJ.HelpTooltip.register(form, REQUIREMENT_TIP) end
-  local bonus = get("firstCraftBonus")
-  if type(bonus) == "table" then WFJ.HelpTooltip.register(bonus, FIRST_CRAFT_TIP) end
+  -- both forms are one template, so each owner of a tooltip is registered on both
+  for key, tip in pairs({ firstCraftBonus = FIRST_CRAFT_TIP, inspectBonus = FIRST_CRAFT_TIP, favorite = FAVORITE_TIP,
+    inspectFavorite = FAVORITE_TIP }) do
+    local owner = get(key)
+    if type(owner) == "table" then WFJ.HelpTooltip.register(owner, tip) end
+  end
   if type(get("openFlyout")) == "function" then hooksecurefunc("OpenProfessionsItemFlyout", Crafting.onFlyout) end
   local util, box = get("scrollUtil"), get("listBox")
   if type(util) == "table" and type(util.AddInitializedFrameCallback) == "function" and type(box) == "table" then

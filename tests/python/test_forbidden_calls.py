@@ -21,8 +21,8 @@ FRAME_OWNERS = {"Main.lua", "UI/Options.lua", "UI/OptionsWidgets.lua", "UI/KeyCa
                 "UI/IntroWindow.lua",
                 # the tooltip trace window (/fita debug tooltip)
                 "UI/Slash.lua",
-                # the text watch and the taint watch script only their own frame (an OnUpdate, an all-events ring)
-                "UI/TextWatch.lua", "UI/TaintWatch.lua",
+                # the text watch scripts only its own frame (an OnUpdate)
+                "UI/TextWatch.lua",
                 # the voice player scripts only its own play / pause buttons and its loading-screen frame
                 "UI/VoicePlayer.lua",
                 # the voice panel, its head and its whole-text window script only their own frames

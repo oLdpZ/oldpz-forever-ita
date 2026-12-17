@@ -48,12 +48,20 @@ ChatSystem.MAX_REMEMBERED = 4096 -- distinct Japanese ↔ English pairs held at 
 ChatSystem.SWEEP_EVERY = 256 -- a sweep that freed nothing is retried after this many refused lines
 local jaToEn, jaArea, remembered, refused = {}, {}, 0, 0
 local hooked = setmetatable({}, { __mode = "k" })
+-- A key-restricted frame (the Communities chat) → its key list, and the Italian of each English line of theirs.
+-- Their stored lines are never rewritten: seen in game (Japanese project, 0.15.1), the client's redraw after a stored
+-- line of that chat was rewritten from the addon wrote its scroll bar's state in the addon's name. The Italian goes
+-- on the visible line.
+local keyedFrames = setmetatable({}, { __mode = "k" })
+local keyedJa = {}
 local ready = false
 
 local function secret(value)
   local isSecret = Compat.get(SURFACE, "isSecret")
   return type(isSecret) == "function" and isSecret(value) and true or false
 end
+-- equal, where neither side is secret: a history entry from chat messaging lockdown is never compared
+local function same(a, b) return not secret(a) and not secret(b) and a == b end
 
 -- All system chat: the chat types the event handler adds as the bare text, no sender
 -- prefix: self:AddMessage(arg1, info.r, info.g, info.b, info.id) (chatframeoverrides.lua:408–424): system, loot,
@@ -153,13 +161,19 @@ function ChatSystem.sweep()
     if type(frame.GetNumMessages) == "function" and type(frame.GetMessageInfo) == "function" then
       for i = 1, frame:GetNumMessages() do
         local text = frame:GetMessageInfo(i)
-        if type(text) == "string" and not secret(text) and jaToEn[text] then held[text] = true end
+        if type(text) == "string" and not secret(text) then
+          if jaToEn[text] then held[text] = true end
+          if keyedJa[text] then held[keyedJa[text]] = true end -- a key-restricted frame holds the English
+        end
       end
     end
   end
   local n = 0
-  for ja in pairs(jaToEn) do
-    if not held[ja] then jaToEn[ja], jaArea[ja], n = nil, nil, n + 1 end
+  for ja, en in pairs(jaToEn) do
+    if not held[ja] then
+      if keyedJa[en] == ja then keyedJa[en] = nil end
+      jaToEn[ja], jaArea[ja], n = nil, nil, n + 1
+    end
   end
   remembered = remembered - n
   return n
@@ -306,9 +320,7 @@ local function onPlayerLine(frame, message, typeId, eventArgs)
   if not ja or ja == message or not remember(ja, message) then return 0 end
   local lineID = eventArgs[11]
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    -- a history entry from chat messaging lockdown is secret: never compared (an addon may not)
-    return lineType == typeId and type(args) == "table" and not secret(args[11]) and args[11] == lineID
-      and not secret(text) and text == message
+    return same(lineType, typeId) and same(text, message) and type(args) == "table" and same(args[11], lineID)
   end, function(_, ...)
     return ja, ...
   end)
@@ -404,8 +416,8 @@ local function onEmoteLine(frame, message, typeId, eventArgs)
   local lineID = type(eventArgs) == "table" and eventArgs[11] or nil
   if secret(lineID) then return 0 end -- the line's id is compared below: a secret one never is
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    if lineType ~= typeId or secret(text) or text ~= message then return false end
-    return lineID == nil or (type(args) == "table" and not secret(args[11]) and args[11] == lineID)
+    if not (same(lineType, typeId) and same(text, message)) then return false end
+    return lineID == nil or (type(args) == "table" and same(args[11], lineID))
   end, function(_, ...)
     return ja, ...
   end)
@@ -440,11 +452,14 @@ end
 -- area is off, the remembered English. Also the display-refreshed callback. → lines set to our text or its English
 function ChatSystem.show(frame)
   local lines = type(frame) == "table" and type(frame.visibleLines) == "table" and frame.visibleLines or {}
+  local keyed = type(frame) == "table" and keyedFrames[frame] ~= nil
   local n = 0
   for _, line in ipairs(lines) do
     local info = type(line) == "table" and line.messageInfo or nil
     local ja = type(info) == "table" and info.message or nil
-    local ours = type(ja) == "string" and not secret(ja) and jaToEn[ja] ~= nil
+    local readable = type(ja) == "string" and not secret(ja)
+    if keyed and readable and keyedJa[ja] then ja = keyedJa[ja] end -- the stored line is the client's English
+    local ours = readable and jaToEn[ja] ~= nil
     if ours and wanted(jaArea[ja]) then
       line:SetText(ja)
     elseif ours then
@@ -459,10 +474,9 @@ ChatSystem.onRefreshed = ChatSystem.show
 -- communitiesChat: a message frame outside CHAT_FRAMES whose client-written lines are one of a few keys:
 -- the Communities chat's date / unread separators and its message-of-the-day line (communitieschatframe.lua:357–397:
 -- MessageFrame:AddMessage / BackFillMessage(text, r, g, b), no chat type). Only a line that is wholly one of `keys`
--- is rewritten (once, in the history, as a plain line is); a member's message ("[name]: text") is never one of them
--- and is never touched. The visible lines follow the modifier / the switch as a chat frame's do.
-local keyedFrames = setmetatable({}, { __mode = "k" }) -- frame → its key list
-
+-- is shown in Japanese, on its visible line only (the stored line stays the client's); a member's message
+-- ("[name]: text") is never one of them and is never touched. The visible lines follow the modifier / the switch
+-- as a chat frame's do.
 -- The cheap test run before any lookup: `message` is one of `keys`' English as the client has
 -- it (the global string), whole, or starts with a template's text before its first specifier ('Message of the Day: "').
 -- A member's message fails it, so it never runs the index's unrestricted scan nor takes a slot of its shared memo.
@@ -484,15 +498,12 @@ ChatSystem.mayBeKeyed = mayBeKeyed
 
 function ChatSystem.onKeyedMessage(frame, message)
   local keys = type(frame) == "table" and keyedFrames[frame] or nil
-  if not keys or type(message) ~= "string" or secret(message) or type(frame.TransformMessages) ~= "function"
-      or not on() or not mayBeKeyed(message, keys) then
+  if not keys or type(message) ~= "string" or secret(message) or not on() or not mayBeKeyed(message, keys) then
     return 0
   end
   local ja = ChatSystem.translateOnly(message, keys)
   if not ja or not remember(ja, message) then return 0 end
-  frame:TransformMessages(function(text) return not secret(text) and text == message end, function(_, ...)
-    return ja, ...
-  end)
+  keyedJa[message] = ja
   return 1
 end
 

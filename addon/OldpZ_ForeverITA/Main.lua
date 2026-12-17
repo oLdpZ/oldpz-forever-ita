@@ -206,7 +206,7 @@ function WFJ.OnLoad()
       clock = function()
         local clock = WFJ.Compat.resolve("date")
         return type(clock) == "function" and clock("%Y-%m-%d %H:%M:%S") or ""
-      end, print = print, stack = debugstack, inCombat = InCombatLockdown })
+      end, print = print })
     return WFJ.Diag.load(OFI_Log)
   end) or OFI_Log
   step("compat", function() WFJ.Compat.init(function(name) return _G[name] end) end)
@@ -452,7 +452,6 @@ function WFJ.OnLoad()
   step("diag.timer", function()
     if type(C_Timer) == "table" then C_Timer.NewTicker(WFJ.Diag.CHECK_INTERVAL, WFJ.Diag.tick) end
   end)
-  step("taintwatch", WFJ.TaintWatch.init) -- the action-bar taint watch (UI/TaintWatch)
 
   -- The settings pages lean on client templates; a failure there must not take /fita down with it (three
   -- pages, one AddOns category + two subcategories). The page error keeps its own field (the settings surface
@@ -488,7 +487,6 @@ frame:SetScript("OnEvent", function(self, event, name, ...)
       self:RegisterEvent("PLAYER_REGEN_ENABLED")
       self:RegisterEvent("NAME_PLATE_UNIT_ADDED") -- UI/NamePlates (frames are Main's, ADR-016)
       self:RegisterEvent("NAME_PLATE_UNIT_REMOVED")
-      for _, blocked in ipairs(WFJ.Diag.BLOCK_EVENTS) do self:RegisterEvent(blocked) end
     else
       -- Guarded like the load sequence. These run the deferred setup for the talent frame, the trainer and the
       -- raid roster; a failure in the first must not stop the second from running for the same event.
@@ -500,8 +498,6 @@ frame:SetScript("OnEvent", function(self, event, name, ...)
         step("loadondemand." .. tostring(name), function() WFJ.LoadOnDemand.loaded(name) end)
       end
     end
-  elseif event == "ADDON_ACTION_BLOCKED" or event == "ADDON_ACTION_FORBIDDEN" then
-    if WFJ.Diag.onBlocked(event, name, ..., ADDON) then WFJ.TaintWatch.onBlocked() end
   elseif event == "PLAYER_REGEN_DISABLED" then
     WFJ.Options.setCombat(true)
     -- a surface module, guarded like the load-on-demand calls: its failure must not reach the combat handling

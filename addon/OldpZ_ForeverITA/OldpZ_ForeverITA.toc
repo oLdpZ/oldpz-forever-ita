@@ -1152,7 +1152,6 @@ UI\Render.lua
 UI\ButtonText.lua
 UI\Labels.lua
 UI\TextWatch.lua
-UI\TaintWatch.lua
 UI\HtmlText.lua
 UI\LoadOnDemand.lua
 UI\HelpTooltip.lua

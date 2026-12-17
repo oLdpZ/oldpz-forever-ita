@@ -60,6 +60,27 @@ function Compat.secret(...)
   return false
 end
 
+-- True when any of the values is secret (Compat.secret already takes several; the name the measuring code reads).
+Compat.anySecret = Compat.secret
+
+local function pass(...)
+  if Compat.secret(...) then return nil end
+  return ...
+end
+
+-- A size or a place: `region:method(...)`, or nil when the region has no such method or any answer is secret. A
+-- region anchored, directly or through others, to a region holding secret text answers every measuring call with
+-- secret values [verified upstream: SecretWhenAnchoringSecret in blizzard_apidocumentationgenerated, 1.60.1.71037:
+-- GetWidth, GetStringWidth, GetLeft, GetNumLines, CalculateScreenAreaFromCharacterSpan and 18 more]: a chat line
+-- holding secret text makes the lines stacked on it secret, a tooltip holding a secret line is secret as a whole.
+-- Comparing or doing arithmetic on one raises, so a measurement of a frame the client's text can reach comes through
+-- here. A table answered is not looked into: its caller checks it. Ported from the Japanese project (0.16.1).
+function Compat.measure(region, method, ...)
+  local f = type(region) == "table" and region[method] or nil
+  if type(f) ~= "function" then return nil end
+  return pass(f(region, ...))
+end
+
 -- First candidate `env` resolves to something truthy, else nil (a `false` global counts as unresolved).
 function Compat.get(surface, key)
   local bucket = resolved[surface]

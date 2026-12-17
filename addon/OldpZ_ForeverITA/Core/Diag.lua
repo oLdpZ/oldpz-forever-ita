@@ -2,8 +2,6 @@
 -- read afterwards, across reloads and up to the last save before a crash (docs/systems/diagnostics.md).
 -- Any module writes to it with Diag.log(kind, message, fields). Built in:
 --   session  one entry per load: client build, addon version, Lua memory, and every surface whose setup failed;
---   blocked  the client's ADDON_ACTION_BLOCKED / ADDON_ACTION_FORBIDDEN naming this addon (a taint, and the
---            protected function it reached);
 --   hook     a method this addon post-hooked on a single frame (Diag.watch) that no longer reads as a function:
 --            what is left on the frame's own table and on what it inherits, and the Lua memory then;
 --   memory   the Lua memory, sampled on a timer.
@@ -19,7 +17,6 @@ Diag.SPEECH_SHARE = 100 -- speechline entries a full log keeps
 Diag.MAX_LINES = 50 -- the most /fita log prints
 Diag.CHECK_INTERVAL = 5 -- seconds between hook checks
 Diag.MEMORY_EVERY = 60 -- hook checks between memory samples (5 minutes)
-Diag.BLOCK_EVENTS = { "ADDON_ACTION_BLOCKED", "ADDON_ACTION_FORBIDDEN" }
 
 local db -- OFI_Log
 local deps = {
@@ -159,34 +156,6 @@ function Diag.checkHooks()
     end
   end
   return found
-end
-
--- The first Lua line of the stack that is not this addon's: the Blizzard site the block was reached from. It keys
--- the entry, so one function blocked from two paths makes two entries. → site, the whole stack
-function Diag.blockedSite(stack)
-  local site = "?"
-  for line in tostring(stack or ""):gmatch("[^\n]+") do
-    local trimmed = line:gsub("^%s+", "")
-    if trimmed ~= "" and not trimmed:find("OldpZ_ForeverITA", 1, true) and not trimmed:find("^%[C%]")
-        and not trimmed:find("^%[tail call%]") and not trimmed:find("^%.%.%.$") then
-      site = trimmed:gsub(":%s*in function.*$", "")
-      break
-    end
-  end
-  return site, tostring(stack or "")
-end
-
--- A blocked or forbidden action the client names this addon in: logged with the stack at the event (the client
--- fires it inside the blocked call, so the stack is the path that was blocked) and whether combat was on.
--- → the entry, or nil when it is another addon's
-function Diag.onBlocked(event, addon, fn, addonName)
-  if addon ~= addonName then return nil end
-  local site, stack = Diag.blockedSite(type(deps.stack) == "function" and deps.stack(2, 40, 40) or "")
-  local combat = type(deps.inCombat) == "function" and deps.inCombat() and true or false
-  local e = Diag.log("blocked", tostring(fn) .. " <" .. site .. ">", { event = event, fn = tostring(fn),
-    site = site, stack = stack, combat = combat })
-  say(("OFI: the game blocked %s (%s). Logged; /fita log shows it."):format(tostring(fn), event))
-  return e
 end
 
 -- The session entry. info = { build, version, initErrors = { {surface, err}, … } }

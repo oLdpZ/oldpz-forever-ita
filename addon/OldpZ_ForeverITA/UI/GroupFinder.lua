@@ -217,10 +217,10 @@ local function showName(button, family)
   local name = type(nb) == "table" and nb.Name or nil
   if type(name) ~= "table" then return 0 end
   local function refit()
-    if type(nb.SetWidth) == "function" and type(name.GetWidth) == "function" then
-      if type(name.SetWidth) == "function" then name:SetWidth(0) end
-      nb:SetWidth(name:GetWidth())
-    end
+    if type(nb.SetWidth) ~= "function" then return end
+    if type(name.SetWidth) == "function" then name:SetWidth(0) end
+    local width = Compat.measure(name, "GetWidth")
+    if width then nb:SetWidth(width) end
   end
   local n = WFJ.Labels.show(SURFACE, nameKey(name), name, refit, WFJ.Labels.families(family))
   if n > 0 then refit() end

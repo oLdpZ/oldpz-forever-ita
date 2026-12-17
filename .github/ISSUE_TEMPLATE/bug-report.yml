@@ -31,6 +31,24 @@ body:
       description: Scrivi `/fita version` nel gioco.
     validations:
       required: true
+  - type: dropdown
+    id: alone
+    attributes:
+      label: Succede anche con solo questo addon attivo?
+      description: Disattiva tutti gli altri addon, ricarica l'interfaccia e riprova. Molti problemi nascono da due addon insieme.
+      options:
+        - Sì, anche con solo questo addon
+        - No, solo con altri addon attivi
+        - Non ho provato
+    validations:
+      required: true
+  - type: input
+    id: other-addons
+    attributes:
+      label: Altri addon attivi
+      description: "`/fita bug` lo compila da solo. Altrimenti scrivi gli addon che erano attivi quando è successo."
+    validations:
+      required: false
   - type: textarea
     id: errors
     attributes:

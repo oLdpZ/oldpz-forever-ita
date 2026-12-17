@@ -16,7 +16,6 @@ local TAIL = {
   "Core/BugReport.lua",
   "UI/Font.lua", "UI/Frames.lua", "UI/Render.lua",
   "UI/ButtonText.lua", "UI/Labels.lua", "UI/TextWatch.lua",
-  "UI/TaintWatch.lua",
   "UI/HtmlText.lua",
   "UI/LoadOnDemand.lua",
   "UI/HelpTooltip.lua", "UI/MenuAttach.lua", "UI/TooltipData.lua",
@@ -271,34 +270,20 @@ describe("addon loads in TOC order and answers /fita version", function()
     _G.C_Timer = nil
   end)
 
-  it("keeps a problem log: a session on load, a blocked action naming this addon, /fita log prints it", function()
+  it("keeps a problem log: a session on load; a blocked action is left to the game and other addons", function()
     Stub.install(H.ADDON_DIR .. "/OldpZ_ForeverITA.toc")
     Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
     Loader.load("OldpZ_ForeverITA", { data = H.FIXTURE_DATA })
     Stub.fireAll("ADDON_LOADED", "OldpZ_ForeverITA")
     assert.are.equal(1, OFI_Log.version)
     assert.are.equal("session", OFI_Log.entries[#OFI_Log.entries].kind)
+    local before = #OFI_Log.entries
     Stub.prints = {}
-    Stub.fireAll("ADDON_ACTION_BLOCKED", "SomeOtherAddon", "CastSpellByName()")
     Stub.fireAll("ADDON_ACTION_BLOCKED", "OldpZ_ForeverITA", "MainActionBar:SetPointBase()")
-    Stub.fireAll("ADDON_ACTION_BLOCKED", "OldpZ_ForeverITA", "MainActionBar:SetPointBase()")
-    local blocked, kinds = nil, {}
-    for _, e in ipairs(OFI_Log.entries) do
-      if e.kind == "blocked" then blocked = e end
-      kinds[e.kind] = (kinds[e.kind] or 0) + 1
-    end
-    assert.are.same({ "MainActionBar:SetPointBase()", 2 }, { blocked.fn, blocked.n })
-    assert.are.equal(1, kinds.blocked) -- the other addon's block is not ours
-    assert.are.equal(1, kinds.taint) -- the taint watch scans once, at the first block of the session
-    assert.are.equal(1, #Stub.prints) -- one chat line per session
-    Stub.prints = {}
+    assert.are.equal(before, #OFI_Log.entries)
+    assert.are.same({}, Stub.prints)
     SlashCmdList.OFI("log 5")
     assert.are.equal("OFI: errors: 0 recorded, 0 not sent (/fita bug)", Stub.prints[#Stub.prints])
-    local shown = false
-    for _, line in ipairs(Stub.prints) do
-      if line:find("MainActionBar:SetPointBase()", 1, true) and line:find("×2", 1, true) then shown = true end
-    end
-    assert.is_true(shown)
   end)
 
   it("gives an error caught before the log loaded the load time (the clock is wired after compat)", function()

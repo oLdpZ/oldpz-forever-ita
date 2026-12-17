@@ -34,8 +34,7 @@ describe("Core/Diag", function()
     local D = fresh()
     local db = D.load(nil)
     D.session({ build = "b", version = "v" })
-    for _ = 1, 3 do D.onBlocked("ADDON_ACTION_BLOCKED", "OldpZ_ForeverITA", "MainActionBar:SetPointBase()",
-      "OldpZ_ForeverITA") end
+    for _ = 1, 3 do D.log("hook", "ChatFrame1.AddMessage") end
     assert.are.equal(2, #db.entries)
     assert.are.same({ 3, "2026-10-03 14:40:00" }, { db.entries[2].n, db.entries[2].last })
     assert.matches("×3", D.lines(1)[1])
@@ -62,12 +61,10 @@ describe("Core/Diag", function()
     assert.are.equal(1, #printed)
   end)
 
-  it("logs a blocked action only when it names this addon, and the session with any failed setup", function()
+  it("logs the session with any failed setup", function()
     local D = fresh()
     local db = D.load(nil)
-    assert.is_nil(D.onBlocked("ADDON_ACTION_BLOCKED", "OtherAddon", "CastSpell()", "OldpZ_ForeverITA"))
-    local e = D.onBlocked("ADDON_ACTION_FORBIDDEN", "OldpZ_ForeverITA", "UNKNOWN()", "OldpZ_ForeverITA")
-    assert.are.same({ "blocked", "UNKNOWN()", "ADDON_ACTION_FORBIDDEN" }, { e.kind, e.fn, e.event })
+    D.log("hook", "ChatFrame1.AddMessage")
     D.initFailed("gossip", "boom")
     D.session({ build = "1.60.1.70205", version = "0.1.0", initErrors = { { surface = "gossip", err = "boom" } } })
     assert.are.same({ "init", "gossip", "boom" }, { db.entries[2].kind, db.entries[2].msg, db.entries[2].err })
@@ -138,27 +135,5 @@ describe("Core/Diag", function()
     assert.are.equal("replaced", db.entries[1].seen)
     local e = D.log("x", "y", { kind = "other", n = 9, last = "never", extra = 1 })
     assert.are.same({ "x", nil, nil, 1 }, { e.kind, e.n, e.last, e.extra })
-  end)
-
-  it("a block keeps the stack, the Blizzard site it came through and whether combat was on", function()
-    local D = fresh()
-    local db = D.load(nil)
-    D.setDeps({ stack = function() return table.concat({
-      "[Interface/AddOns/OldpZ_ForeverITA/Main.lua]:414: in function <Main.lua:391>",
-      "[C]: in function 'SetPointBase'",
-      "[Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua]:148: in function 'SetPoint'",
-      "[Interface/AddOns/Blizzard_EditMode/Shared/EditModeManager.lua]:317: in function 'SetToLayoutAnchor'" }, "\n")
-    end, inCombat = function() return true end })
-    local e = D.onBlocked("ADDON_ACTION_BLOCKED", "OldpZ_ForeverITA", "MainActionBar:SetPointBase()",
-      "OldpZ_ForeverITA")
-    assert.are.equal("[Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua]:148", e.site)
-    assert.are.equal("MainActionBar:SetPointBase() <" .. e.site .. ">", e.msg)
-    assert.are.equal("MainActionBar:SetPointBase()", e.fn)
-    assert.is_true(e.combat)
-    assert.is_truthy(e.stack:find("SetToLayoutAnchor", 1, true))
-    assert.are.equal(1, #db.entries)
-    assert.are.equal("?", (D.blockedSite("")))
-    D.setDeps({ inCombat = function() return false end })
-    assert.is_false(D.onBlocked("ADDON_ACTION_BLOCKED", "OldpZ_ForeverITA", "X()", "OldpZ_ForeverITA").combat)
   end)
 end)

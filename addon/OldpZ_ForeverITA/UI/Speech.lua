@@ -53,6 +53,9 @@ local function secret(value)
   return type(isSecret) == "function" and isSecret(value) and true or false
 end
 
+-- equal, where neither side is secret: a history entry from chat messaging lockdown is never compared
+local function same(a, b) return not secret(a) and not secret(b) and a == b end
+
 local ids -- { [chat type id] = type name }
 local function typeIds()
   if ids then return ids end
@@ -280,8 +283,7 @@ local function handle(frame, line, typeId, event, eventArgs, formatter)
   if not WFJ.ChatSystem.remember(jaLine, line, AREA) then return why("remember refused", frame, event, en, key) end
   local matched = 0 -- the history is filtered synchronously [verified: scrollingmessageframe.lua:95–107]
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    local hit = lineType == typeId and type(args) == "table" and not secret(args[11]) and args[11] == lineID
-      and not secret(text) and text == line
+    local hit = same(lineType, typeId) and same(text, line) and type(args) == "table" and same(args[11], lineID)
     if hit then matched = matched + 1 end
     return hit
   end, function(_, ...)
@@ -372,7 +374,8 @@ function Speech.onRaidWarning(frame, event, message, playerName)
   if not ok or not okEn or secret(enBody) then return 0 end
   for fs in pool:EnumerateActive() do
     local shown = fs:GetText()
-    if fs.messageOrder == frame.messageCounter and not secret(shown) and shown == enBody then
+    local order, counter = fs.messageOrder, frame.messageCounter
+    if not secret(order) and not secret(counter) and order == counter and not secret(shown) and shown == enBody then
       warnText[fs] = { en = enBody, ja = jaBody }
       setBubble(fs, warnText[fs])
       return 1

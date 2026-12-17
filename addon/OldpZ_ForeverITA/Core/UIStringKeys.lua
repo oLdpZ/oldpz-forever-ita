@@ -624,6 +624,36 @@ UIStrings.ARGS = {
   WARDROBE_TOOLTIP_DUNGEONS = { [1] = "text" },
   WARDROBE_TOOLTIP_ENCOUNTER_SOURCE = { [1] = "text", [2] = "text" },
   WARDROBE_TOOLTIP_RAIDS = { [1] = "text" },
+  -- ported from the Japanese project (0.15–0.17); a game name stays as written ("text")
+  BATTLE_PET_NEW_PET = { [1] = "text" }, CURRENCY_GAINED = { [1] = "text" },
+  CURRENCY_GAINED_MULTIPLE = { [1] = "text" }, CURRENCY_SEASON_TOTAL = { [1] = "verbatim" },
+  CURRENCY_SEASON_TOTAL_MAXIMUM = { [1] = "verbatim" }, CURRENCY_TOTAL = { [1] = "verbatim" },
+  CURRENCY_TOTAL_CAP = { [1] = "verbatim" }, CURRENCY_WEEKLY_CAP = { [1] = "verbatim" },
+  DRUNK_MESSAGE_ITEM_OTHER1 = { [1] = "text", [2] = "text" },
+  DRUNK_MESSAGE_ITEM_OTHER2 = { [1] = "text", [2] = "text" },
+  DRUNK_MESSAGE_ITEM_OTHER3 = { [1] = "text", [2] = "text" },
+  DRUNK_MESSAGE_ITEM_OTHER4 = { [1] = "text", [2] = "text" }, DRUNK_MESSAGE_ITEM_SELF1 = { [1] = "text" },
+  DRUNK_MESSAGE_ITEM_SELF2 = { [1] = "text" }, DRUNK_MESSAGE_ITEM_SELF3 = { [1] = "text" },
+  DRUNK_MESSAGE_ITEM_SELF4 = { [1] = "text" }, DUEL_WINNER_KNOCKOUT = { [1] = "text", [2] = "text" },
+  DUEL_WINNER_RETREAT = { [1] = "text", [2] = "text" }, FACTION_STANDING_CHANGED = { [1] = "word", [2] = "text" },
+  FACTION_STANDING_CHANGED_GUILDNAME = { [1] = "word", [2] = "text" }, FEEDPET_LOG_FIRSTPERSON = { [1] = "text" },
+  FEEDPET_LOG_THIRDPERSON = { [1] = "text", [2] = "text" }, GAMEPAD_CONNECTED = { [2] = "text" },
+  GAMEPAD_DISCONNECTED = { [2] = "text" }, GUILD_NEWS_FORMAT2 = { [1] = "text", [2] = "text" },
+  INVITATION_XSHARD = { [1] = "verbatim" }, QUEST_ITEMS_NEEDED = { [1] = "text" },
+  QUEST_ITEMS_NEEDED_NOPROGRESS = { [1] = "text" }, QUEST_MONSTERS_KILLED_NOPROGRESS = { [1] = "creatureName" },
+  QUEST_OBJECTS_FOUND = { [1] = "text" }, QUEST_OBJECTS_FOUND_NOPROGRESS = { [1] = "text" },
+  SOCIAL_UI_FRIENDS_LIST_BATTLE_NET_FRIEND_BROADCAST_AND_DATE_FORMAT = { [1] = "text", [2] = "text" },
+  SOCIAL_UI_FRIENDS_LIST_BATTLE_NET_FRIEND_TAGS_FORMAT = { [1] = "text" },
+  SOCIAL_UI_FRIENDS_LIST_BATTLE_NET_FRIEND_TAGS_OFFLINE_FORMAT = { [1] = "text" },
+  SOCIAL_UI_FRIENDS_LIST_FRIEND_IN_GROUP_TOOLTIP = { [1] = "text" },
+  SOCIAL_UI_FRIEND_REQUESTS_CARD_TIMESTAMP_FORMAT = { [1] = "time" },
+  SOCIAL_UI_PRESENCE_TYPE_DROPDOWN_TOOLTIP_FORMAT = { [1] = "word" },
+  SOCIAL_UI_RAF_SUMMON_BUTTON_COOLDOWN_FORMAT = { [1] = "time" },
+  SOCIAL_UI_RECENT_ALLIES_TOOLTIP_LEVEL_CLASS_FORMAT = { [2] = "text" },
+  SPELLDISMISSPETOTHER = { [1] = "text", [2] = "text" },
+  TARGET_ICON_SET = { [1] = "text", [2] = "text", [4] = "text" },
+  WHO_LIST_FORMAT = { [1] = "text", [2] = "text", [4] = "text", [5] = "text", [6] = "text" },
+  WHO_LIST_GUILD_FORMAT = { [1] = "text", [2] = "text", [4] = "text", [5] = "text", [6] = "text", [7] = "text" },
 }
 
 -- The UI errors frame's keys (ADR-035). An ERR_* / SPELL_FAILED_* key with no ARGS entry takes every `%s` as
@@ -660,7 +690,13 @@ UIStrings.CHAT_FAMILIES = { "^LOOT_ITEM$", "^LOOT_ITEM_", "^LOOT_ROLL_", "^CREAT
   -- the newcomer chat's welcome (channelframe.lua:1033–1039), the censored-message prompts (chatframeutil.lua:869;
   -- itemrefhandlersshared.lua:204) and the trial restriction notices (chatframeoverrides.lua:447, 491)
   "^LEVEL_UP$", "^LEVEL_UP_CHAR_POINTS$", "^COUNTDOWN_SET$", "^COUNTDOWN_CLEAR$", "^NPEV2_CHAT_WELCOME_TO_CHANNEL_",
-  "^CENSORED_MESSAGE_", "^CHAT_RESTRICTED_TRIAL$", "^CHAT_TRIAL_RESTRICTED_NOTICE_TRIAL$" }
+  "^CENSORED_MESSAGE_", "^CHAT_RESTRICTED_TRIAL$", "^CHAT_TRIAL_RESTRICTED_NOTICE_TRIAL$",
+  -- lines the C client writes itself that players' English Collectors found in chat (from the Japanese project)
+  "^DRUNK_MESSAGE_", "^DUEL_WINNER_", "^FEEDPET_LOG_", "^SPELLDISMISSPETOTHER$", "^GUILD_NEWS_FORMAT2$",
+  "^FACTION_STANDING_CHANGED$", "^FACTION_STANDING_CHANGED_GUILDNAME$", "^WHO_LIST_FORMAT$",
+  "^WHO_LIST_GUILD_FORMAT$", "^WHO_NUM_RESULTS$", "^BATTLE_PET_NEW_PET$", "^DUEL_COUNTDOWN$", "^GAMEPAD_CONNECTED$",
+  "^GAMEPAD_DISCONNECTED$", "^TARGET_ICON_SET$",
+}
 
 -- The duration templates a `time` argument may be: which of them the C client prints inside a cooldown line
 -- is not in the UI source, so every candidate is listed.
@@ -838,6 +874,9 @@ UIStrings.ONLY = { COOLDOWN_VIEWER_SETTINGS_ACTION_ADD_ALERT = true,
   WORLD_PVP_EXITED_BATTLE = true, WORLD_PVP_FAIL = true, WORLD_PVP_INVITED = true, WORLD_PVP_INVITED_WARMUP = true,
   WORLD_PVP_LOW_LEVEL = true, WORLD_PVP_NOT_WHILE_IN_RAID = true, WORLD_PVP_PENDING = true,
   WORLD_PVP_PENDING_REMOTE = true, WORLD_PVP_QUEUED = true, WORLD_PVP_QUEUED_WARMUP = true,
+  -- ported from the Japanese project (0.15–0.17)
+  INVITATION_XSHARD = true, QUEST_ITEMS_NEEDED = true, QUEST_ITEMS_NEEDED_NOPROGRESS = true,
+  QUEST_MONSTERS_KILLED_NOPROGRESS = true, QUEST_OBJECTS_FOUND = true, QUEST_OBJECTS_FOUND_NOPROGRESS = true,
 }
 
 -- keys whose Japanese belongs to the key alone: one English with its own Japanese on one screen ("Back" on
@@ -985,6 +1024,8 @@ UIStrings.LABELS = { SPEED = "number", RANK = "number",
   -- (consoletemplates.lua:143)
   PROMPT_FRIENDLY_TARGETING_ACTIONS = "wrapped", PROMPT_HOSTILE_TARGETING_ACTIONS = "wrapped",
   PROMPT_SHORTCUT_ACTIONS = "wrapped", PROMPT_INSPECT_HUD = "wrapped", SKIP = "number",
+  -- ported from the Japanese project (0.15–0.17)
+  VICTORY_TEXT0 = "wrapped", VICTORY_TEXT1 = "wrapped",
 }
 
 -- Forms granted by key pattern rather than one by one.
