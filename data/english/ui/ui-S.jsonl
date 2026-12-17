@@ -12,6 +12,7 @@
 {"id": "SCORE_DAMAGE_DONE", "field": "text", "en": "Damage\nDone", "hash": "e2bf7f96916e3610", "src": "db2@1.60.1.71427"}
 {"id": "SCORE_HEALING_DONE", "field": "text", "en": "Healing\nDone", "hash": "bb912c4d2cb3b2ba", "src": "db2@1.60.1.71427"}
 {"id": "SCORE_HONORABLE_KILLS", "field": "text", "en": "Honorable\nKills", "hash": "0b78aa59ca38af14", "src": "db2@1.60.1.71427"}
+{"id": "SCORE_HONOR_GAINED", "field": "text", "en": "Honor\nGained", "hash": "56d9b3895a3dbc08", "src": "db2@1.60.1.71427"}
 {"id": "SCORE_KILLING_BLOWS", "field": "text", "en": "Killing\nBlows", "hash": "fcbc1456a0c5eefd", "src": "db2@1.60.1.71427"}
 {"id": "SCORE_RATING_CHANGE", "field": "text", "en": "Rating\nChange", "hash": "2d27b498c630ea06", "src": "db2@1.60.1.71427"}
 {"id": "SCRAP_BUTTON", "field": "text", "en": "Scrap", "hash": "be542b62b9d4f41e", "src": "db2@1.60.1.71427"}
@@ -112,6 +113,8 @@
 {"id": "SET_MAIN_ASSIST", "field": "text", "en": "Promote to Main Assist", "hash": "6d791ab4137df33e", "src": "db2@1.60.1.71427"}
 {"id": "SET_MAIN_TANK", "field": "text", "en": "Promote to Main Tank", "hash": "69e1f37109224dd2", "src": "db2@1.60.1.71427"}
 {"id": "SET_NOTE", "field": "text", "en": "Set Note", "hash": "3887f30a7386f36f", "src": "db2@1.60.1.71427"}
+{"id": "SET_PRESET_OPTION_BUTTON_CLASSIC_LABEL", "field": "text", "en": "Set to Classic", "hash": "938b93e0e13a3c42", "src": "db2@1.60.1.71427"}
+{"id": "SET_PRESET_OPTION_BUTTON_ENHANCED_LABEL", "field": "text", "en": "Set to Enhanced", "hash": "7caf43174ae99c70", "src": "db2@1.60.1.71427"}
 {"id": "SET_RAID_ASSISTANT", "field": "text", "en": "Promote to Assistant", "hash": "35778bd1116c823e", "src": "db2@1.60.1.71427"}
 {"id": "SET_RAID_LEADER", "field": "text", "en": "Promote to Raid Leader", "hash": "bc38aaa898c6f0b5", "src": "db2@1.60.1.71427"}
 {"id": "SET_ROLE", "field": "text", "en": "Set Role", "hash": "3911255ea925c485", "src": "db2@1.60.1.71427"}
@@ -403,6 +406,7 @@
 {"id": "SPELLBOOK_SEARCH_INSTRUCTIONS", "field": "text", "en": "Search abilities, keywords", "hash": "4de8cfb2b2380a27", "src": "db2@1.60.1.71427"}
 {"id": "SPELLBOOK_TRAINABLE", "field": "text", "en": "See your trainer", "hash": "9bd646a819677c91", "src": "db2@1.60.1.71427"}
 {"id": "SPELLBOOK_USE_FLYOUTS", "field": "text", "en": "Group Similar Spells on Flyouts", "hash": "15642f24334c8320", "src": "db2@1.60.1.71427"}
+{"id": "SPELLDISMISSPETOTHER", "field": "text", "en": "%s's %s is dismissed.", "hash": "9f4f6105cb32eae2", "src": "db2@1.60.1.71427"}
 {"id": "SPELLS", "field": "text", "en": "Spells", "hash": "478966186d0738af", "src": "db2@1.60.1.71427"}
 {"id": "SPELLS_COMBATLOG_TOOLTIP", "field": "text", "en": "Shows messages about spells and special abilities.", "hash": "018c1e82a9ea7b60", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_ALERT_OPACITY", "field": "text", "en": "Spell Alert Opacity", "hash": "725b4d96201c024f", "src": "db2@1.60.1.71427"}
@@ -433,6 +437,7 @@
 {"id": "SPELL_DURATION_HOURS", "field": "text", "en": "%.1f |4hour:hrs;", "hash": "405a225bebd750d4", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_DURATION_MIN", "field": "text", "en": "%.1f min", "hash": "e2b39a8023c56ee9", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_DURATION_SEC", "field": "text", "en": "%.1f sec", "hash": "e2b52a9f3b9685e0", "src": "db2@1.60.1.71427"}
+{"id": "SPELL_DURATION_UNTIL_CANCELLED", "field": "text", "en": "until canceled", "hash": "8da559c5de135e9f", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_EQUIPPED_ITEM", "field": "text", "en": "Requires %s", "hash": "d997d8d721f9dfeb", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_EQUIPPED_ITEM_NOSPACE", "field": "text", "en": "Requires %s", "hash": "d997d8d721f9dfeb", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_EXTRA_ATTACKS_COMBATLOG_TOOLTIP", "field": "text", "en": "Show messages when a spell or ability grants additional attacks.", "hash": "990f9d3687005274", "src": "db2@1.60.1.71427"}
@@ -1137,6 +1142,7 @@
 {"id": "SPELL_FAILED_CUSTOM_ERROR_6012", "field": "text", "en": "No nearby herbs to cultivate.", "hash": "d9784eef83fed335", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_6013", "field": "text", "en": "You do not have an active Fire Totem.", "hash": "635102abde25ce4f", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_6014", "field": "text", "en": "Not enough items.", "hash": "c2474cc1d7b8e2be", "src": "db2@1.60.1.71427"}
+{"id": "SPELL_FAILED_CUSTOM_ERROR_6017", "field": "text", "en": "You cannot do that while in a party or raid group.", "hash": "7a82a24c2b6b9f19", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_602", "field": "text", "en": "Requires knowledge from Research Reports: Ancient Shrines", "hash": "761e608ca9b1f478", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_603", "field": "text", "en": "Your steward companion is not present.", "hash": "058aec5742bbb2fa", "src": "db2@1.60.1.71427"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_604", "field": "text", "en": "Your steward companion has already been transformed.", "hash": "1ded6ea09f06e25f", "src": "db2@1.60.1.71427"}
@@ -1762,6 +1768,18 @@
 {"id": "SkillLineDescription:293", "field": "text", "en": "Allows the wearing of plate armor.", "hash": "0b8e987b1ec00ca5", "src": "db2@1.60.1.71427"}
 {"id": "SkillLineDescription:2933", "field": "text", "en": "Higher skill allows you to learn higher level recipes.  Recipes can be found on trainers around the world as well as from quests and as drops from monsters.", "hash": "3af0a194ab2c26cc", "src": "db2@1.60.1.71427"}
 {"id": "SkillLineDescription:2934", "field": "text", "en": "Higher skill allows you to learn higher level recipes. Recipes can be found on trainers around the world as well as from quests and as drops from monsters.", "hash": "3af0a194ab2c26cc", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2937", "field": "text", "en": "Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can be found on trainers around the world as well as from quests and monsters.", "hash": "ee63324eac1a28f3", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2938", "field": "text", "en": "Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans can be found on trainers around the world as well as from quests and monsters.", "hash": "98ae6496ac9f5ae0", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2939", "field": "text", "en": "Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be found on trainers around the world as well as from quests and as drops from monsters.", "hash": "b681ef9e709d1efc", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2940", "field": "text", "en": "Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found on trainers around the world as well as from quests and monsters.", "hash": "4bddfa1e257bc756", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2941", "field": "text", "en": "Higher engineering skill allows you to learn higher level engineering schematics. Schematics can be found on trainers around the world as well as from quests and monsters.", "hash": "486c03fa7187f448", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2942", "field": "text", "en": "Higher first aid skill allows you to learn higher level first aid abilities. First aid abilities can be found on trainers around the world as well as from quests and as drops from monsters.", "hash": "74fc8993b3cae26a", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2943", "field": "text", "en": "Higher fishing skill increases your chance of catching fish in bodies of water around the world. If you are having trouble catching fish in a given area, move to a lower level area or purchase a fishing lure and try again.", "hash": "0904c11f9945ec0f", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2944", "field": "text", "en": "Higher herbalism skill allows you to harvest more difficult herbs around the world. If you cannot harvest a specific herb, then increase your skill by harvesting easier to gather herbs in lower level areas.", "hash": "3df49217cb846bb4", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2945", "field": "text", "en": "Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leatherworking patterns can be found on trainers around the world as well as from quests and monsters.", "hash": "8e47360f70b29095", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2946", "field": "text", "en": "Higher mining skill allows you to harvest more difficult minerals nodes around the world. If you cannot harvest a specific mineral, then increase your skill by mining easier to mine minerals in lower level areas.", "hash": "b959646eb0121440", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2947", "field": "text", "en": "Higher skinning skill allows you to skin hides from higher level monsters around the world. Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.", "hash": "ea74f326447b0b55", "src": "db2@1.60.1.71427"}
+{"id": "SkillLineDescription:2948", "field": "text", "en": "Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patterns can be found on trainers around the world as well as from quests and monsters.", "hash": "fafad0775d4e9df8", "src": "db2@1.60.1.71427"}
 {"id": "SkillLineDescription:333", "field": "text", "en": "Higher enchanting skill allows you to learn more powerful formulae.  Formulae can be found on trainers around the world as well as from quests and monsters.", "hash": "4bddfa1e257bc756", "src": "db2@1.60.1.71427"}
 {"id": "SkillLineDescription:356", "field": "text", "en": "Higher fishing skill increases your chance of catching fish in bodies of water around the world.  If you are having trouble catching fish in a given area, move to a lower level area or purchase a fishing lure and try again.", "hash": "0904c11f9945ec0f", "src": "db2@1.60.1.71427"}
 {"id": "SkillLineDescription:393", "field": "text", "en": "Higher skinning skill allows you to skin hides from higher level monsters around the world.    Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.", "hash": "ea74f326447b0b55", "src": "db2@1.60.1.71427"}

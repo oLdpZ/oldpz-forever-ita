@@ -125,6 +125,7 @@ WFJ.Data.add("ui", {
   ["LOADOUT_ERROR_SERIALIZATION_VERSION_MISMATCH"] = { "Errore: la configurazione che stai cercando di importare è stata salvata da una vecchia versione", 0x67a09002, "." },
   ["LOAD_ADDON"] = { "Carica add-on", 0x356cacdf, "." },
   ["LOCALE_TEXT_LABEL"] = { "Testo", 0x0b5c2745, "." },
+  ["LOCKED"] = { "Bloccato", 0x5518bc84, "." },
   ["LOCK_ACTIONBAR_TEXT"] = { "Blocca barre delle azioni", 0x89327a10, "." },
   ["LOCK_BATTLEFIELDMINIMAP"] = { "Blocca la mappa della zona", 0xb83cf7c9, "." },
   ["LOCK_CURSOR"] = { "Blocca il puntatore alla finestra", 0x1f39fbce, "." },

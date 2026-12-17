@@ -113,3 +113,106 @@ YELLOW_GEM  # asked for by UI/ItemSocketing.lua: the client passes the string by
 TRANSMOGRIFY_TOOLTIP_ITEM_UNKNOWN_APPEARANCE_KNOWN  # asked for by UI/Tooltip.lua's structural pass: the C client writes this item tooltip line itself, so no scanned file names it
 TRANSMOGRIFY_TOOLTIP_REVERT  # asked for by UI/Tooltip.lua's structural pass: the C client writes this item tooltip line itself, so no scanned file names it
 DEATH_RECAP_TEXT  # asked for by UI/ChatSystem.lua: the label of DEATH_RECAP_LINK, the death recap link the C client posts in chat itself, so no scanned file names it
+BATTLE_PET_NEW_PET  # a pet added to the pet journal, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE1  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE11  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE12  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE13  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE14  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE16  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE17  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE2  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE3  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE4  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE5  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE6  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE7  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE8  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE9  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+COMPLAINT_ADDED  # the system line after a report is sent; the client names it only as a table value (eventimplementation.lua:14), which the inventory does not scan; found by the English Collector
+CURRENCY_SEASON_TOTAL  # a currency tooltip's total line, which the C client writes into the tooltip data (TooltipDataType.Currency); asked for by UI/TooltipData.lua
+CURRENCY_SEASON_TOTAL_MAXIMUM  # a currency tooltip's total line, which the C client writes into the tooltip data (TooltipDataType.Currency); asked for by UI/TooltipData.lua
+CURRENCY_TOTAL  # a currency tooltip's total line, which the C client writes into the tooltip data (TooltipDataType.Currency); asked for by UI/TooltipData.lua
+CURRENCY_TOTAL_CAP  # a currency tooltip's total line, which the C client writes into the tooltip data (TooltipDataType.Currency); asked for by UI/TooltipData.lua
+CURRENCY_WEEKLY_CAP  # a currency tooltip's total line, which the C client writes into the tooltip data (TooltipDataType.Currency); asked for by UI/TooltipData.lua
+DUEL_COUNTDOWN  # the duel countdown, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+FACTION_STANDING_CHANGED  # a reputation chat line the C client writes itself when a standing is reached; found by the English Collector, no scanned file names it
+FACTION_STANDING_CHANGED_GUILDNAME  # the guild reputation form of the same chat line; found by the English Collector, no scanned file names it
+FEEDPET_LOG_FIRSTPERSON  # a chat line the C client writes itself when the character feeds a pet; found by the English Collector, no scanned file names it
+FEEDPET_LOG_THIRDPERSON  # a chat line the C client writes itself when a player feeds a pet; found by the English Collector, no scanned file names it
+GAMEPAD_CONNECTED  # a game controller connected, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+GAMEPAD_DISCONNECTED  # a game controller disconnected, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+GUILD_NEWS_FORMAT2  # a guild news chat line the C client writes itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE1  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE10  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE11  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE12  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE13  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE14  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE15  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE16  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE2  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE3  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE4  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE5  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE6  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE7  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE8  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE9  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+ICON_FILTER_ALL  # the name-and-icon popup's filter dropdown (UI/IconPicker.lua): the client builds the name from the filter kind ("ICON_FILTER_" .. strupper(key), blizzard_sharedxml/mainline/shareduipaneltemplates.lua:1907), so no scanned file names it
+ICON_FILTER_ITEM  # the name-and-icon popup's filter dropdown (UI/IconPicker.lua): the client builds the name from the filter kind ("ICON_FILTER_" .. strupper(key), blizzard_sharedxml/mainline/shareduipaneltemplates.lua:1907), so no scanned file names it
+ICON_FILTER_SPELL  # the name-and-icon popup's filter dropdown (UI/IconPicker.lua): the client builds the name from the filter kind ("ICON_FILTER_" .. strupper(key), blizzard_sharedxml/mainline/shareduipaneltemplates.lua:1907), so no scanned file names it
+IDLE_MESSAGE  # the idle logout warning the C client shows itself; found by the English Collector, no scanned file names it
+LOCKED  # the C client writes it on a locked container's tooltip ("Locked"), so no scanned file names it
+PROFESSIONS_USED_IN_COOKING  # the C client writes it on a made item's tooltip ("Crafting Reagent"), so no scanned file names it
+RESET_FAILED_NOTIFY  # the instance reset notice to players still inside, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+SPELLDISMISSPETOTHER  # a chat line the C client writes itself when a player dismisses a pet; found by the English Collector, no scanned file names it
+SPELL_DURATION_UNTIL_CANCELLED  # the C client writes it into a spell's description in place of the duration, so no scanned file names it
+TARGET_ICON_SET  # a raid target icon set by a player, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("Transmogrified to:" over the appearance's name): no Lua names it; UI/Tooltip's structural pass matches it
+WHO_LIST_FORMAT  # a /who result line the C client writes into chat itself; found by the English Collector, no scanned file names it
+WHO_LIST_GUILD_FORMAT  # the /who result line of a player in a guild, the same chat line as WHO_LIST_FORMAT; no scanned file names it
+WHO_NUM_RESULTS  # the /who total the C client writes into chat itself; found by the English Collector, no scanned file names it
+WILL_BE_TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("To be transmogrified to:" while a change is pending): no Lua names it; UI/Tooltip's structural pass matches it
+ADJUST_COLORBLIND_STRENGTH  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+CLASSIC_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+COD_DISABLED  # named by the Forever UI in the mail window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+COLORBLIND_FILTER  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+COLORBLIND_OPTION_NONE  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+CURRENT_SETTING_TEXT_CLASSIC_LABEL  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+CURRENT_SETTING_TEXT_ENHANCED_LABEL  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_OTHER1  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_OTHER2  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_OTHER3  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_OTHER4  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_SELF1  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_SELF2  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_SELF3  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_ITEM_SELF4  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_OTHER1  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_OTHER2  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_OTHER3  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_OTHER4  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_SELF1  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_SELF2  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_SELF3  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DRUNK_MESSAGE_SELF4  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DUEL_WINNER_KNOCKOUT  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+DUEL_WINNER_RETREAT  # named by the Forever UI in the chatsystem window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+ENHANCED_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+INVITATION_XSHARD  # named by the Forever UI in the popups window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTIONS_MENU_INTERFACE_TOASTS_TEXT  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTIONS_MENU_INTERFACE_TOASTS_TOOLTIP  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTIONS_MENU_QUEST_POIS_TEXT  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTIONS_MENU_QUEST_POIS_TOOLTIP  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTION_TOOLTIP_ADJUST_COLORBLIND_STRENGTH  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTION_TOOLTIP_COLORBLIND_FILTER  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+OPTION_TOOLTIP_USE_COLORBLIND_MODE  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+PRESET_LABEL  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+SCORE_HONOR_GAINED  # named by the Forever UI in the pvpmatch window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+SET_PRESET_OPTION_BUTTON_CLASSIC_LABEL  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+SET_PRESET_OPTION_BUTTON_ENHANCED_LABEL  # named by the Forever UI in the settingspanel window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+SPELL_FAILED_CUSTOM_ERROR_6017  # named by the Forever UI in the chatsystem/errors window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+USE_COLORBLIND_MODE  # named by the Forever UI in the ? window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+VICTORY_TEXT0  # named by the Forever UI in the pvpmatch window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract
+VICTORY_TEXT1  # named by the Forever UI in the pvpmatch window(s) on 1.60.1.71346 (the Japanese project's inventory of that extract); our inventory was made from an earlier extract

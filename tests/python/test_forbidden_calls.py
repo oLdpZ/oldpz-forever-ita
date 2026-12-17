@@ -19,6 +19,8 @@ FRAME_OWNERS = {"Main.lua", "UI/Options.lua", "UI/OptionsWidgets.lua", "UI/KeyCa
                 # cinematic watcher)
                 "UI/FixWindow.lua", "UI/CollectorSendWindow.lua", "UI/ReportWindow.lua", "UI/MinimapButton.lua",
                 "UI/IntroWindow.lua",
+                # the error text: its own event listener and its own flash timer, never the client's error frame
+                "UI/Errors.lua",
                 # the tooltip trace window (/fita debug tooltip)
                 "UI/Slash.lua",
                 # the text watch scripts only its own frame (an OnUpdate)

@@ -3,6 +3,8 @@ local _, WFJ = ...
 WFJ.Data.add("ui", {
   ["VEHICLE_LEAVE"] = { "Abbandona", 0x43b4617c, "." },
   ["VERTICAL_SYNC"] = { "Sincronia verticale", 0xd7d287d1, "." },
+  ["VICTORY_TEXT0"] = { "L'Orda ha trionfato!", 0x08c4e31e, "." },
+  ["VICTORY_TEXT1"] = { "L'Alleanza ha trionfato!", 0x71f2ca98, "." },
   ["VIDEO_OPTIONS_16XANISOTROPIC"] = { "Anisotropico 16x", 0x252792cc, "." },
   ["VIDEO_OPTIONS_2XANISOTROPIC"] = { "Anisotropico 2x", 0x1f7b33ea, "." },
   ["VIDEO_OPTIONS_4XANISOTROPIC"] = { "Anisotropico 4x", 0xb5582eb6, "." },

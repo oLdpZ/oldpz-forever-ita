@@ -1,7 +1,11 @@
+{"id": "ICON_FILTER_ALL", "field": "text", "en": "All Icons", "hash": "032a7d93f87e658a", "src": "db2@1.60.1.71427"}
+{"id": "ICON_FILTER_ITEM", "field": "text", "en": "Items", "hash": "110ed23534f93bbc", "src": "db2@1.60.1.71427"}
+{"id": "ICON_FILTER_SPELL", "field": "text", "en": "Spells", "hash": "478966186d0738af", "src": "db2@1.60.1.71427"}
 {"id": "ICON_SELECTION_CLICK", "field": "text", "en": "Click to view in the list", "hash": "0439ee6fbbfdb04f", "src": "db2@1.60.1.71427"}
 {"id": "ICON_SELECTION_DRAG", "field": "text", "en": "Drag an icon here to use it as your display", "hash": "cadc704fe1558571", "src": "db2@1.60.1.71427"}
 {"id": "ICON_SELECTION_NOTINLIST", "field": "text", "en": "This icon is not in the list", "hash": "f3864f642ae0b51f", "src": "db2@1.60.1.71427"}
 {"id": "ICON_SELECTION_TITLE_CURRENT", "field": "text", "en": "Currently Selected", "hash": "d4b26efa1f3ba217", "src": "db2@1.60.1.71427"}
+{"id": "IDLE_MESSAGE", "field": "text", "en": "You have been inactive for some time and will be logged out of the game. If you wish to remain logged in, hit the cancel button.", "hash": "05e5b59ce4e1de7b", "src": "db2@1.60.1.71427"}
 {"id": "IF_EQUIPPED_TOGETHER", "field": "text", "en": "Equipped With", "hash": "04c7664dc43ecc10", "src": "db2@1.60.1.71427"}
 {"id": "IGNORE", "field": "text", "en": "Ignore", "hash": "d7988f8c6bf93789", "src": "db2@1.60.1.71427"}
 {"id": "IGNORED", "field": "text", "en": "Ignored", "hash": "5311772e13c44b5f", "src": "db2@1.60.1.71427"}
@@ -68,6 +72,7 @@
 {"id": "INVERT_MOUSE", "field": "text", "en": "Invert Mouse", "hash": "823191c7bef70db4", "src": "db2@1.60.1.71427"}
 {"id": "INVITATION", "field": "text", "en": "%s invites you to a group.", "hash": "e38d7130910f3b63", "src": "db2@1.60.1.71427"}
 {"id": "INVITATION_XREALM", "field": "text", "en": "%s invites you to a group.\n\nAccepting this invitation may transfer you to another realm.", "hash": "8b81470e8a27b160", "src": "db2@1.60.1.71427"}
+{"id": "INVITATION_XSHARD", "field": "text", "en": "%s invites you to a group.\n\n|TInterface\\DialogFrame\\UI-Dialog-Icon-AlertNew:0:0:0:-1|t Accepting this invitation may cause the world to refresh around you.", "hash": "75adb6e0a1ae8c10", "src": "db2@1.60.1.71427"}
 {"id": "INVITE", "field": "text", "en": "Invite", "hash": "53896770d7d0fd4d", "src": "db2@1.60.1.71427"}
 {"id": "INVITE_COMMUNITY_MEMBER_POPUP_INVITE_EDITBOX_INSTRUCTIONS", "field": "text", "en": "Real ID or BattleTag", "hash": "07be35b1fea6a11b", "src": "db2@1.60.1.71427"}
 {"id": "INVITE_COMMUNITY_MEMBER_POPUP_INVITE_SUB_TEXT_BNET_FRIEND", "field": "text", "en": "Enter a Battle.net friend", "hash": "31952602444d682f", "src": "db2@1.60.1.71427"}
@@ -458,7 +463,24 @@
 {"id": "ItemNameDescription:13967", "field": "text", "en": "Blue", "hash": "08f48606219811ea", "src": "db2@1.60.1.71427"}
 {"id": "ItemNameDescription:13968", "field": "text", "en": "Green", "hash": "edaec63b5c5355aa", "src": "db2@1.60.1.71427"}
 {"id": "ItemNameDescription:14120", "field": "text", "en": "White", "hash": "0534370fd4ceb206", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14194", "field": "text", "en": "Draconic", "hash": "57a5313b6b99bd40", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14202", "field": "text", "en": "Shadowflame", "hash": "bc8240b7fa3eb332", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14232", "field": "text", "en": "Rank 1", "hash": "45ebbbf80065f00d", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14233", "field": "text", "en": "Rank 2", "hash": "45ebbbf90065f00e", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14234", "field": "text", "en": "Rank 3", "hash": "45ebbbfa0065f00f", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14235", "field": "text", "en": "Rank 4", "hash": "45ebbbfb0065f010", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14236", "field": "text", "en": "Rank 5", "hash": "45ebbbfc0065f011", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14237", "field": "text", "en": "Rank 6", "hash": "45ebbbfd0065f012", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14238", "field": "text", "en": "Rank 7", "hash": "45ebbbfe0065f013", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14239", "field": "text", "en": "Rank 8", "hash": "45ebbbff0065f014", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14240", "field": "text", "en": "Rank 9", "hash": "45ebbc000065f015", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14241", "field": "text", "en": "Rank 10", "hash": "c7a130c7b1a98f69", "src": "db2@1.60.1.71427"}
 {"id": "ItemNameDescription:14245", "field": "text", "en": "Grey", "hash": "09a19427fc6f6e91", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14361", "field": "text", "en": "Charm", "hash": "a61fdf6b4aba5edb", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14479", "field": "text", "en": "Apprentice", "hash": "1e52811fc7aded50", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14480", "field": "text", "en": "Journeyman", "hash": "b8b3b7cb833773c0", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14481", "field": "text", "en": "Expert", "hash": "14327962e68248d4", "src": "db2@1.60.1.71427"}
+{"id": "ItemNameDescription:14482", "field": "text", "en": "Artisan", "hash": "e4afd5b3d500f9b6", "src": "db2@1.60.1.71427"}
 {"id": "ItemSubClass:1:0", "field": "text", "en": "Bag", "hash": "00117a5c060d8c7b", "src": "db2@1.60.1.71427"}
 {"id": "ItemSubClass:1:1", "field": "text", "en": "Soul Bag", "hash": "72e396f62f3c28cd", "src": "db2@1.60.1.71427"}
 {"id": "ItemSubClass:1:10", "field": "text", "en": "Cooking Bag", "hash": "c5106d2789c24121", "src": "db2@1.60.1.71427"}

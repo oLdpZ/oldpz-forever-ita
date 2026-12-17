@@ -15767,3 +15767,169 @@ NPEV2_FINDCORPSE
 NPEV2_RETURN_TO_CORPSE
 NPEV2_CHATFRAME3
 NPE_UNBOUND_KEYBIND
+
+# ── From the Japanese project 0.15–0.17 (chat lines, colour-blind options, recipe groups, criteria, ────────
+# ── item and skill descriptions their curation had left out as names) ───────────────────────────────────
+ADJUST_COLORBLIND_STRENGTH
+AchievementTitle:62041  # Rank 3: a challenge card's label in the challenge list
+AchievementTitle:62042  # Rank 7: a challenge card's label in the challenge list
+AchievementTitle:62043  # Rank 10: a challenge card's label in the challenge list
+AchievementTitle:62044  # Rank 13: a challenge card's label in the challenge list
+AchievementTitle:62045  # Rank 14: a challenge card's label in the challenge list
+BATTLE_PET_NEW_PET
+CHAT_HELP_TEXT_LINE1
+CHAT_HELP_TEXT_LINE11
+CHAT_HELP_TEXT_LINE12
+CHAT_HELP_TEXT_LINE13
+CHAT_HELP_TEXT_LINE14
+CHAT_HELP_TEXT_LINE16
+CHAT_HELP_TEXT_LINE17
+CHAT_HELP_TEXT_LINE2
+CHAT_HELP_TEXT_LINE3
+CHAT_HELP_TEXT_LINE4
+CHAT_HELP_TEXT_LINE5
+CHAT_HELP_TEXT_LINE6
+CHAT_HELP_TEXT_LINE7
+CHAT_HELP_TEXT_LINE8
+CHAT_HELP_TEXT_LINE9
+CLASSIC_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT
+COD_DISABLED
+COLORBLIND_FILTER
+COLORBLIND_OPTION_NONE
+COMPLAINT_ADDED
+CURRENCY_SEASON_TOTAL
+CURRENCY_SEASON_TOTAL_MAXIMUM
+CURRENCY_TOTAL
+CURRENCY_TOTAL_CAP
+CURRENCY_WEEKLY_CAP
+CURRENT_SETTING_TEXT_CLASSIC_LABEL
+CURRENT_SETTING_TEXT_ENHANCED_LABEL
+CriteriaText:121785  # Guns
+CriteriaText:121787  # Two-Handed Axes
+CriteriaText:121789  # Two-Handed Maces
+CriteriaText:121790  # Fist Weapons
+CriteriaText:121791  # Bows
+CriteriaText:121792  # Daggers
+CriteriaText:121793  # Wands
+CriteriaText:121794  # Thrown
+CriteriaText:121795  # Crossbows
+CriteriaText:121797  # Polearms
+CriteriaText:121799  # Two-Handed Swords
+CriteriaText:121800  # Staves
+CriteriaText:122189  # Elemental
+CriteriaText:122196  # Giant
+CriteriaText:648  # Defeat Onyxia.
+DRUNK_MESSAGE_ITEM_OTHER1
+DRUNK_MESSAGE_ITEM_OTHER2
+DRUNK_MESSAGE_ITEM_OTHER3
+DRUNK_MESSAGE_ITEM_OTHER4
+DRUNK_MESSAGE_ITEM_SELF1
+DRUNK_MESSAGE_ITEM_SELF2
+DRUNK_MESSAGE_ITEM_SELF3
+DRUNK_MESSAGE_ITEM_SELF4
+DRUNK_MESSAGE_OTHER1
+DRUNK_MESSAGE_OTHER2
+DRUNK_MESSAGE_OTHER3
+DRUNK_MESSAGE_OTHER4
+DRUNK_MESSAGE_SELF1
+DRUNK_MESSAGE_SELF2
+DRUNK_MESSAGE_SELF3
+DRUNK_MESSAGE_SELF4
+DUEL_COUNTDOWN
+DUEL_WINNER_KNOCKOUT
+DUEL_WINNER_RETREAT
+DispelType:0  # None
+ENHANCED_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT
+FACTION_STANDING_CHANGED
+FACTION_STANDING_CHANGED_GUILDNAME
+FEEDPET_LOG_FIRSTPERSON
+FEEDPET_LOG_THIRDPERSON
+GAMEPAD_CONNECTED
+GAMEPAD_DISCONNECTED
+GUILD_NEWS_FORMAT2
+HELP_TEXT_LINE1
+HELP_TEXT_LINE10
+HELP_TEXT_LINE11
+HELP_TEXT_LINE12
+HELP_TEXT_LINE13
+HELP_TEXT_LINE14
+HELP_TEXT_LINE15
+HELP_TEXT_LINE16
+HELP_TEXT_LINE2
+HELP_TEXT_LINE3
+HELP_TEXT_LINE4
+HELP_TEXT_LINE5
+HELP_TEXT_LINE6
+HELP_TEXT_LINE7
+HELP_TEXT_LINE8
+HELP_TEXT_LINE9
+ICON_FILTER_ALL
+ICON_FILTER_ITEM
+ICON_FILTER_SPELL
+IDLE_MESSAGE
+INVITATION_XSHARD
+ItemNameDescription:14194  # Draconic
+ItemNameDescription:14202  # Shadowflame
+ItemNameDescription:14232  # Rank 1
+ItemNameDescription:14233  # Rank 2
+ItemNameDescription:14234  # Rank 3
+ItemNameDescription:14235  # Rank 4
+ItemNameDescription:14236  # Rank 5
+ItemNameDescription:14237  # Rank 6
+ItemNameDescription:14238  # Rank 7
+ItemNameDescription:14239  # Rank 8
+ItemNameDescription:14240  # Rank 9
+ItemNameDescription:14241  # Rank 10
+ItemNameDescription:14361  # Charm
+ItemNameDescription:14479  # Apprentice
+ItemNameDescription:14480  # Journeyman
+ItemNameDescription:14481  # Expert
+ItemNameDescription:14482  # Artisan
+LOCKED
+OPTIONS_MENU_INTERFACE_TOASTS_TEXT
+OPTIONS_MENU_INTERFACE_TOASTS_TOOLTIP
+OPTIONS_MENU_QUEST_POIS_TEXT
+OPTIONS_MENU_QUEST_POIS_TOOLTIP
+OPTION_TOOLTIP_ADJUST_COLORBLIND_STRENGTH
+OPTION_TOOLTIP_COLORBLIND_FILTER
+OPTION_TOOLTIP_USE_COLORBLIND_MODE
+PRESET_LABEL
+PROFESSIONS_USED_IN_COOKING
+RESET_FAILED_NOTIFY
+SCORE_HONOR_GAINED
+SET_PRESET_OPTION_BUTTON_CLASSIC_LABEL
+SET_PRESET_OPTION_BUTTON_ENHANCED_LABEL
+SPELLDISMISSPETOTHER
+SPELL_DURATION_UNTIL_CANCELLED
+SPELL_FAILED_CUSTOM_ERROR_6017
+SkillLineDescription:2937  # Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can...
+SkillLineDescription:2938  # Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans...
+SkillLineDescription:2939  # Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be foun...
+SkillLineDescription:2940  # Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found ...
+SkillLineDescription:2941  # Higher engineering skill allows you to learn higher level engineering schematics. Schemati...
+SkillLineDescription:2942  # Higher first aid skill allows you to learn higher level first aid abilities. First aid abi...
+SkillLineDescription:2943  # Higher fishing skill increases your chance of catching fish in bodies of water around the ...
+SkillLineDescription:2944  # Higher herbalism skill allows you to harvest more difficult herbs around the world. If you...
+SkillLineDescription:2945  # Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leat...
+SkillLineDescription:2946  # Higher mining skill allows you to harvest more difficult minerals nodes around the world. ...
+SkillLineDescription:2947  # Higher skinning skill allows you to skin hides from higher level monsters around the world...
+SkillLineDescription:2948  # Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patt...
+TARGET_ICON_SET
+TRANSMOGRIFIED_HEADER
+TradeSkillCategory:2477  # Two-Handed Axes
+TradeSkillCategory:2478  # Two-Handed Maces
+TradeSkillCategory:2479  # Polearms
+TradeSkillCategory:2480  # Two-Handed Swords
+TradeSkillCategory:2482  # Daggers
+TradeSkillCategory:2483  # Fist Weapons
+TradeSkillCategory:2511  # Staves
+TradeSkillCategory:2512  # Wands
+TradeSkillCategory:2572  # Crossbows
+TradeSkillCategory:2770  # Thrown
+USE_COLORBLIND_MODE
+VICTORY_TEXT0
+VICTORY_TEXT1
+WHO_LIST_FORMAT
+WHO_LIST_GUILD_FORMAT
+WHO_NUM_RESULTS
+WILL_BE_TRANSMOGRIFIED_HEADER

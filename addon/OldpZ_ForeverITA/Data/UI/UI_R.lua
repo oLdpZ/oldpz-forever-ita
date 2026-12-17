@@ -307,6 +307,7 @@ WFJ.Data.add("ui", {
   ["RESET_CHAT_POSITION"] = { "Riposiziona chat", 0x63d1205a, "." },
   ["RESET_CHAT_WINDOW"] = { "Questa opzione reimposta le finestre di chat alle loro impostazioni predefinite.\nTutte le modifiche personalizzate andranno perse.", 0x9064aca0, "." },
   ["RESET_CHAT_WINDOW_POSITIONS"] = { "Riposiziona chat", 0x14038f80, "." },
+  ["RESET_FAILED_NOTIFY"] = { "Il capogruppo ha cercato di reimpostare l'istanza nella quale ti trovi. Devi uscire per permettere al capogruppo di reimpostare l'istanza.", 0x40b8d91f, "." },
   ["RESET_INSTANCES"] = { "Reimposta tutte le istanze", 0x5b03b930, "." },
   ["RESET_POSITION"] = { "Reimposta posizione", 0x4a936dc1, "." },
   ["RESET_TO_DEFAULT"] = { "Tasti predefiniti", 0x0ad88897, "." },

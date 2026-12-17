@@ -257,6 +257,7 @@ WFJ.Data.add("ui", {
   ["USER_SURVEY_DIALOG_TEXT"] = { "Vorremmo invitarti a rispondere ad alcune domande sulla tua esperienza in World of Warcraft! Cliccando su \"Sì\" si aprirà una finestra del tuo browser in cui compilare il sondaggio.", 0xd8efec9b, "." },
   ["USER_SURVEY_STATUS_READY"] = { "Sondaggio di ricerca disponibile", 0xaa1f2d79, "." },
   ["USER_SURVEY_STATUS_READY_DESCRIPTION"] = { "Vogliamo sapere che ne pensi! Clicca per accedere al sondaggio.", 0x7cd00a54, "." },
+  ["USE_COLORBLIND_MODE"] = { "Attiva interfaccia per daltonici", 0xb2480a15, "." },
   ["USE_COMBINED_BAGS_TEXT"] = { "Unione Sacche", 0xf82db185, "." },
   ["USE_FULL_TEXT_MODE"] = { "Usa la modalità prolissa", 0x54bde010, "." },
   ["USE_GUILDBANK_REPAIR"] = { "Vuoi utilizzare i fondi della gilda per le riparazioni?", 0x2a7320ce, "." },

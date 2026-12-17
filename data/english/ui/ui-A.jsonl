@@ -154,6 +154,7 @@
 {"id": "ADD_IGNORE_LABEL", "field": "text", "en": "Enter name of player to ignore\nor\nShift click a name from the chat window:", "hash": "7d9f009dfc92b423", "src": "db2@1.60.1.71427"}
 {"id": "ADD_NEW_FRIEND", "field": "text", "en": "Add New Friend", "hash": "38e313da29e76b80", "src": "db2@1.60.1.71427"}
 {"id": "ADD_WOW_FRIEND", "field": "text", "en": "Add WoW Friend", "hash": "ab7597e5160aef0f", "src": "db2@1.60.1.71427"}
+{"id": "ADJUST_COLORBLIND_STRENGTH", "field": "text", "en": "Adjust Strength", "hash": "9de0d8998db70df9", "src": "db2@1.60.1.71427"}
 {"id": "ADJUST_MOTION_SICKNESS_SHAKE", "field": "text", "en": "Camera Shake", "hash": "80c17c7fcdb89262", "src": "db2@1.60.1.71427"}
 {"id": "ADVANCED_ANTIALIASING_MSAA_FORMAT", "field": "text", "en": "Color %dx / Depth %dx", "hash": "c2b3f341f48719e1", "src": "db2@1.60.1.71427"}
 {"id": "ADVANCED_COMBAT_LOGGING", "field": "text", "en": "Advanced Combat Logging", "hash": "459285fdbcd75ed9", "src": "db2@1.60.1.71427"}
@@ -977,6 +978,11 @@
 {"id": "AchievementTitle:62033", "field": "text", "en": "Master Spelunker", "hash": "415f8f075faf9140", "src": "db2@1.60.1.71427"}
 {"id": "AchievementTitle:62034", "field": "text", "en": "Conqueror of the Wilds", "hash": "1f0450b36a753bdf", "src": "db2@1.60.1.71427"}
 {"id": "AchievementTitle:62035", "field": "text", "en": "Conqueror of the Deeps", "hash": "d0f4c31f8da59a07", "src": "db2@1.60.1.71427"}
+{"id": "AchievementTitle:62041", "field": "text", "en": "Rank 3", "hash": "45ebbbfa0065f00f", "src": "db2@1.60.1.71427"}
+{"id": "AchievementTitle:62042", "field": "text", "en": "Rank 7", "hash": "45ebbbfe0065f013", "src": "db2@1.60.1.71427"}
+{"id": "AchievementTitle:62043", "field": "text", "en": "Rank 10", "hash": "c7a130c7b1a98f69", "src": "db2@1.60.1.71427"}
+{"id": "AchievementTitle:62044", "field": "text", "en": "Rank 13", "hash": "c7a130cab1a98f6c", "src": "db2@1.60.1.71427"}
+{"id": "AchievementTitle:62045", "field": "text", "en": "Rank 14", "hash": "c7a130cbb1a98f6d", "src": "db2@1.60.1.71427"}
 {"id": "AchievementTitle:62046", "field": "text", "en": "Master of Alterac Valley", "hash": "596791d597335f51", "src": "db2@1.60.1.71427"}
 {"id": "AchievementTitle:62047", "field": "text", "en": "Master of Arathi Basin", "hash": "a43ab57347e7f3ca", "src": "db2@1.60.1.71427"}
 {"id": "AchievementTitle:62048", "field": "text", "en": "Master of Warsong Gulch", "hash": "88b70d2349f4774d", "src": "db2@1.60.1.71427"}

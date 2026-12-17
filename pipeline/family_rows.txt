@@ -30,11 +30,6 @@ AchievementTitle:41008  curated  110d4f44d7150c26  # Rune Learned - Shared Acqui
 AchievementTitle:41009  curated  b42ec7637b4199ab  # Rune Learned - Shared Acquisition - Dark Riders (40)
 AchievementTitle:41010  curated  d1152a578e3756d3  # Rune Learned - Shared Acquisition - Leylines (50)
 AchievementTitle:61515  curated  1a4120ef2a9e14bb  # 1.60.0 - Lost Ones Tracking Achievement <HIDDEN>
-AchievementTitle:62041  curated  45ebbbfa0065f00f  # Rank 3
-AchievementTitle:62042  curated  45ebbbfe0065f013  # Rank 7
-AchievementTitle:62043  curated  c7a130c7b1a98f69  # Rank 10
-AchievementTitle:62044  curated  c7a130cab1a98f6c  # Rank 13
-AchievementTitle:62045  curated  c7a130cbb1a98f6d  # Rank 14
 AchievementTitle:64048  curated  64adcf7264c47947  # Hidden: Rank 3
 AchievementTitle:64051  curated  64adcf7664c4794b  # Hidden: Rank 7
 AchievementTitle:64052  curated  84f1277f5b5ec621  # Hidden: Rank 10
@@ -193,7 +188,6 @@ CriteriaText:602  curated  c4528bc22536de0b  # Shard of the Flame
 CriteriaText:604  curated  b9df1c5503d659d5  # Essence of the Firelord
 CriteriaText:605  curated  16990255398dafcd  # Netherwind Pants
 CriteriaText:606  curated  96e5b6f6062fabc6  # Bonereaver's Edge
-CriteriaText:648  curated  d7a9bca58dee6e8c  # Defeat Onyxia.
 CriteriaText:650  curated  700c7e24d3136377  # The Forging of Quel'Serrar
 CriteriaText:651  curated  c2d464965785f216  # Victory for the Alliance
 CriteriaText:652  curated  38b9f21d4b26f3a9  # Eskhandar's Collar
@@ -414,22 +408,10 @@ CriteriaText:121771  curated  97d83894b0ba9053  # Warsong Gulch Silk Bandage
 CriteriaText:121772  curated  2c3ba9c86d051cfb  # Arathi Basin Silk Bandage
 CriteriaText:121773  curated  d41366cf0cde33b2  # Warsong Gulch Mageweave Bandage
 CriteriaText:121774  curated  c77b7be574fdcb32  # Runecloth Bandage
-CriteriaText:121785  curated  09a261d7085958c8  # Guns
 CriteriaText:121786  curated  08d554b5c3d14ce4  # Axes
-CriteriaText:121787  curated  f137139d29b02e29  # Two-Handed Axes
 CriteriaText:121788  curated  54b95ece29fa9676  # Maces
-CriteriaText:121789  curated  3ebe11d9b024a8c9  # Two-Handed Maces
-CriteriaText:121790  curated  dd615228307192c9  # Fist Weapons
-CriteriaText:121791  curated  08f550352d811cfd  # Bows
-CriteriaText:121792  curated  6a846977c756763a  # Daggers
-CriteriaText:121793  curated  04455edd0ace5a9d  # Wands
-CriteriaText:121794  curated  b85ebec1016e7558  # Thrown
-CriteriaText:121795  curated  99199da40079c34e  # Crossbows
 CriteriaText:121796  curated  c8434204940cffe9  # Unarmed
-CriteriaText:121797  curated  c2cab6137eb3c8fb  # Polearms
 CriteriaText:121798  curated  c3c1f87b2350d4d5  # Swords
-CriteriaText:121799  curated  842996e5268418cd  # Two-Handed Swords
-CriteriaText:121800  curated  8d39a3b5dac32ccf  # Staves
 CriteriaText:121810  curated  e820c05e766590e7  # Nagrand 5v5 Matches
 CriteriaText:121811  curated  7fabaa1dece4c0ca  # Blade's Edge 5v5 Matches
 CriteriaText:121812  curated  fa4664c4986d102a  # Dalara 5v5 Matches
@@ -508,8 +490,6 @@ CriteriaText:122110  curated  9c86bd6f3e918acc  # Lung Juice Cocktail
 CriteriaText:122111  curated  4f8f43068ff8be4b  # Spirit of Zanza
 CriteriaText:122114  curated  5c9f8fbbf8e6c78e  # Elixir of Greater Defense
 CriteriaText:122117  curated  25b01cf04261fbe0  # Juju Might
-CriteriaText:122189  curated  22648ba454d81efc  # Elemental
-CriteriaText:122196  curated  ec79044553cbd149  # Giant
 CriteriaText:122210  curated  15f70c97fbaed3db  # Eye of the Storm flag captures
 CriteriaText:122214  curated  3255ba4d1a1818b0  # Highest 5 man team rating
 CriteriaText:122216  curated  dce8d4bf9a1fa272  # Highest 3 man personal rating
@@ -2328,7 +2308,6 @@ CustomizationOption:966  curated  4694181f23847f94  # Flight Form
 Difficulty:202  curated  af0b0d86a133df33  # Difficulty A
 Difficulty:203  curated  af0b0d87a133df34  # Difficulty B
 Difficulty:204  curated  af0b0d88a133df35  # Difficulty C
-DispelType:0  curated  0a90eed0ce5f6e60  # None
 DispelType:5  curated  87e718bee5e635c1  # Stealth
 DispelType:6  curated  757e6c9bba4b0fca  # Invisibility
 DispelType:7  curated  d651075e38c17514  # All(M+C+D+P)
@@ -2341,22 +2320,10 @@ FactionDescription:2807  curated  465c1365d21ab162  # Will it break? Let's find 
 ItemNameDescription:13921  curated  e1294fcb3ac123bf  # Raid Unique (3)
 ItemNameDescription:14184  curated  51d41df2a27ba7e3  # Molten
 ItemNameDescription:14193  curated  197c885e346f5653  # Core Forged
-ItemNameDescription:14194  curated  57a5313b6b99bd40  # Draconic
 ItemNameDescription:14201  curated  bef8026940742a61  # Bloodied
-ItemNameDescription:14202  curated  bc8240b7fa3eb332  # Shadowflame
 ItemNameDescription:14219  curated  62d6c080bf60d8b4  # Timeworn
 ItemNameDescription:14221  curated  83bab019a1accc70  # Void-Touched
 ItemNameDescription:14231  curated  7d99824ae0770271  # Sanctified
-ItemNameDescription:14232  curated  45ebbbf80065f00d  # Rank 1
-ItemNameDescription:14233  curated  45ebbbf90065f00e  # Rank 2
-ItemNameDescription:14234  curated  45ebbbfa0065f00f  # Rank 3
-ItemNameDescription:14235  curated  45ebbbfb0065f010  # Rank 4
-ItemNameDescription:14236  curated  45ebbbfc0065f011  # Rank 5
-ItemNameDescription:14237  curated  45ebbbfd0065f012  # Rank 6
-ItemNameDescription:14238  curated  45ebbbfe0065f013  # Rank 7
-ItemNameDescription:14239  curated  45ebbbff0065f014  # Rank 8
-ItemNameDescription:14240  curated  45ebbc000065f015  # Rank 9
-ItemNameDescription:14241  curated  c7a130c7b1a98f69  # Rank 10
 ItemNameDescription:14242  curated  9da859697c02e350  # Soulfrost
 ItemNameDescription:14248  curated  8c340534cca4d2ee  # Season of Discovery
 ItemNameDescription:14263  curated  f8dad21642fadee3  # Scarlet Uniform
@@ -2407,17 +2374,12 @@ ItemNameDescription:14345  curated  ec7e8ee2594e82c6  # of Fire Resistance
 ItemNameDescription:14346  curated  cd7a908be998091b  # of Frost Resistance
 ItemNameDescription:14347  curated  27ab3586b5f7113d  # of Nature Resistance
 ItemNameDescription:14348  curated  654b69e58c0e08c1  # of Shadow Resistance
-ItemNameDescription:14361  curated  a61fdf6b4aba5edb  # Charm
 ItemNameDescription:14411  curated  2f7cf70e0d499bfb  # Vessel of Transmutation
 ItemNameDescription:14451  curated  6ae585f9197214ec  # PTR Only
 ItemNameDescription:14454  curated  0b5c24b6f71d2077  # Test
 ItemNameDescription:14455  curated  12567dac41cb8489  # of the Monkey
 ItemNameDescription:14472  curated  87aace90a0e87fae  # Max Rank
 ItemNameDescription:14473  curated  852144391c25ee25  # of the Prophet
-ItemNameDescription:14479  curated  1e52811fc7aded50  # Apprentice
-ItemNameDescription:14480  curated  b8b3b7cb833773c0  # Journeyman
-ItemNameDescription:14481  curated  14327962e68248d4  # Expert
-ItemNameDescription:14482  curated  e4afd5b3d500f9b6  # Artisan
 ItemNameDescription:14483  curated  62cf7b17fd4f66f2  # Scarce
 ItemNameDescription:14527  curated  002a0f915087953b  # Crafted
 ItemSubClassName:7:8  curated  0405cc66241b896d  # Cooking
@@ -2586,18 +2548,6 @@ SharedString:1214  curated  c8da9a5fc6535675  # Poisons
 SkillCategory:12  curated  868e93607807adf1  # Not Displayed
 SkillLineDescription:40  curated  e5a0494e28a3e21c  # Higher poison skill allows more powerful poisons to be crafted. Reagents can be purchased ...
 SkillLineDescription:934  curated  b4518d00f4e57797  # Misc specialization handling spells go here.
-SkillLineDescription:2937  curated  ee63324eac1a28f3  # Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can...
-SkillLineDescription:2938  curated  98ae6496ac9f5ae0  # Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans...
-SkillLineDescription:2939  curated  b681ef9e709d1efc  # Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be foun...
-SkillLineDescription:2940  curated  4bddfa1e257bc756  # Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found ...
-SkillLineDescription:2941  curated  486c03fa7187f448  # Higher engineering skill allows you to learn higher level engineering schematics. Schemati...
-SkillLineDescription:2942  curated  74fc8993b3cae26a  # Higher first aid skill allows you to learn higher level first aid abilities. First aid abi...
-SkillLineDescription:2943  curated  0904c11f9945ec0f  # Higher fishing skill increases your chance of catching fish in bodies of water around the ...
-SkillLineDescription:2944  curated  3df49217cb846bb4  # Higher herbalism skill allows you to harvest more difficult herbs around the world. If you...
-SkillLineDescription:2945  curated  8e47360f70b29095  # Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leat...
-SkillLineDescription:2946  curated  b959646eb0121440  # Higher mining skill allows you to harvest more difficult minerals nodes around the world. ...
-SkillLineDescription:2947  curated  ea74f326447b0b55  # Higher skinning skill allows you to skin hides from higher level monsters around the world...
-SkillLineDescription:2948  curated  fafad0775d4e9df8  # Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patt...
 SkillLineDescription:3012  curated  3b1afa9356fe4187  # Higher comprehension skill allows more powerful magical scrolls to be deciphered. Scrolls ...
 TradeSkillCategory:2399  curated  18fde2c6dfe11b53  # Jewelcrafting (PROTOTYPE)
 TradeSkillCategory:2424  curated  d50702a3593a5c4d  # Alchemy
@@ -2612,15 +2562,6 @@ TradeSkillCategory:2432  curated  5e66ee4e5d824461  # Leatherworking
 TradeSkillCategory:2433  curated  e8c3966e5822c8b8  # Mining
 TradeSkillCategory:2434  curated  037e8f0a74c325b3  # Skinning
 TradeSkillCategory:2435  curated  5a228ddab4a8787b  # Tailoring
-TradeSkillCategory:2477  curated  f137139d29b02e29  # Two-Handed Axes
-TradeSkillCategory:2478  curated  3ebe11d9b024a8c9  # Two-Handed Maces
-TradeSkillCategory:2479  curated  c2cab6137eb3c8fb  # Polearms
-TradeSkillCategory:2480  curated  842996e5268418cd  # Two-Handed Swords
-TradeSkillCategory:2482  curated  6a846977c756763a  # Daggers
-TradeSkillCategory:2483  curated  dd615228307192c9  # Fist Weapons
-TradeSkillCategory:2511  curated  8d39a3b5dac32ccf  # Staves
-TradeSkillCategory:2512  curated  04455edd0ace5a9d  # Wands
-TradeSkillCategory:2572  curated  99199da40079c34e  # Crossbows
 TradeSkillCategory:2607  curated  d7a01873d7053970  # Alchemy - NYI / PH
 TradeSkillCategory:2608  curated  4f029da3ca769b25  # Blacksmithing - NYI / PH
 TradeSkillCategory:2609  curated  a16d9b321d51e83a  # Cooking - NYI / PH
@@ -2636,7 +2577,6 @@ TradeSkillCategory:2618  curated  95f920b85d2e7218  # Skinning - NYI / PH
 TradeSkillCategory:2619  curated  da40a06b1c361361  # Tailoring - NYI / PH
 TradeSkillCategory:2733  curated  c8da9a5fc6535675  # Poisons
 TradeSkillCategory:2757  curated  86a5f87182b4fbe0  # Comprehension
-TradeSkillCategory:2770  curated  b85ebec1016e7558  # Thrown
 WidgetText:4431  curated  79ff9aea59650a6d  # %1581w/%1601w
 WidgetText:4434  curated  991583d8426bab87  # %1582w/%1601w
 WidgetText:4443  curated  21644d544d7212e1  # %2313w/%2317w

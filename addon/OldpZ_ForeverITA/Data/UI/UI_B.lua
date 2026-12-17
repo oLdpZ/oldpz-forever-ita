@@ -92,6 +92,7 @@ WFJ.Data.add("ui", {
   ["BATTLE_PETS_TOTAL_PETS_TOOLTIP"] = { "Numero di mascotte in tuo possesso.", 0x6ff5d722, "." },
   ["BATTLE_PETS_UNWRAP_TOOLTIP"] = { "Apri per ricevere la tua nuova mascotte.", 0xe00c38f6, "." },
   ["BATTLE_PET_FAVORITE"] = { "Aggiungi ai preferiti", 0x3c52bfc8, "." },
+  ["BATTLE_PET_NEW_PET"] = { "La mascotte \"%s\" è stata aggiunta al diario delle mascotte!", 0x39770182, "." },
   ["BATTLE_PET_NOT_TRADABLE"] = { "Questa mascotte non è commerciabile.", 0xd7bba089, "." },
   ["BATTLE_PET_SUMMON"] = { "Evoca", 0xa060a712, "." },
   ["BATTLE_PET_UNFAVORITE"] = { "Rimuovi dai preferiti", 0x575757be, "." },

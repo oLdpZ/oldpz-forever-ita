@@ -97,6 +97,7 @@
 {"id": "ENERGY_COST", "field": "text", "en": "%s Energy", "hash": "1fb2284b70717da3", "src": "db2@1.60.1.71427"}
 {"id": "ENERGY_COST_PER_TIME", "field": "text", "en": "%s Energy, plus %s per sec", "hash": "daf19e8c0833bb8d", "src": "db2@1.60.1.71427"}
 {"id": "ENERGY_COST_PER_TIME_NO_BASE", "field": "text", "en": "%s Energy per sec", "hash": "6f9e7c567120d095", "src": "db2@1.60.1.71427"}
+{"id": "ENHANCED_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT", "field": "text", "en": "Enhanced Turn/Strafe Keys", "hash": "fdea9aa948f4f876", "src": "db2@1.60.1.71427"}
 {"id": "ENTERING_COMBAT", "field": "text", "en": "Entering Combat", "hash": "16c5cd2544087cd0", "src": "db2@1.60.1.71427"}
 {"id": "ENTER_CODE", "field": "text", "en": "Please enter code:", "hash": "3df93bceaa2a760b", "src": "db2@1.60.1.71427"}
 {"id": "ENTER_FILTER_NAME", "field": "text", "en": "Enter filter name:", "hash": "e7bd06f83cbb92a2", "src": "db2@1.60.1.71427"}

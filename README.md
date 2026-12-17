@@ -22,7 +22,7 @@ Funziona solo con **World of Warcraft: Forever**. Non è per WoW Classic né per
 | Pagine di lettere | 208 |
 | Tooltip degli oggetti | 10.677 |
 | Tooltip delle abilità | 20.087 |
-| Testi dell'interfaccia | 15.303 |
+| Testi dell'interfaccia | 15.466 |
 
 - **Missioni** dei livelli 1–20: titolo, obiettivi, descrizione, testo di avanzamento e di completamento, nella
   finestra della missione, nel registro e nel tracker.

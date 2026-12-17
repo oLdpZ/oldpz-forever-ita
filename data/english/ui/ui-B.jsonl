@@ -91,6 +91,7 @@
 {"id": "BATTLE_PETS_TOTAL_PETS_TOOLTIP", "field": "text", "en": "Total number of pets owned.", "hash": "6ff5d72298ec9ea9", "src": "db2@1.60.1.71427"}
 {"id": "BATTLE_PETS_UNWRAP_TOOLTIP", "field": "text", "en": "Open to receive your new pet.", "hash": "e00c38f6b11cd323", "src": "db2@1.60.1.71427"}
 {"id": "BATTLE_PET_FAVORITE", "field": "text", "en": "Set Favorite", "hash": "3c52bfc8d42635fc", "src": "db2@1.60.1.71427"}
+{"id": "BATTLE_PET_NEW_PET", "field": "text", "en": "%s has been added to your pet journal!", "hash": "3977018260fd73b9", "src": "db2@1.60.1.71427"}
 {"id": "BATTLE_PET_NOT_TRADABLE", "field": "text", "en": "This pet is not tradeable.", "hash": "d7bba089e80e4c5e", "src": "db2@1.60.1.71427"}
 {"id": "BATTLE_PET_SUMMON", "field": "text", "en": "Summon", "hash": "a060a71236d3f9b1", "src": "db2@1.60.1.71427"}
 {"id": "BATTLE_PET_UNFAVORITE", "field": "text", "en": "Remove Favorite", "hash": "575757be67e9a10f", "src": "db2@1.60.1.71427"}

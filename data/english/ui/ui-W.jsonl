@@ -58,13 +58,17 @@
 {"id": "WHO_FRAME_SHOWN_TEMPLATE", "field": "text", "en": "(%d displayed)", "hash": "5bc1dd3971129795", "src": "db2@1.60.1.71427"}
 {"id": "WHO_FRAME_TOTAL_TEMPLATE", "field": "text", "en": "%d |4Person:People; Found", "hash": "3c6f4b0641874a06", "src": "db2@1.60.1.71427"}
 {"id": "WHO_LIST", "field": "text", "en": "Who List", "hash": "4a8a6e8d7f9cd9f2", "src": "db2@1.60.1.71427"}
+{"id": "WHO_LIST_FORMAT", "field": "text", "en": "|Hplayer:%s|h[%s]|h: Level %d %s %s - %s", "hash": "229526f65e060e9c", "src": "db2@1.60.1.71427"}
+{"id": "WHO_LIST_GUILD_FORMAT", "field": "text", "en": "|Hplayer:%s|h[%s]|h: Level %d %s %s <%s> - %s", "hash": "f0c921def5071a78", "src": "db2@1.60.1.71427"}
 {"id": "WHO_LIST_LEVEL_TOOLTIP", "field": "text", "en": "Level %d", "hash": "aa985ae04e775368", "src": "db2@1.60.1.71427"}
 {"id": "WHO_LIST_SEARCH_INSTRUCTIONS", "field": "text", "en": "Search Name, Guilds, Levels", "hash": "ba241027d29debb3", "src": "db2@1.60.1.71427"}
+{"id": "WHO_NUM_RESULTS", "field": "text", "en": "%d |4player:players; total", "hash": "8fdaa134e8ff2aa0", "src": "db2@1.60.1.71427"}
 {"id": "WHO_PARTY_BUTTON_TOOLTIP", "field": "text", "en": "Invite to Group", "hash": "36db2de9f846c335", "src": "db2@1.60.1.71427"}
 {"id": "WHO_SORT_ASCENDING_LABEL", "field": "text", "en": "Ascending", "hash": "41413e97d3a7f15e", "src": "db2@1.60.1.71427"}
 {"id": "WHO_SORT_DESCENDING_LABEL", "field": "text", "en": "Descending", "hash": "4ebb4eed1f501b91", "src": "db2@1.60.1.71427"}
 {"id": "WHO_SORT_LABEL", "field": "text", "en": "Sort By", "hash": "84fba310f11b21ea", "src": "db2@1.60.1.71427"}
 {"id": "WIDE", "field": "text", "en": "Wide", "hash": "0bc411efaf342d5c", "src": "db2@1.60.1.71427"}
+{"id": "WILL_BE_TRANSMOGRIFIED_HEADER", "field": "text", "en": "To be transmogrified to:", "hash": "d4864dcef2b782de", "src": "db2@1.60.1.71427"}
 {"id": "WINDOW_SIZE", "field": "text", "en": "Resolution", "hash": "d7b55619d8b955aa", "src": "db2@1.60.1.71427"}
 {"id": "WITHDRAW", "field": "text", "en": "Withdraw", "hash": "dbe77b05844ea031", "src": "db2@1.60.1.71427"}
 {"id": "WORLD", "field": "text", "en": "World", "hash": "0626ad84d65fc103", "src": "db2@1.60.1.71427"}

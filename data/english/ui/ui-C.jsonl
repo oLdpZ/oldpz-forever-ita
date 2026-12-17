@@ -413,6 +413,21 @@
 {"id": "CHAT_FLAG_AFK", "field": "text", "en": "<Away>", "hash": "7808bbbff2416769", "src": "db2@1.60.1.69913"}
 {"id": "CHAT_FLAG_DND", "field": "text", "en": "<Busy>", "hash": "89568d7cfdd0c267", "src": "db2@1.60.1.69913"}
 {"id": "CHAT_GUILD_SEND", "field": "text", "en": "Guild: ", "hash": "d5a39c482ac68e1f", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE1", "field": "text", "en": "Chat commands:", "hash": "4011a87439c06edf", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE11", "field": "text", "en": "/cinvite, /chatinvite <channel> <player> - invite a player to a channel", "hash": "f10d91806dd12732", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE12", "field": "text", "en": "/ckick <channel> <player> - kick a player off a channel", "hash": "ddd6ce2d9812557b", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE13", "field": "text", "en": "/ban, /unban <channel> <player> - ban/unban a player from a channel", "hash": "63bddf6db8be453d", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE14", "field": "text", "en": "/announce, /ann <channel> - toggle join/leave announcements on a channel", "hash": "7f9e31cccbfe2d5a", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE16", "field": "text", "en": "/away, /busy - Set your Away or Busy flags", "hash": "295fd4f7a343634d", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE17", "field": "text", "en": "/tts - enable/disable your chat messages read out loud", "hash": "6f1336554f392667", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE2", "field": "text", "en": "/#, /c, /csay - Send text to channel # (E.G. /1 Hi!)", "hash": "03ee467fdbb97ed4", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE3", "field": "text", "en": "/chat, /chathelp - This help", "hash": "01a7b5830a554bbb", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE4", "field": "text", "en": "/join, /channel, /chan - Join a channel", "hash": "c657f4c022afe45b", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE5", "field": "text", "en": "/leave, /chatleave, /chatexit [channel] - Leave a channel (or all channels)", "hash": "6e82ba4522708705", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE6", "field": "text", "en": "/chatlist, /chatwho, /chatinfo [channel] - List channels, or channel members", "hash": "3a24c3cab2f5a89a", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE7", "field": "text", "en": "/password, /pass <channel> <password> - Change password", "hash": "924da9075969b0ad", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE8", "field": "text", "en": "/owner <channel> [player] - Display or change channel owner", "hash": "496df798c10b618b", "src": "db2@1.60.1.71427"}
+{"id": "CHAT_HELP_TEXT_LINE9", "field": "text", "en": "/mod, /moderator, /unmod, /unmoderator <channel> <player> - change a player's moderator status", "hash": "b0c291a59a3a213d", "src": "db2@1.60.1.71427"}
 {"id": "CHAT_IGNORED", "field": "text", "en": "%s is ignoring you.", "hash": "bd32e91be76a3123", "src": "db2@1.60.1.71427"}
 {"id": "CHAT_INSTANCE_CHAT_SEND", "field": "text", "en": "Instance: ", "hash": "09c7c2dc0d9e7f95", "src": "db2@1.60.1.71427"}
 {"id": "CHAT_INVALID_NAME_NOTICE", "field": "text", "en": "Invalid channel name", "hash": "175587e614586641", "src": "db2@1.60.1.71427"}
@@ -476,6 +491,7 @@
 {"id": "CLAIM_REWARD", "field": "text", "en": "Claim Reward", "hash": "5ad7f9a45e36e034", "src": "db2@1.60.1.71427"}
 {"id": "CLASS", "field": "text", "en": "Class", "hash": "a6a91660805a4ee0", "src": "db2@1.60.1.71427"}
 {"id": "CLASSIC_STYLE", "field": "text", "en": "Classic Style", "hash": "1859ea5c76413872", "src": "db2@1.60.1.71427"}
+{"id": "CLASSIC_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT", "field": "text", "en": "Classic Turn/Strafe Keys", "hash": "27785a27ac7f0554", "src": "db2@1.60.1.71427"}
 {"id": "CLASS_ROLE_NOT_RECOMMENDED", "field": "text", "en": "This role is not recommended for your current character's class.", "hash": "97ea2ca235e6fcb4", "src": "db2@1.60.1.71427"}
 {"id": "CLASS_TALENT_SEARCH_OPTION_HIDE_PASSIVES", "field": "text", "en": "Hide Passives", "hash": "2c73540dd668ea4c", "src": "db2@1.60.1.71427"}
 {"id": "CLASS_TALENT_SEARCH_OPTION_SHOW_RANKS", "field": "text", "en": "Show Ranks", "hash": "d0cbf8aaed67239c", "src": "db2@1.60.1.71427"}
@@ -625,6 +641,7 @@
 {"id": "COD", "field": "text", "en": "C.O.D.", "hash": "05b8aee5bee35d7a", "src": "db2@1.60.1.71427"}
 {"id": "COD_AMOUNT", "field": "text", "en": "Cash on Delivery Amount:", "hash": "586a817120f77949", "src": "db2@1.60.1.71427"}
 {"id": "COD_CONFIRMATION", "field": "text", "en": "Accepting this item will cost:", "hash": "74290b7e11bf64f8", "src": "db2@1.60.1.71427"}
+{"id": "COD_DISABLED", "field": "text", "en": "Cash on Delivery is currently disabled.", "hash": "2a991ac711dc16de", "src": "db2@1.60.1.71427"}
 {"id": "COD_INSUFFICIENT_MONEY", "field": "text", "en": "You do not have enough money to pay the C.O.D. charges.", "hash": "f6f44186b442e1ea", "src": "db2@1.60.1.71427"}
 {"id": "COINPICKUP_CANCEL", "field": "text", "en": "Cancel", "hash": "892958da199b72dc", "src": "db2@1.60.1.71427"}
 {"id": "COLDSWAP_TEXT_CONFIRM_GAMEPAD", "field": "text", "en": "Swap to Gamepad input mode?", "hash": "d384948376c80303", "src": "db2@1.60.1.71427"}
@@ -637,6 +654,11 @@
 {"id": "COLLECTION_UNOPENED_PLURAL", "field": "text", "en": "You have unopened items in your collection.", "hash": "45fbdd1ab47e87be", "src": "db2@1.60.1.71427"}
 {"id": "COLLECTION_UNOPENED_SINGULAR", "field": "text", "en": "You have an unopened item in your collection.", "hash": "22216a116c6c3a9f", "src": "db2@1.60.1.71427"}
 {"id": "COLOR", "field": "text", "en": "Color", "hash": "a712de87543c94c5", "src": "db2@1.60.1.71427"}
+{"id": "COLORBLIND_FILTER", "field": "text", "en": "Colorblind Filter", "hash": "48530f4190c8d4c0", "src": "db2@1.60.1.71427"}
+{"id": "COLORBLIND_OPTION_DEUTERANOPIA", "field": "text", "en": "2. Deuteranopia", "hash": "34e47aebdcdd89bf", "src": "db2@1.60.1.71427"}
+{"id": "COLORBLIND_OPTION_NONE", "field": "text", "en": "None", "hash": "0a90eed0ce5f6e60", "src": "db2@1.60.1.71427"}
+{"id": "COLORBLIND_OPTION_PROTANOPIA", "field": "text", "en": "1. Protanopia", "hash": "7b95c6b7290a7938", "src": "db2@1.60.1.71427"}
+{"id": "COLORBLIND_OPTION_TRITANOPIA", "field": "text", "en": "3. Tritanopia", "hash": "6a51edef5a9bb2f8", "src": "db2@1.60.1.71427"}
 {"id": "COLORIZE", "field": "text", "en": "Colorize:", "hash": "16010f4583ea21b2", "src": "db2@1.60.1.71427"}
 {"id": "COLORS", "field": "text", "en": "Colors", "hash": "7ea7e1315f434ee5", "src": "db2@1.60.1.71427"}
 {"id": "COLORS_ITEM_QUALITY", "field": "text", "en": "Item Quality", "hash": "f07850c08f30dc83", "src": "db2@1.60.1.71427"}
@@ -946,6 +968,7 @@
 {"id": "COMPAT_SETTING_CMDLIST_MULTITHREADING", "field": "text", "en": "Multithreaded Rendering", "hash": "6ade7f60ecf9e894", "src": "db2@1.60.1.71427"}
 {"id": "COMPAT_SETTING_DEVICE_MULTITHREADING", "field": "text", "en": "Async Resource Creation", "hash": "222acc7e01ad0b76", "src": "db2@1.60.1.71427"}
 {"id": "COMPAT_SETTING_OPTIONAL_GPU_FEATURES", "field": "text", "en": "Optional GPU Features", "hash": "7d0793158d718de4", "src": "db2@1.60.1.71427"}
+{"id": "COMPLAINT_ADDED", "field": "text", "en": "Complaint Registered.", "hash": "d39f1623420ae939", "src": "db2@1.60.1.71427"}
 {"id": "COMPLETE", "field": "text", "en": "Complete", "hash": "7018251d4dd88a91", "src": "db2@1.60.1.71427"}
 {"id": "COMPLETE_QUEST", "field": "text", "en": "Complete Quest", "hash": "1972de08a89437f5", "src": "db2@1.60.1.71427"}
 {"id": "COMPUTE_EFFECTS", "field": "text", "en": "Compute Effects", "hash": "c708934c96ccaeac", "src": "db2@1.60.1.71427"}
@@ -1274,6 +1297,10 @@
 {"id": "CURRENCY_GAINED_MULTIPLE", "field": "text", "en": "You receive currency: %sx%d", "hash": "b5a9dfac54505c71", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_GAINED_MULTIPLE_BONUS", "field": "text", "en": "You receive currency: %sx%d (Bonus Objective)", "hash": "adb5b7c1b7013716", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_GAINED_MULTIPLE_OVERFLOW", "field": "text", "en": "You receive currency: %sx%d (You've earned the maximum amount of %s)", "hash": "d98f6fdde919e0c5", "src": "db2@1.60.1.71427"}
+{"id": "CURRENCY_SEASON_TOTAL", "field": "text", "en": "Season Total Earned: %s%s", "hash": "46b8718ce2e89e8c", "src": "db2@1.60.1.71427"}
+{"id": "CURRENCY_SEASON_TOTAL_MAXIMUM", "field": "text", "en": "Season Maximum: %s%s/%s", "hash": "379c8c48ee8294e7", "src": "db2@1.60.1.71427"}
+{"id": "CURRENCY_TOTAL", "field": "text", "en": "Total: %s%s", "hash": "ef2817f09c0a4296", "src": "db2@1.60.1.71427"}
+{"id": "CURRENCY_TOTAL_CAP", "field": "text", "en": "Total Maximum: %s%s/%s", "hash": "c954cf9c9b670415", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_TRANSFER_AMOUNT_LABEL", "field": "text", "en": "Amount to Transfer", "hash": "fda2ef833d20ba79", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_TRANSFER_CANCEL_BUTTON_LABEL", "field": "text", "en": "Cancel", "hash": "892958da199b72dc", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_TRANSFER_CONFIRM_BUTTON_LABEL", "field": "text", "en": "Confirm", "hash": "f1cc941b8229c54e", "src": "db2@1.60.1.71427"}
@@ -1291,11 +1318,14 @@
 {"id": "CURRENCY_TRANSFER_NEW_BALANCE_PREVIEW", "field": "text", "en": "%s's New Balance", "hash": "509b40e40af19f3c", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_TRANSFER_SOURCE", "field": "text", "en": "From", "hash": "097f4b9e6f08b950", "src": "db2@1.60.1.71427"}
 {"id": "CURRENCY_TRANSFER_TOGGLE_BUTTON_LABEL", "field": "text", "en": "Transfer", "hash": "905b4ef56c1ac940", "src": "db2@1.60.1.71427"}
+{"id": "CURRENCY_WEEKLY_CAP", "field": "text", "en": "Weekly Maximum: %s%s/%s", "hash": "7bae0fd51e791a63", "src": "db2@1.60.1.71427"}
 {"id": "CURRENTLY_EQUIPPED", "field": "text", "en": "Currently Equipped", "hash": "e47810fd2e739a9f", "src": "db2@1.60.1.71427"}
 {"id": "CURRENT_BID", "field": "text", "en": "Current Bid", "hash": "e91962b92045c0e6", "src": "db2@1.60.1.71427"}
 {"id": "CURRENT_PET", "field": "text", "en": "Current Pet", "hash": "e91d0b3b57d8f600", "src": "db2@1.60.1.71427"}
 {"id": "CURRENT_QUESTS", "field": "text", "en": "Current Quests", "hash": "71e437d165372543", "src": "db2@1.60.1.71427"}
 {"id": "CURRENT_SETTINGS", "field": "text", "en": "These Settings", "hash": "b59774c9d934e595", "src": "db2@1.60.1.71427"}
+{"id": "CURRENT_SETTING_TEXT_CLASSIC_LABEL", "field": "text", "en": "|cnNORMAL_FONT_COLOR:Current setting:|r |cnHIGHLIGHT_FONT_COLOR:Classic|r", "hash": "d7c96154506e9aad", "src": "db2@1.60.1.71427"}
+{"id": "CURRENT_SETTING_TEXT_ENHANCED_LABEL", "field": "text", "en": "|cnNORMAL_FONT_COLOR:Current setting:|r |cnHIGHLIGHT_FONT_COLOR:Enhanced|r", "hash": "684f66225f5e5af3", "src": "db2@1.60.1.71427"}
 {"id": "CURSOR_SIZE", "field": "text", "en": "Cursor Size", "hash": "a1f6f28cd54f7d15", "src": "db2@1.60.1.71427"}
 {"id": "CURSOR_SIZE_DEFAULT", "field": "text", "en": "Default", "hash": "463e3d831da663af", "src": "db2@1.60.1.71427"}
 {"id": "CURSOR_SIZE_TOOLTIP", "field": "text", "en": "Adjusts the size of the cursor", "hash": "404f39864812c4e3", "src": "db2@1.60.1.71427"}
@@ -1346,6 +1376,18 @@
 {"id": "CriteriaText:121764", "field": "text", "en": "Thick Frostweave Bandage", "hash": "33febbc023a06d6f", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:121781", "field": "text", "en": "Total Killing Blows", "hash": "7afc2e54b0b61c67", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:121784", "field": "text", "en": "Weapon skills at maximum skill", "hash": "fb7342642dd4c9b1", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121785", "field": "text", "en": "Guns", "hash": "09a261d7085958c8", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121787", "field": "text", "en": "Two-Handed Axes", "hash": "f137139d29b02e29", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121789", "field": "text", "en": "Two-Handed Maces", "hash": "3ebe11d9b024a8c9", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121790", "field": "text", "en": "Fist Weapons", "hash": "dd615228307192c9", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121791", "field": "text", "en": "Bows", "hash": "08f550352d811cfd", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121792", "field": "text", "en": "Daggers", "hash": "6a846977c756763a", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121793", "field": "text", "en": "Wands", "hash": "04455edd0ace5a9d", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121794", "field": "text", "en": "Thrown", "hash": "b85ebec1016e7558", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121795", "field": "text", "en": "Crossbows", "hash": "99199da40079c34e", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121797", "field": "text", "en": "Polearms", "hash": "c2cab6137eb3c8fb", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121799", "field": "text", "en": "Two-Handed Swords", "hash": "842996e5268418cd", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:121800", "field": "text", "en": "Staves", "hash": "8d39a3b5dac32ccf", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:121801", "field": "text", "en": "Total kills that grant experience or honor", "hash": "77a5212bcafa68b9", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:121802", "field": "text", "en": "Kill an NPC that yields XP", "hash": "2ea02b1bf5132171", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:121803", "field": "text", "en": "Honorable Kills", "hash": "0b78aa59ca38af14", "src": "db2@1.60.1.71427"}
@@ -1379,12 +1421,14 @@
 {"id": "CriteriaText:122185", "field": "text", "en": "Daily quests", "hash": "5e8da698f16674e0", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122187", "field": "text", "en": "Demons", "hash": "cac55931890b72c0", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122188", "field": "text", "en": "Beasts", "hash": "d2222de354fa7c87", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:122189", "field": "text", "en": "Elemental", "hash": "22648ba454d81efc", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122190", "field": "text", "en": "Humanoid", "hash": "fa796906cd30de18", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122191", "field": "text", "en": "Mechanical", "hash": "9ba1209258c08413", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122192", "field": "text", "en": "Undead", "hash": "1b52682ca91260d1", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122193", "field": "text", "en": "Unspecified", "hash": "1ca7b602c3a70ae4", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122194", "field": "text", "en": "Totems", "hash": "3380b2c00cf3f564", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122195", "field": "text", "en": "Dragonkin", "hash": "c799ea1f7e22e87d", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:122196", "field": "text", "en": "Giant", "hash": "ec79044553cbd149", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122212", "field": "text", "en": "Warsong Gulch flags returned", "hash": "d88d9755929cf9a6", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122233", "field": "text", "en": "Largest heal cast", "hash": "2d692c9e7a0cc2ad", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:122235", "field": "text", "en": "Largest hit dealt", "hash": "73150f2bc618544d", "src": "db2@1.60.1.71427"}
@@ -1899,6 +1943,7 @@
 {"id": "CriteriaText:236490", "field": "text", "en": "Darkspear Islands flags captured", "hash": "ef4a51db68d741be", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:276", "field": "text", "en": "Chief Ukorz Sandscalp kills (Zul'Farrak)", "hash": "352d649489037e50", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:3820", "field": "text", "en": "Onyxia kills (Onyxia's Lair)", "hash": "8329a649352f634f", "src": "db2@1.60.1.71427"}
+{"id": "CriteriaText:648", "field": "text", "en": "Defeat Onyxia.", "hash": "d7a9bca58dee6e8c", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:6549", "field": "text", "en": "Lord Godfrey", "hash": "cb9fb48bc9859fe6", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:91546", "field": "text", "en": "Bazzalan kills (Ragefire Chasm)", "hash": "d18e3a6d167df08d", "src": "db2@1.60.1.71427"}
 {"id": "CriteriaText:91548", "field": "text", "en": "Mutanus the Devourer kills (Wailing Caverns)", "hash": "7282e9443a66b9a8", "src": "db2@1.60.1.71427"}

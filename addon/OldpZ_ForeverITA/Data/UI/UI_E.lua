@@ -98,6 +98,7 @@ WFJ.Data.add("ui", {
   ["ENERGY_COST"] = { "%s energia", 0x1fb2284b, "." },
   ["ENERGY_COST_PER_TIME"] = { "%s energia, più %s al s", 0xdaf19e8c, "." },
   ["ENERGY_COST_PER_TIME_NO_BASE"] = { "%s energia al s", 0x6f9e7c56, "." },
+  ["ENHANCED_TURN_STRAFE_KEYBINDINGS_BUTTON_TEXT"] = { "Tasti di rotazione/spostamento avanzati", 0xfdea9aa9, "." },
   ["ENTERING_COMBAT"] = { "Sei entrato in combattimento", 0x16c5cd25, "." },
   ["ENTER_CODE"] = { "Inserisci il codice:", 0x3df93bce, "." },
   ["ENTER_FILTER_NAME"] = { "Digita il nome del filtro:", 0xe7bd06f8, "." },
