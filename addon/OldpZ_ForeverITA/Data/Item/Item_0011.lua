@@ -115,7 +115,7 @@ WFJ.Data.add("item", {
   [11622] = { "Aggiunge in modo permanente $N1 mana a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", 0x1067fb25, "u" },
   [11625] = { "Ammalia per $D1 un ⟦Dark Iron Dwarf=Nano Ferroscuro⟧ preso di mira.", 0x0c9fa08a, "u" },
   [11635] = { "Acido corrosivo che infligge $N1 danni da natura ogni $D1 e riduce l'armatura del bersaglio di $N3 per $D2.", 0x32147da5, "u" },
-  [11642] = { "Aggiunge in modo permanente $N1 salute a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", 0x745605ae, "u" },
+  [11642] = { "Aggiunge in modo permanente $N1 salute a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", 0x33310f4d, "u" },
   [11643] = { "Aggiunge in modo permanente $N1 Armatura a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", 0x3c18a01e, "u" },
   [11644] = { "Aggiunge in modo permanente $N1 resistenza al fuoco a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", 0xe17aa7e3, "u" },
   [11645] = { "Aggiunge in modo permanente $N1 Forza a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", 0x760d4c70, "u" },

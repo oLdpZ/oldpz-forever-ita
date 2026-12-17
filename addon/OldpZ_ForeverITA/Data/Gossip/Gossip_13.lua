@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["13adfa09cfc6ae15"] = { "Ho quasi finito, {name}. Ancora qualche ritocco!", "." },
   ["13b04365966fb2e0"] = { "⟦Blackrock Depths=Sotterranei di Roccianera⟧", "." },
   ["13b137b6e80e423c"] = { "Domani inizieremo l'addestramento dei nostri draghi più promettenti, quindi non dimenticate i giocattoli da masticare.", "." },
+  ["13b14a5e031631e6"] = { "Visto che pratichi l'ingegneria goblin e sei in regola, posso rinnovarti una tessera di iscrizione scaduta per una quota di due monete d'oro. Una volta pagata la quota, ti verrà rilasciata una nuova tessera di iscrizione, che ti darà accesso agli schemi di ingegneria goblin presso gli istruttori adatti.\n\nLa tessera durerà due settimane di attività, al termine delle quali la quota di iscrizione andrà pagata di nuovo! Se vuoi accedere agli schemi, dovrai metterti in pari con le quote arretrate.", "." },
   ["13b24ae989bfe1e5"] = { "I tuoi occhi diventeranno dei graziosi ninnoli!", "." },
   ["13b2a12dedbb890d"] = { "<Benvenuto/Benvenuta> alla promozione estiva iCoke-WOW.\n\n<Caro/Cara> {name}, l'aureola della dea della fortuna risplende su di te. Obbedisci all'ordine del dio e riceverai un regalo speciale e misterioso. Ora il portale di Azeroth è aperto per te. Presto avrà inizio una grande avventura. Sei <pronto/pronta>?\n\nChe l'onore sia con te!", "." },
   ["13b479aab3b0a594"] = { "Ho quasi abbastanza rifornimenti per promuovere le truppe a unità campione.", "." },

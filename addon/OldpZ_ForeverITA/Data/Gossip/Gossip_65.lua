@@ -38,7 +38,6 @@ WFJ.Data.add("gossip", {
   ["65bff5afef8d1e53"] = { "Maraudon è uno dei luoghi più sacri di ⟦Desolace=Desolanda⟧. Il grande tempio-caverna è il luogo di sepoltura di Zaetar, uno dei due figli immortali del semidio Cenarius. La leggenda narra che da Zaetar e dalla principessa degli elementali della terra, Theradras, nacque la sciagurata razza dei centauri. Si dice che, appena comparsi, i barbari centauri si rivoltarono contro il padre e lo uccisero. Alcuni credono che Theradras, nel suo dolore, abbia imprigionato lo spirito di Zaetar nella caverna tortuosa, usandone le energie per qualche scopo maligno.", "." },
   ["65c226e15a309d55"] = { "Gri'lek, del Sangue di Ferro\n\nIl viandante. Che la sua forza e la sua sete di battaglia attraversino le ere.\n\nGri'lek ora dimora lontano da qui. Un giorno, forse, tornerà...", "." },
   ["65c7f43374bbce7d"] = { "Ed ecco {name} che esce dalla prima curva!", "." },
-  ["65ca593ad39c2b19"] = { "Davanti a te c'è un mobiletto estremamente robusto, chiuso saldamente da una serratura incorporata. Il frontale del mobiletto è profondamente graffiato e segnato. Si direbbe il risultato di numerosi e violenti tentativi falliti di svelare i segreti che il mobiletto nasconde alla vista.\n\nSe vuoi aprire questo mobiletto, dovrai trovare la chiave.", "." },
   ["65d0fc419e382601"] = { "Potenziamento a unità campione!", "." },
   ["65d6d5c1f91a11e7"] = { "Ma salve, {name}, cosa posso darti oggi?", "." },
   ["65d7094e82e3a089"] = { "Chi controlla la Stormpike Aid Station?", "." },

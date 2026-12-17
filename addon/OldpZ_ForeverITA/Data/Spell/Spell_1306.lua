@@ -60,7 +60,7 @@ WFJ.Data.add("spell", {
   [1306695] = { "Da consegnare al piano più basso di Dun Garok.", nil, 0xc37b032c, nil, "um" },
   [1306699] = { "Aumenta fino a $N1 le cure e fino a $N2 i danni prodotti da incantesimi ed effetti magici nelle zone montuose.", "In una zona montuosa, cure prodotte aumentate fino a $N1 e danni degli incantesimi aumentati fino a $N2.", 0x06635fa7, 0x36b14d05, "uu" },
   [1306700] = { "Apri una fiala e posala a terra in un punto elevato con una buona visuale.", nil, 0x841fffbc, nil, "um" },
-  [1306749] = { nil, "Black Value aumentato del $N1%.", nil, 0xab618fc3, "mu" },
+  [1306749] = { nil, "Indice di blocco aumentato del $N1%.", nil, 0x7814586a, "mu" },
   [1306759] = { "Riduce di $N1 i danni a distanza subiti.", "Danni a distanza subiti ridotti di $N1.", 0x2b81b3f6, 0x9d69fb2a, "uu" },
   [1306765] = { "Colpisce il tuo bersaglio a distanza con Storm Shot, infliggendo $N1 danni da natura.", nil, 0x1d21e374, nil, "um" },
   [1306786] = { "I lanci di Giudizio contro le bestie riducono di $D1 il tempo di recupero residuo di ⟦Holy Strike=Assalto Sacro⟧.", nil, 0xa0cbc087, nil, "um" },

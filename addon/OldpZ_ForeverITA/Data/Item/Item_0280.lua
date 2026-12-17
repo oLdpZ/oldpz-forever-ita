@@ -10,6 +10,8 @@ WFJ.Data.add("item", {
   [280080] = { "I tuoi attacchi hanno una probabilità di attivare Cera, che infligge $N1 danni da arcano, o Affievolimento, che conferisce $N2 Forza per $D1.", 0x92f3b255, "u" },
   [280081] = { "Riduce del $N1% la probabilità che gli effetti di paura ti colpiscano.", 0xd3bb670e, "u" },
   [280206] = { "Infligge $N1 danni da sacro al bersaglio. Infligge $N2 volte i danni ai Non Morti e ai demoni.", 0x6d51a01e, "u" },
+  [280207] = { "Divide in due il bersaglio, infliggendo $N1 danni da ombra in $D1. Infligge danni moltiplicati per $N3 se applicato mentre ti trovi davanti al bersaglio.", 0x157f7eb6, "u" },
+  [280209] = { "Aumenta del $N1% la probabilità di successo delle tue abilità ⟦Pick Pocket=Borseggio⟧ e Distrazione.", 0x5204f4a7, "u" },
   [280213] = { "Riduce del $N1% la probabilità che gli effetti di paura ti colpiscano.", 0xd3bb670e, "u" },
   [280310] = { "Permette di vedere molto lontano.", 0x4c99356d, "u" },
   [280311] = { "Permette di vedere molto lontano.", 0x4c99356d, "u" },

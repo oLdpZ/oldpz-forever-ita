@@ -56,6 +56,7 @@ WFJ.Data.add("item", {
   [278476] = { "Rigenera $N1 salute quando uccidi un dragoide che fornisce esperienza. Questo effetto non può verificarsi più di una volta ogni $N2 s.", 0x73c05b1b, "u" },
   [278477] = { "Aumenta ⟦Feral Combat=Combattimento Ferino⟧ di $N1.", 0x3029c093, "u" },
   [278480] = { "Aumenta di $N1 il tuo livello effettivo di furtività nelle zone di foresta e di prateria.", 0xfa463cc7, "u" },
+  [278501] = { "Aumenta del $N1% la probabilità di infliggere un colpo critico o di ottenere una cura critica contro i bersagli con meno del $N2% di salute.", 0xa3c35c01, "u" },
   [278503] = { "Aumenta il livello effettivo di furtività di $N1.", 0x01a7b84c, "u" },
   [278504] = { "Riduce del $N1% la probabilità che gli effetti di ammaliamento ti colpiscano.", 0x7e411fc2, "u" },
   [278506] = { "Quando subisci un attacco, infliggi $N1 danni da natura e $N2 danni da arcano all'attaccante.", 0x605e5266, "u" },

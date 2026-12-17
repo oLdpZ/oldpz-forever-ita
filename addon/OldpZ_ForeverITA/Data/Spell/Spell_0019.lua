@@ -28,7 +28,7 @@ WFJ.Data.add("spell", {
   [19185] = { nil, "Immobilizzato.", nil, 0x7d75228d, "mu" },
   [19194] = { "Fornisce all'incantatore $N1 attacchi aggiuntivi.", nil, 0x2dd42c6d, nil, "um" },
   [19196] = { "Carica un nemico, infliggendo $N1 danni al bersaglio e agli alleati vicini respingendoli indietro.", nil, 0xad69abce, nil, "um" },
-  [19199] = { "Rigenera $N1 salute e mana.", nil, 0xae297298, nil, "um" },
+  [19199] = { "Rigenera $N1 salute e $N2 mana.", nil, 0xb5420f04, nil, "um" },
   [19204] = { "Ti insegna a creare dei ⟦Devilsaur Gauntlets=Guanti Lunghi di Gigantosauro⟧.", nil, 0x2902107d, nil, "um" },
   [19213] = { "Apprendi come creare un ⟦Onyxia Scale Cloak=Mantello di Scaglie di Onyxia⟧.", nil, 0xbebd8227, nil, "um" },
   [19228] = { "Fornisce a ⟦Wing Clip=Laccio⟧ una probabilità del $N1% di immobilizzare il bersaglio per $D1.", nil, 0xabb7dcf7, nil, "um" },

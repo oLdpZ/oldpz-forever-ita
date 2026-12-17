@@ -115,7 +115,7 @@ WFJ.Data.add("spell", {
   [15346] = { "Circonda un alleato con un sigillo che dura $D1. Ogni volta che il bersaglio sigillato colpisce un nemico, il bersaglio sigillato ottiene salute.", "Salute ottenuta ogni volta che il nemico viene colpito.", 0x370a0cae, 0xa9d2c86c, "uu" },
   [15366] = { "Aumenta la probabilità di critico in mischia, a distanza e con gli incantesimi del $N1% e tutti gli attributi di $N2 per $D1.", "Aumenta del $N1% la probabilità di critico in mischia, a distanza e con gli incantesimi e di $N2 tutti gli attributi. Nessun effetto nelle istanze d'incursione.", 0xedf11cad, 0xb73e509b, "uu" },
   [15367] = { "+$N1 Armatura.", nil, 0x5e762e76, nil, "um" },
-  [15389] = { "Aggiunge in modo permanente $N1 salute a un oggetto per le gambe o per la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", nil, 0x745605ae, nil, "um" },
+  [15389] = { "Aggiunge in modo permanente $N1 salute a un oggetto per le gambe o la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", nil, 0x33310f4d, nil, "um" },
   [15391] = { "Aggiunge in modo permanente $N1 Armatura a un oggetto per le gambe o per la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", nil, 0x3c18a01e, nil, "um" },
   [15392] = { "Riduce il tempo di recupero di ⟦Psychic Scream=Urlo Psichico⟧ di $D1.", nil, 0xec6c81e4, nil, "um" },
   [15394] = { "Aggiunge in modo permanente $N1 resistenza al fuoco a un oggetto per le gambe o per la testa. Non si somma ad altri incantamenti nello stesso spazio d'equipaggiamento.", nil, 0xe17aa7e3, nil, "um" },

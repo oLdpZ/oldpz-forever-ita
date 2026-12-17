@@ -2,9 +2,9 @@
 local _, WFJ = ...
 WFJ.Data.add("spell", {
   [1260031] = { "Tenta di dissolvere la maledizione negromantica del ⟦Accursed Skull=Teschio Maledetto⟧.", nil, 0x9b828052, nil, "um" },
-  [1260189] = { "I tuoi incantesimi e attacchi hanno una probabilità del $N1% di sottrarre salute al bersaglio, fino al $N2% della tua salute massima.", nil, 0x9589e941, nil, "um" },
-  [1260198] = { "Sottrae al nemico bersaglio salute pari al $N1% della tua salute massima.", nil, 0x8d303b7b, nil, "um" },
-  [1260201] = { "I tuoi incantesimi e attacchi hanno una probabilità del $N1% di sottrarre salute al bersaglio, fino al $N2% della tua salute massima.", nil, 0x9589e941, nil, "um" },
+  [1260189] = { "I tuoi incantesimi e attacchi hanno una probabilità del $N1% di sottrarre salute al bersaglio, infliggendo danni fino al $N2% e rigenerando il $N3% della tua salute massima.", nil, 0x2957a9a7, nil, "um" },
+  [1260198] = { "Sottrae salute al nemico bersaglio, infliggendo danni pari al $N1% e rigenerando il $N2% della tua salute massima.", nil, 0x3305dbbf, nil, "um" },
+  [1260201] = { "I tuoi incantesimi e attacchi hanno una probabilità del $N1% di sottrarre salute al bersaglio, infliggendo danni fino al $N2% e rigenerando il $N3% della tua salute massima.", nil, 0x2957a9a7, nil, "um" },
   [1260270] = { "Rigenera il $N1% della tua salute massima in $D1. Qualsiasi movimento, azione o danno subito annulla l'effetto.", "Rigenera il $N1% della salute massima in $D1.", 0x5eacd496, 0x992721f4, "uu" },
   [1260424] = { "Infligge danni da fuoco a un nemico.", nil, 0x6c371710, nil, "um" },
   [1260464] = { "Brucia il bastoncino nel braciere di Outcast Hideaway.", nil, 0xc5877eb2, nil, "um" },

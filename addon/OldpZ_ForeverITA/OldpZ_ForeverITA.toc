@@ -56,6 +56,7 @@ Data\Quest\Quest_0096.lua
 Data\Quest\Quest_0097.lua
 Data\Quest\Quest_0098.lua
 Data\Quest\Quest_0099.lua
+Data\Quest\Quest_0100.lua
 Data\Item\Item_0000.lua
 Data\Item\Item_0001.lua
 Data\Item\Item_0002.lua
@@ -176,6 +177,7 @@ Data\Item\Item_0287.lua
 Data\Item\Item_0288.lua
 Data\Item\Item_0289.lua
 Data\Item\Item_0291.lua
+Data\Item\Item_0293.lua
 Data\Spell\Spell_0000.lua
 Data\Spell\Spell_0001.lua
 Data\Spell\Spell_0002.lua
@@ -457,6 +459,7 @@ Data\Spell\Spell_1329.lua
 Data\Spell\Spell_1330.lua
 Data\Spell\Spell_1331.lua
 Data\Spell\Spell_1334.lua
+Data\Spell\Spell_1336.lua
 Data\Objective\Objective_0380.lua
 Data\Objective\Objective_0381.lua
 Data\Objective\Objective_0382.lua
@@ -492,6 +495,7 @@ Data\Objective\Objective_0477.lua
 Data\Objective\Objective_0478.lua
 Data\Objective\Objective_0479.lua
 Data\Objective\Objective_0480.lua
+Data\Objective\Objective_0481.lua
 Data\Area\Area_0000.lua
 Data\Area\Area_0001.lua
 Data\Area\Area_0002.lua
@@ -502,6 +506,7 @@ Data\Area\Area_0006.lua
 Data\Area\Area_0007.lua
 Data\Area\Area_0008.lua
 Data\Area\Area_0009.lua
+Data\Area\Area_0086.lua
 Data\Area\Area_0087.lua
 Data\Area\Area_0092.lua
 Data\Area\Area_0093.lua

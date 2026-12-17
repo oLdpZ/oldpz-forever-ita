@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Italian
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-13 at commit `cc943ed5`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-17 at commit `a221b595`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -9,16 +9,16 @@
 
 | Surface | English lines | Ship Italian | Nothing to translate | Done | Not yet |
 |---|---|---|---|---|---|
-| Quest text | 23,843 | 23,640 | 203 | 100.0% | 0 |
+| Quest text | 23,882 | 23,679 | 203 | 100.0% | 0 |
 | NPC dialogue (gossip, speech) | 11,909 | 11,809 | 100 | 100.0% | 0 |
 | Book / letter pages | 1,265 | 1,209 | 56 | 100.0% | 0 |
-| Quest objective lines | 710 | 672 | 38 | 100.0% | 0 |
-| Exploration / event objectives | 225 | 223 | 2 | 100.0% | 0 |
-| Item descriptions | 10,674 | 10,660 | 13 | 100.0% | 1 |
-| Spell tooltips + auras | 26,047 | 25,964 | 26 | 99.8% | 57 |
-| Interface strings | 16,417 | 15,301 | 1,116 | 100.0% | 0 |
+| Quest objective lines | 712 | 674 | 38 | 100.0% | 0 |
+| Exploration / event objectives | 226 | 224 | 2 | 100.0% | 0 |
+| Item descriptions | 10,678 | 10,664 | 13 | 100.0% | 1 |
+| Spell tooltips + auras | 26,050 | 25,967 | 26 | 99.8% | 57 |
+| Interface strings | 16,419 | 15,303 | 1,116 | 100.0% | 0 |
 | NPC names | 13,173 | 10,320 | 2,853 | 100.0% | 0 |
-| **All** | **104,263** | | | **99.9%** | **58** |
+| **All** | **104,314** | | | **99.9%** | **58** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
 professions, internal strings): quest 139, ui 2.
@@ -100,18 +100,18 @@ never shows, or the key that already shows the same English.
 
 ## Served text inventory
 
-Every text column the client serves on 1.60.1.71346 (`pipeline/served_columns.txt`: its
+Every text column the client serves on 1.60.1.71427 (`pipeline/served_columns.txt`: its
 tables, hotfixes and server caches), with the disposition
 `pipeline/served_dispositions.txt` gives it.
 Lines are non-empty values; a server cache counts the records this install holds.
 
 | Disposition | Columns | Lines |
 |---|---|---|
-| Shipped through a surface above | 71 | 82,316 |
-| Names (stay English) | 55 | 72,117 |
-| Internal (never printed) | 98 | 448,011 |
+| Shipped through a surface above | 71 | 82,651 |
+| Names (stay English) | 55 | 73,848 |
+| Internal (never printed) | 98 | 453,870 |
 | No place in the Forever client | 30 | 1,912 |
-| Same text as another column | 6 | 12,057 |
+| Same text as another column | 6 | 12,078 |
 | Empty on this build | 3 | 0 |
 
 ### Every column
@@ -144,10 +144,10 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `battlepaycurrency.f1` | internal | 42 | price formats ($%s) |
 | `battlepaycurrency.f2` | internal | 42 | price formats |
 | `battlepaycurrency.f3` | no-display | 41 | blizzard_catalogshop.toc and blizzard_storeui.toc declare UseSecureEnvironment: 1 |
-| `broadcasttext.f0` | surface:ui:BroadcastText | 64 | Text_lang: the archive's rows (cinematic subtitles) |
+| `broadcasttext.f0` | surface:ui:BroadcastText | 97 | Text_lang: the archive's rows (cinematic subtitles) |
 | `cfg_categories.f0` | internal | 100 | realm list categories (glue screen) |
 | `cfg_datacenterlocality.f0` | internal | 9 | data center names |
-| `cfg_regions.f0` | internal | 247 | region codes |
+| `cfg_regions.f0` | internal | 248 | region codes |
 | `cfg_regions.f1` | internal | 16 | region names (DEV, Alpha) |
 | `characterserviceinfo.f0` | no-display | 9 | character services, glue screens (blizzard_glueparent characterservices*.lua); blizzard_classtrial is standard-only |
 | `characterserviceinfo.f1` | no-display | 9 | character services, glue screens |
@@ -196,7 +196,7 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `creature.f2` | names | 3 | a creature title (Lord of Terror) |
 | `creaturefamily.f0` | names | 27 | pet family names (docs/research/2026-09-26-client-table-text.md) |
 | `creaturetype.f0` | surface:ui:CreatureType | 13 | Name_lang |
-| `criteriatree.f0` | surface:ui:CriteriaText | 5,660 | Description_lang: achievement and Legacy criteria (the achievements' own trees) |
+| `criteriatree.f0` | surface:ui:CriteriaText | 5,661 | Description_lang: achievement and Legacy criteria (the achievements' own trees) |
 | `currencycategory.f0` | surface:ui:CurrencyCategory | 6 | Name_lang |
 | `currencytypes.f0` | names | 9 | Name_lang: currency names (Honor Points, Darkmoon Prize Ticket) |
 | `currencytypes.f1` | surface:ui:CurrencyDescription | 8 | Description_lang |
@@ -229,19 +229,19 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `hash-c842493a.*` | internal | 0 | a table only the 1.60.1.70862 hotfix cache names: 12 records, each one 4-byte integer or empty, no text (read from DBCache.bin) |
 | `holidaydescriptions.f0` | surface:ui:HolidayDescription | 17 | Description_lang |
 | `holidaynames.f0` | names | 16 | Name_lang: event names (Darkmoon Faire) |
-| `hotfixes.f0` | internal | 85,163 | Hotfixes.db2 (named by the listfile from 1.60.1.70862): the upper-case name of the table each hotfix record patches (SPAWNPATHNODE, NAMESPROFANITY, SPELL; 328 distinct over 61,505 rows), read in the archive; never shown |
+| `hotfixes.f0` | internal | 91,018 | Hotfixes.db2 (named by the listfile from 1.60.1.70862): the upper-case name of the table each hotfix record patches (SPAWNPATHNODE, NAMESPROFANITY, SPELL; 328 distinct over 61,505 rows), read in the archive; never shown |
 | `itembagfamily.f0` | no-display | 24 | Lua reads only the family number (C_Container.GetContainerNumFreeSlots); no reader prints the name |
 | `itemclass.f0` | no-display | 17 | the camelot auction data (blizzard_auctionhouseui/camelot/blizzard_auctiondata.lua) uses GlobalStrings categories; the class-only branch (shared/blizzard_auctiondata.lua:93-94) is never reached |
 | `itemlimitcategory.f0` | names | 32 | item names (Signet Ring of the Bronze Dragonflight) |
 | `itemnamedescription.f0` | surface:ui:ItemNameDescription | 92 | Description_lang |
 | `itempetfood.f0` | surface:ui:PetFood | 8 | Name_lang: pet diet words |
-| `itemsearchname.f0` | covered-by:itemsparse.f0 | 11,925 | item names again, for the search index; the names in itemsparse.f4 stay English and this table carries nothing else |
+| `itemsearchname.f0` | covered-by:itemsparse.f0 | 11,946 | item names again, for the search index; the names in itemsparse.f4 stay English and this table carries nothing else |
 | `itemset.f0` | names | 545 | item set names (The Gladiator) |
-| `itemsparse.f0` | surface:item.description | 4,921 | Description_lang |
+| `itemsparse.f0` | surface:item.description | 4,922 | Description_lang |
 | `itemsparse.f1` | empty | 0 | Display3_lang |
 | `itemsparse.f2` | empty | 0 | Display2_lang |
 | `itemsparse.f3` | empty | 0 | Display1_lang |
-| `itemsparse.f4` | names | 25,125 | Display_lang: item names |
+| `itemsparse.f4` | names | 25,151 | Display_lang: item names |
 | `itemsubclass.f0` | surface:ui:ItemSubClass | 100 | DisplayName_lang |
 | `itemsubclass.f1` | surface:ui:ItemSubClassName | 36 | VerboseName_lang |
 | `itemsubclassmask.f0` | surface:ui:ItemSubClassMask | 3 | Name_lang (Requires Melee Weapon) |
@@ -255,7 +255,7 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `locktype.f1` | surface:ui:LockTypeResource | 23 | ResourceName_lang: what the lock opens (Locked Items, Herbs) |
 | `locktype.f2` | surface:ui:LockTypeVerb | 19 | Verb_lang: the action verb (Pick, Gather) |
 | `locktype.f3` | internal | 3 | tokens (PickLock, GatherHerbs) |
-| `mailtemplate.f0` | surface:ui:MailBody | 112 | Body_lang: NPC mail bodies |
+| `mailtemplate.f0` | surface:ui:MailBody | 114 | Body_lang: NPC mail bodies |
 | `manifestinterfacedata.f0` | internal | 134,284 | interface file folders |
 | `manifestinterfacedata.f1` | internal | 134,284 | interface file names |
 | `map.f0` | internal | 75 | Directory: map folder tokens |
@@ -310,8 +310,8 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `soundproviderpreferences.f0` | internal | 41 | sound test names |
 | `spammessages.f0` | internal | 137 | spam filter patterns |
 | `spell.f0` | surface:ui:SpellSubtext | 4,784 | NameSubtext_lang: Racial Passive and the like; Rank N stays English |
-| `spell.f1` | surface:spell.description | 17,950 | Description_lang |
-| `spell.f2` | surface:spell.aura | 7,959 | AuraDescription_lang |
+| `spell.f1` | surface:spell.description | 17,952 | Description_lang |
+| `spell.f2` | surface:spell.aura | 7,960 | AuraDescription_lang |
 | `spellcategory.f0` | internal | 269 | developer category names (Direct Damage - Spell); no Forever display site (docs/research/2026-09-26-client-table-text.md) |
 | `spelldescriptionvariables.f0` | internal | 46 | formulas ($power=${...}) |
 | `spelldiminish.f0` | no-display | 12 | stored, never printed (blizzard_spelldiminishui/blizzard_spelldiminishuitemplates.lua:21-22; arena frames show icons) |
@@ -324,7 +324,7 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `spellkeyboundoverride.f0` | internal | 1 | a key token (JUMP) |
 | `spellmechanic.f0` | internal | 36 | lower-case mechanic names (charmed, dazed); no Forever display site (docs/research/2026-09-26-client-table-text.md) |
 | `spellmissilemotion.f0` | internal | 70 | missile motion names |
-| `spellname.f0` | names | 32,241 | Name_lang: spell names |
+| `spellname.f0` | names | 32,243 | Name_lang: spell names |
 | `spelloverridename.f0` | names | 4 | one spell name |
 | `spellrange.f0` | no-display | 61 | in game on 1.60.1.70170, Wrath (SpellRange 4 "Medium Range", 30 yards) shows SPELL_RANGE "30 yd range", already Japanese; melee spells use MELEE_RANGE |
 | `spellrange.f1` | no-display | 61 | the short range names (Medium); not printed, as spellrange.f0 |
@@ -370,14 +370,14 @@ Lines are non-empty values; a server cache counts the records this install holds
 | `virtualattachment.f0` | internal | 1 | a developer label |
 | `voiceoverpriority.f0` | internal | 19 | developer labels |
 | `wbaccesscontrollist.f0` | internal | 172 | URL patterns |
-| `wdb-creaturecache.*` | names | 544 | creature names and their titles (<Innkeeper>); UI/TooltipUnit.lua leaves line 1 and title lines as the client wrote them |
-| `wdb-gameobjectcache.*` | names | 475 | object names |
+| `wdb-creaturecache.*` | names | 1,467 | creature names and their titles (<Innkeeper>); UI/TooltipUnit.lua leaves line 1 and title lines as the client wrote them |
+| `wdb-gameobjectcache.*` | names | 1,255 | object names |
 | `wdb-npccache.*` | surface:gossip.text | 0 | NPC dialogue; gossip English comes from VMaNGOS and the in-game collector (docs/systems/collector.md) |
-| `wdb-pagetextcache.*` | surface:book.text | 8 | book and letter pages; English from VMaNGOS and the collector |
+| `wdb-pagetextcache.*` | surface:book.text | 10 | book and letter pages; English from VMaNGOS and the collector |
 | `wdb-petitioncache.*` | internal | 0 | player-written guild charter names and text, never game text |
-| `wdb-questcache.*` | surface:quest.* | 603 | quest text, objectives and area text, plus each conditional description and completion log line keyed like NPC dialogue; the whole server set is harvested by the quest scan |
+| `wdb-questcache.*` | surface:quest.* | 896 | quest text, objectives and area text, plus each conditional description and completion log line keyed like NPC dialogue; the whole server set is harvested by the quest scan |
 | `wmoareatable.f0` | names | 7,755 | area names inside buildings |
-| `worldstateexpression.f0` | internal | 4,024 | encoded expressions |
+| `worldstateexpression.f0` | internal | 4,027 | encoded expressions |
 | `zoneintromusictable.f0` | internal | 54 | music names |
 | `zonelight.f0` | internal | 23 | light names |
 | `zonemusic.f0` | internal | 164 | music names |

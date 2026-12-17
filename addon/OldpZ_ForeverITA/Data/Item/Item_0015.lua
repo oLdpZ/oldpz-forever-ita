@@ -36,7 +36,7 @@ WFJ.Data.add("item", {
   [15688] = { "Piantali nei fasci di luce brillanti.", 0x782aab33, "u" },
   [15696] = { "Un tomo vecchio e inutile.", 0x29a1d6f2, "u" },
   [15710] = { "Applicala vicino a una Pietra del Lunagufo per evocare il difensore della pietra, ⟦Lunaclaw=Lunagrinfia⟧.", 0xa6b3a0f3, "u" },
-  [15723] = { "Rigenera $N1 salute e mana.", 0xae297298, "u" },
+  [15723] = { "Rigenera $N1 salute e $N2 mana.", 0xb5420f04, "u" },
   [15724] = { "Ti insegna a creare dei ⟦Heavy Scorpid Bracers=Bracciali Pesanti di Scorpide⟧.", 0x19771e6f, "u" },
   [15725] = { "Ti insegna a creare dei ⟦Wicked Leather Gauntlets=Guanti Lunghi di Cuoio Perverso⟧.", 0x5021c76e, "u" },
   [15726] = { "Ti insegna a creare un ⟦Green Dragonscale Breastplate=Pettorale Corazzato di Scaglie di Drago Verde⟧.", 0x7b081497, "u" },

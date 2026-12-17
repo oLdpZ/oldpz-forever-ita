@@ -122,6 +122,12 @@ a layout we do not understand (a partial fit of 82% is where this derivation sta
 (exit 1). When a pinned layout wins on a new build, add a `Layout` for that build to `io/wdb.LAYOUTS` with
 its evidence; when none does, derive the difference the way this note did.
 
+**1.60.1.71427: a flag bit, not a new layout.** Every pinned layout read 892 of the 896 records; the four
+others (the Darkmoon deck turn-ins 7907, 7927, 7928, 7929) had `96` after the nine lengths instead of `32`.
+Read with `96` they consume exactly, and their title and objectives are the text build 70450 cached for the
+same quests under `32`. So bit 64 is a per-quest flag the server now sets, and the 71427 pin accepts it
+through `Layout.flag_bits = 64`: any other bit there is still refused, and the earlier pins still refuse 64.
+
 ## Related
 
 - [ADR-020: Quest cache harvest](../adr/020-quest-cache-harvest.md) (the per-build layout)

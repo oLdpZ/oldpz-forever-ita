@@ -408,7 +408,7 @@ WFJ.Data.add("spell", {
   [21951] = { "Rigenera $N1 mana. Ne rigenera $N2 volte tanto se attacchi un elementale della terra, un golem o un nemico forgiato dai titani.", nil, 0x018ad488, nil, "um" },
   [21952] = { "Avvelena il bersaglio, infliggendo $N1 danni da natura ogni $N2 s per $D2.", "$N1 danni da natura inflitti ogni $N2 s.", 0xc6bab046, 0xf6322bec, "uu" },
   [21954] = { "Rimuove $N1 effetti di veleno.", nil, 0xd13ded77, nil, "um" },
-  [21955] = { "Rigenera $N1 salute e mana in $D1.", "$N1 salute e mana rigenerati ogni $N2 s.", 0xf1a1ae01, 0xdea695e3, "uu" },
+  [21955] = { "Rigenera $N1 salute e mana in $D1.", "$N1 salute e mana rigenerati ogni $N2 s.", 0xf1a1ae01, 0xdea695e3, "ss" },
   [21956] = { "Assorbe $N1 danni fisici. Dura $D1.", "$N1 danni fisici assorbiti.", 0x34607a85, 0x50d68f50, "uu" },
   [21957] = { "Incastona tutte e cinque le gemme dei Khan nell'⟦Amulet of Spirits=Amuleto degli Spiriti⟧.", nil, 0x8632edd6, nil, "um" },
   [21958] = { "Riduce del $N1% la probabilità che gli effetti di stordimento e di paura ti colpiscano.", nil, 0x6d889a46, nil, "um" },

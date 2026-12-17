@@ -22,7 +22,7 @@ WFJ.Data.add("spell", {
   [1295678] = { "Evoca e congeda una galestrider crane cavalcabile.", { "Velocità a terra aumentata del $N1%. ", shape = { "1/0" } }, 0xe6774841, 0x2195529a, "uu" },
   [1295683] = { "Evoca e congeda una gru cavalcabile. È una cavalcatura molto veloce.", { "Velocità a terra aumentata del $N1%. ", shape = { "1/0" } }, 0x12792ccf, 0x2195529a, "uu" },
   [1295687] = { "Infligge $N1 danni da fuoco ripartiti tra i bersagli nemici entro $N2 m davanti all'incantatore. Aumenta del $N3% i danni subiti da Infernal Slash per tutti i bersagli colpiti.", "Danni subiti da Infernal Slash aumentati del $N1%.", 0xbb8aabec, 0xd81f65f7, "uu" },
-  [1295688] = { "Rigenera $N1 mana e salute.", nil, 0xd20116d1, nil, "um" },
+  [1295688] = { "Rigenera $N1 mana e $N2 salute.", nil, 0x5ff9a361, nil, "um" },
   [1295719] = { "Fa piovere fuoco infernale per $N1, infliggendo $N2 danni da fuoco ogni $D1 ai nemici nell'area.", "$N1 danni da fuoco ogni $D1.", 0x61816267, 0xd7c386b1, "uu" },
   [1295720] = { "Infonde magia in un bastone per $D1, aumentando fino a $N2 i danni inflitti da incantesimi ed effetti di fuoco.", nil, 0x046a7061, nil, "um" },
   [1295736] = { "Scaglia un macigno che infligge $N1 danni fisici.", nil, 0x3f9be705, nil, "um" },

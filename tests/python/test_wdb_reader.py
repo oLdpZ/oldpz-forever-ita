@@ -115,7 +115,7 @@ def test_an_unpinned_build_is_refused(tmp_path, real):
     """ADR-020: a build with no verified layout stops the import rather than guessing one."""
     path = tmp_path / "questcache.wdb"
     path.write_bytes(real[:4] + struct.pack("<I", 99999) + real[8:])
-    with pytest.raises(wdb.WdbError, match=r"build 99999 has no pinned payload layout \(pinned: 69722, 69913, 70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346\)"):
+    with pytest.raises(wdb.WdbError, match=r"build 99999 has no pinned payload layout \(pinned: 69722, 69913, 70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427\)"):
         wdb.read_quests(path)
     assert "wdb_layout" in str(pytest.raises(wdb.WdbError, wdb.read_quests, path).value)
     # the framing still reads, which is what a rescan list needs
@@ -160,13 +160,14 @@ def test_reads_the_forever_records():
     assert cache.layout.level_at == 8 and cache.layout.min_level_at == 16
 
 
-@pytest.mark.parametrize("build", [70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346])
+@pytest.mark.parametrize("build", [70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427])
 def test_the_later_forever_layouts_are_the_69913_offsets(tmp_path, build):
-    """Forever 1.60.1.70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309 and 71346 kept 69913's payload layout (dev/wdb_layout over each build's full scan).
+    """Forever 1.60.1.70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346 and 71427 kept 69913's payload layout (dev/wdb_layout over each build's full scan; 71427 adds
+    a per-record flag bit, test_a_flag_bit_after_the_lengths_is_read_only_where_pinned).
     Each pin is its own entry with its own evidence, and the 69913 fixture, restamped, reads the same quests."""
     from dataclasses import replace
 
-    assert replace(wdb.layout_for(build), build=69913, evidence="") == replace(wdb.layout_for(69913), evidence="")
+    assert replace(wdb.layout_for(build), build=69913, evidence="", flag_bits=0) == replace(wdb.layout_for(69913), evidence="")
     real = (FOREVER / "questcache.wdb").read_bytes()
     path = tmp_path / "questcache.wdb"
     path.write_bytes(real[:4] + struct.pack("<I", build) + real[8:])
@@ -174,6 +175,29 @@ def test_the_later_forever_layouts_are_the_69913_offsets(tmp_path, build):
     assert cache.build == build and cache.layout is not None and cache.layout.build == build
     assert _as_json(cache.quests) == _as_json(wdb.read_quests(FOREVER / "questcache.wdb").quests)
 
+
+
+def test_a_flag_bit_after_the_lengths_is_read_only_where_pinned(tmp_path):
+    """71427 sets bit 64 after the nine lengths on four records (the Darkmoon decks), with the same text 70450
+    read under 32: the build pins it as a flag. Any other bit stays refused there, and 71346 refuses 64."""
+    real = (FOREVER / "questcache.wdb").read_bytes()
+    recs = _records(real)
+    q, p = recs[0]
+    lay = wdb.layout_for(71427)
+    assert lay.flag_bits == 64 and lay.pad_bits == 32 and wdb.layout_for(71346).flag_bits == 0
+    plain = wdb.decode_payload(q, p, lay)
+    # the block follows the variable parts: find it from the end, where the nine strings are
+    bits_at = len(p) - sum(len(s.encode()) for s in (
+        plain.title, plain.objectives, plain.description, plain.area, plain.portrait_giver_text,
+        plain.portrait_giver_name, plain.portrait_turnin_text, plain.portrait_turnin_name, plain.completion_log,
+    )) - wdb.BITS_BYTES
+    last = bits_at + wdb.BITS_BYTES - 1
+    flagged = _patch(p, last, bytes([p[last] | 64]))
+    assert wdb.decode_payload(q, flagged, lay) == plain
+    with pytest.raises(ValueError, match="the bits after the string lengths are 96"):
+        wdb.decode_payload(q, flagged, wdb.layout_for(71346))
+    with pytest.raises(ValueError, match="the bits after the string lengths are 33"):
+        wdb.decode_payload(q, _patch(p, last, bytes([p[last] | 1])), lay)
 
 def test_the_two_layouts_do_not_read_each_other(tmp_path):
     """Each pinned layout reads its own build and none of the other's records, so a wrong pick is loud."""

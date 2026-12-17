@@ -31,7 +31,6 @@ WFJ.Data.add("gossip", {
   ["c49b6a1b06928f02"] = { "<Patetico/Patetica> <sciocco/sciocca>! Ora ti insegnerò il significato del dolore!", "." },
   ["c4b4329f9662464b"] = { "Certo che sì, mortale; qui sto abbandonando un bel po' di finzioni, e ti consiglio di fare lo stesso.\n\nSei qui chiaramente perché sai che ciò che possiedi, ottenuto con le tue azioni nel Tempio di Atal'Hakkar degli Atal'al, ti ha condotto da me per uno scopo. Questo scopo è dare pace al mio compagno... a mio fratello. È intrappolato in un incubo all'interno del Sogno stesso. Non può liberarsi da solo.", "." },
   ["c4b7ead0a4fe73e1"] = { "Ricevuto. Torno presto.", "." },
-  ["c4ba31d68779a733"] = { "La chiave presa dai resti mostruosi del contadino Dalson entra perfettamente nella serratura. Le ante del mobiletto si spalancano, rivelando diversi oggetti rimasti intatti che sembrano piuttosto preziosi.", "." },
   ["c4c134bf40860194"] = { "Il trasporto dell'Alto Ordine per Dalaran", "." },
   ["c4c6418934154f17"] = { "Allora, cosa ti porta alla Cappella della Luce?", "." },
   ["c4cbc677b7b3dcd2"] = { "Altrove c'è bisogno di me per ora, e questa è solo una pedina sulla scacchiera. Non deludermi, Aanders.", "." },

@@ -25,6 +25,7 @@ WFJ.Data.add("spell", {
   [1300438] = { "Infligge $N1 danni da arcano.", "Infligge $N1 danni da arcano.", 0x14797f2f, 0x14797f2f, "uu" },
   [1300493] = { "Immobilizzato.", "Immobilizzato.", 0x18deeb81, 0x18deeb81, "uu" },
   [1300496] = { "Immobilizzato.", "Immobilizzato.", 0x18deeb81, 0x18deeb81, "uu" },
+  [1300599] = { "Tenta di finire un nemico ferito, infliggendo danni normali più $N1. Esecuzione può essere usata solo sui nemici con il $N2% di salute o meno.", nil, 0xc98712f2, nil, "um" },
   [1300620] = { "Onore ottenuto aumentato del $N1%.", "|cFF00AA99Evento bonus: Onore|r\n\nOnore ottenuto aumentato del $N1%.", 0x9b9bce7b, 0x6c62c9e9, "uu" },
   [1300621] = { "Onore ottenuto aumentato del $N1%.", "|cFF00AA99Evento bonus: Onore|r\n\nOnore ottenuto aumentato del $N1%.", 0x9b9bce7b, 0x6c62c9e9, "uu" },
   [1300663] = { "Riduce i danni da caduta.", nil, 0x879f36dd, nil, "um" },

@@ -155,7 +155,7 @@ WFJ.Data.add("item", {
   [274926] = { "Aumenta la velocità degli attacchi a distanza del $N1%.", 0x3009bf39, "u" },
   [274930] = { "Ti insegna a evocare questa cavalcatura.", 0x720161a4, "u" },
   [274933] = { "Ti insegna a evocare questa cavalcatura.", 0x720161a4, "u" },
-  [274935] = { "Rigenera $N1 mana e salute.", 0xd20116d1, "u" },
+  [274935] = { "Rigenera $N1 mana e $N2 salute.", 0x5ff9a361, "u" },
   [274947] = { "Infonde magia in un bastone per $D1, aumentando fino a $N2 i danni inflitti da incantesimi ed effetti di fuoco.", 0x046a7061, "u" },
   [274952] = { "Scaglia un macigno, infliggendo $N1 danni fisici.", 0x3f9be705, "u" },
   [274956] = { "Ti insegna a evocare questo compagno.", 0x42caee1b, "u" },

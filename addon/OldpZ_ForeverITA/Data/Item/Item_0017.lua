@@ -149,7 +149,7 @@ WFJ.Data.add("item", {
   [17739] = { "Riduce del $N1% la probabilità che gli effetti di ammaliamento ti colpiscano.", 0x7e411fc2, "u" },
   [17743] = { "Rigenera $N1 mana ogni $D1.\nRigenera $N3 salute ogni $D2.", 0xc66695fb, "u" },
   [17744] = { "Riduce del $N1% la durata di tutti gli effetti di veleno applicati su di te.\nRimuove $N2 effetti di veleno.", 0xf6307925, "u" },
-  [17747] = { "Rigenera $N1 salute e mana in $D1.", 0xf1a1ae01, "u" },
+  [17747] = { "Rigenera $N1 salute e $N2 mana in $D1.", 0x3b68b1c8, "u" },
   [17752] = { "Lancia un dardo d'ombra contro il nemico, infliggendo $N1 danni da ombra.", 0xeeaaaf00, "u" },
   [17753] = { "Colpisce il bersaglio con ⟦Keeper's Sting=Morso del Protettore⟧, infliggendo $N1 danni da natura.", 0xcdc6f13e, "u" },
   [17754] = { "Aumenta del $N1% la probabilità di colpire con le armi a distanza.", 0x24c1db5c, "u" },

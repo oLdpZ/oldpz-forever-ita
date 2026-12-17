@@ -14,7 +14,8 @@ cache exactly, so it can be pinned).
 
 Every layout has the same shape. A fixed part holds the counts; then, in order: a list of `pre_list` 12-byte
 entries, the objectives, a list of `post_list` 4-byte entries, the conditional-text arrays, a 12-byte block
-holding the byte lengths of nine strings (MSB first, 9·12·12·9·10·8·10·8·11 bits, then `pad_bits`), and the
+holding the byte lengths of nine strings (MSB first, 9·12·12·9·10·8·10·8·11 bits, then `pad_bits`, plus any
+of a layout's `flag_bits` a record sets), and the
 nine strings back to back with no NUL: title, objectives (log description), description, area description,
 portrait giver text / name, portrait turn-in text / name, completion log. An objective is 43 bytes plus four
 per entry of its own inner list, then its description's length byte, a flag byte whose low 7 bits are zero,
@@ -79,6 +80,9 @@ class Layout:
     bits_at: int | None
     pad_bits: int
     zero_u32_at: tuple[int, ...] = ()
+    # bits after the nine lengths that a record may set on top of `pad_bits`: a per-quest flag, not a layout
+    # change (1.60.1.71427 sets 64 on the four Darkmoon deck turn-ins 7907, 7927–7929, which 70450 read as 32)
+    flag_bits: int = 0
     pre_list_count_at: int | None = None
     post_list_count_at: int | None = None
     conditional_counts_at: tuple[int, ...] = ()
@@ -154,6 +158,12 @@ LAYOUTS = (
     replace(_FOREVER_69913, build=71139, evidence="Forever 1.60.1.71139, 401 of 401 records"),
     replace(_FOREVER_69913, build=71309, evidence="Forever 1.60.1.71309, 426 of 426 records"),
     replace(_FOREVER_69913, build=71346, evidence="Forever 1.60.1.71346, 603 of 603 records"),
+    # 71427: the same offsets; four records set bit 64 after the lengths (see `Layout.flag_bits`), every
+    # payload still consumed exactly and their text the one 70450 held
+    replace(
+        _FOREVER_69913, build=71427, flag_bits=64,
+        evidence="Forever 1.60.1.71427, 896 of 896 records (4 with flag bit 64)",
+    ),
 )
 
 
@@ -198,7 +208,7 @@ def _i32(buf: bytes, at: int | None) -> int | None:
     return None if at is None else struct.unpack_from("<i", buf, at)[0]
 
 
-def _string_lengths(block: bytes, pad_bits: int) -> list[int]:
+def _string_lengths(block: bytes, pad_bits: int, flag_bits: int = 0) -> list[int]:
     bits = int.from_bytes(block, "big")
     total = BITS_BYTES * 8
     out, used = [], 0
@@ -206,7 +216,7 @@ def _string_lengths(block: bytes, pad_bits: int) -> list[int]:
         used += width
         out.append((bits >> (total - used)) & ((1 << width) - 1))
     tail = bits & ((1 << (total - used)) - 1)
-    if tail != pad_bits:
+    if tail & ~flag_bits != pad_bits:
         raise ValueError(f"the bits after the string lengths are {tail}, this build's are {pad_bits}")
     return out
 
@@ -300,7 +310,7 @@ def decode_payload(qid: int, payload: bytes, lay: Layout) -> WdbQuest:
     bits_at = off if lay.bits_at is None else lay.bits_at
     if bits_at + BITS_BYTES > len(payload):
         raise ValueError(f"the string-length block at {bits_at} runs past the payload")
-    lengths = _string_lengths(payload[bits_at : bits_at + BITS_BYTES], lay.pad_bits)
+    lengths = _string_lengths(payload[bits_at : bits_at + BITS_BYTES], lay.pad_bits, lay.flag_bits)
     at = off + BITS_BYTES if lay.bits_at is None else off
     if at + sum(lengths) != len(payload):
         raise ValueError(f"strings end at {at + sum(lengths)}, payload has {len(payload)} bytes")

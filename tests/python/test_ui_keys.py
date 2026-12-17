@@ -136,6 +136,7 @@ DRAFT_SOURCES = {"draft-ui",
                  "draft-u22-sg14",  # a female character's reputation standings (UIStrings.OWN, Index:standing)
                  "draft-u23-sg15",  # Forever-only gamepad tooltips, pet loyalty, the healthstone criteria
                  "draft-u24-sg15",  # the last 30 keys with no Italian: cooking criteria, ping labels, two customization names
+                 "draft-u25-sg15",  # build 71427: two new mail bodies and the reworded health tooltips
                  "draft-ui-left", "draft-ui-left-tooltip",  # lines a Forever client file shows, links and set bonuses
                  # the last interface lines, the tooltip owner / socket / trade lines and the unit lines the
                  # tooltip line kinds surfaced

@@ -16,7 +16,7 @@ WFJ.Data.add("spell", {
   [1334651] = { "Infligge $N1 danni da gelo ai nemici vicini.", nil, 0xda96ca74, nil, "um" },
   [1334652] = { "Invoca la magia sacra per curare i membri del gruppo vicini.", nil, 0x8cfd0247, nil, "um" },
   [1334681] = { nil, "Fissato su un bersaglio.", nil, 0x62b071f2, "mu" },
-  [1334683] = { "Infligge $N1 danni da gelo ogni $D1.", "Infligge $N1 danni da gelo ogni $D1 ai nemici entro $N3 m.", 0x5bdd6f5e, 0xe58189f4, "uu" },
+  [1334683] = { "Infligge $N1 danni da gelo ogni $D1.", "Infligge $N1 danni da gelo ogni $D1 ai nemici entro $N3 m.", 0x5bdd6f5e, 0x5614b952, "uu" },
   [1334689] = { "Infligge $N1 danni a un nemico ogni $D1 per $D2.", "$N1 danni inflitti ogni $D1.", 0x02f9cbe1, 0x2613e2e6, "uu" },
   [1334709] = { nil, "$N1 danni da fuoco ogni $N2 s.", nil, 0xa1772ba6, "mu" },
   [1334724] = { nil, "$N1 danni da fuoco ogni $N2 s.", nil, 0xa1772ba6, "mu" },
