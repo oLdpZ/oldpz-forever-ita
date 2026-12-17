@@ -13,6 +13,8 @@ WFJ.Data.add("gossip", {
   ["d2574ec4af2b5fed"] = { "Non credo proprio. Rimblat ha già dimostrato che nuova vita può nascere dalla terra squarciata. Ora dobbiamo trovare un modo per riprodurre e, soprattutto, sostenere la crescita.\n\nMentre sono qui, offro anche i miei servigi agli avventurieri diretti a Naxxramas.", "." },
   ["d25956791d611e49"] = { "Non arriverai al limitare della foresta, Fordring.", "." },
   ["d26016cc2f49e885"] = { "*Unità Threshwackonator First Mate pronta a seguirti*", "." },
+  ["d266706896fd96e9"] = { "Non ci interessa, umano. Risparmia il fiato.", "." },
+  ["d26c69461e4e49e4"] = { "C'è posto nella tenda, compagno di branda?", "." },
   ["d26cc3cdf9c73e08"] = { "<Tarsis è gravemente ferito.>", "." },
   ["d2709c9d6140f243"] = { "Lassù vive ⟦Charlga Razorflank=Charlga Fiancospino⟧. Maledetta vecchia megera.", "." },
   ["d27f3e1632e5165b"] = { "MORITE, MORTALI!", "." },

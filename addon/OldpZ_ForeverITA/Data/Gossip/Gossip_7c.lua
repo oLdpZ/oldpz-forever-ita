@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["7c79582296214901"] = { "Un'interessante piega degli eventi.", "." },
   ["7c8302dd13f153a1"] = { "$964w, giovane {class}.", "." },
   ["7c85f12cf9a46be5"] = { "Ahimè, {class}, non sei <considerato/considerata> <osannato/osannata> presso Darnassus e gli elfi della notte di Teldrassil. Solo quando ci darai prova di te con le azioni, e non con semplici parole, metterò a tua disposizione la mia selezione di cavalcature.", "." },
+  ["7c9378c63c02bb28"] = { "Teletrasportami fuori di qui.", "." },
   ["7c961f7154360fb2"] = { "L'⟦Horde=Orda⟧ ha conquistato le stalle!", "." },
   ["7ca1d6a8ed27330a"] = { "Non penserai davvero di farla franca con questa incursione. Verranno a prendermi, e pagherai per la tua insolenza.", "." },
   ["7cac39bbffb8128e"] = { "È... come deve essere.", "." },

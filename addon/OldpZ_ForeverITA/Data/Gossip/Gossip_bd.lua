@@ -11,6 +11,7 @@ WFJ.Data.add("gossip", {
   ["bd2cfa8479bf8a8c"] = { "Voglio comprare un'altra bomba puzzolente!", "." },
   ["bd2e13f7403af080"] = { "Cerchi qualcuno che si prende cura degli animali? Allora dovresti cercare Seriadne fuori dalla locanda di Dolanaar. È lei che cerchi.", "." },
   ["bd3b0a832ae4f653"] = { "È tutto raccolto, {class}. Tutto viene trasportato a ⟦Silithus=Silitus⟧ per i preparativi finali e dovrebbe arrivare entro un giorno. Tutte le nostre forze unite attendono l'<eroe/eroina> che completerà la riunificazione dello Scettro delle Sabbie Mutevoli, suonerà il gong e darà inizio alla Guerra di ⟦Ahn'Qiraj=Ahn'qiraj⟧.", "." },
+  ["bd3c22c3f8d84728"] = { "Ah, cerchi forse di cambiare i tuoi segni, o di prepararti per una caccia? Non c'è posto migliore.\n\nTroverai il barbiere sulla Terrazza dei Mercanti, vicino alla casa d'aste.", "." },
   ["bd46e33987a797bd"] = { "Non posso addestrarti. Devi parlare con l'istruttore della tua classe.", "." },
   ["bd4a8c1d1c0c2956"] = { "%s fa un respiro profondo", "." },
   ["bd56adb0f660095d"] = { "La mia vita non conta nulla! Il nostro sacro compito è tutto!", "." },

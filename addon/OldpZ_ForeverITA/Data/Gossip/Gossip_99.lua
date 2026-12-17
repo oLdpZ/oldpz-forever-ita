@@ -42,6 +42,7 @@ WFJ.Data.add("gossip", {
   ["99f1ca606b16235d"] = { "Ora porti la fiamma eterna. Presto, portala al Braciere della Fiamma Eterna a Valanaar e completa il rituale.", "." },
   ["99f98345d038c141"] = { "Barnil, mi sa che ho perso il Capitolo II.", "." },
   ["99f989ecd03a5fae"] = { "Barnil, mi sa che ho perso il Capitolo IV.", "." },
+  ["99f9ae7ed3398090"] = { "Dove hai preso tutta questa roba?", "." },
   ["99faba03f89906d9"] = { "Devi essere proprio alle strette per vagare in queste ⟦Badlands=Maleterre⟧, {class}. Alle strette come me.\n\nO forse sei qui perché ti manca qualche rotella. Come a me.", "." },
   ["99fd246e7872d1c3"] = { "Sai che sono il comandante supremo della ⟦Might of Kalimdor=Forza di Kalimdor⟧.", "." },
   ["99fffef74a9650b8"] = { "Lo riporterai in questo mondo, campione.", "." },

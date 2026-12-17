@@ -17,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["e361f26e724ee82d"] = { "Noi ha casa d'aste in anello centrale.", "." },
   ["e36d0c502d80c677"] = { "Grazie di cuore!", "." },
   ["e36d21b29336d08d"] = { "Adoro l'odore di ⟦Ironforge=Forgiardente⟧ al mattino! Eh? E tu di che cosa avresti bisogno, {class}?", "." },
+  ["e37062634bc7e6a6"] = { "Salute, <viaggiatore/viaggiatrice>. La strada per il ⟦Mount Hyjal=Monte Hyjal⟧ è lunga e pericolosa. Puoi riposare al riparo di questa grotta, se vuoi. Accolgo come un amico chiunque venga in pace.", "." },
   ["e37228ddfe3918ac"] = { "Bene, diamo un'occhiata a quest'aggeggio...", "." },
   ["e372a5032ea22add"] = { "Ah, credo che ⟦Gimble Thistlefuzz=Gimble Frizzacardo⟧ sia quello che ti serve, se vuoi imparare la professione di Incantamento. Troverai Gimble nella sua bottega, Thistlefuzz Arcanery, proprio accanto al maestro dei grifoni della ⟦Great Forge=Grande Forgia⟧.", "." },
   ["e3745974a749abc0"] = { "Grazie a te, ora possiamo svelare i segreti dei cristalli e dei misteriosi piloni, {name}. Se ti servono altre informazioni, torna pure a trovarmi in qualsiasi momento!", "." },

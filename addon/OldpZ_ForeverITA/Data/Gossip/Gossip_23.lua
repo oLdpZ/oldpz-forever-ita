@@ -44,6 +44,7 @@ WFJ.Data.add("gossip", {
   ["23b2cb7f9bfab022"] = { "Ho notato un fuoco su quell'isola laggiù. E anche un umano. Andiamo a dare un'occhiata, {name}.", "." },
   ["23ba75454407d2bb"] = { "Che fortuna, sono ancora in vita!", "." },
   ["23bc2cde1276cd2d"] = { "Il tuo messaggio ci è arrivato, comandante, ma il nostro intervento qui non è affatto autorizzato dal gran crociato.", "." },
+  ["23beef7d072ed944"] = { "Io manca clan. Io va ora.", "." },
   ["23c5d74f4791cf02"] = { "Salute, <avventuriero/avventuriera>. Sono Rin'wosho, mercante di Zuldazar. Vengo dai ⟦South Seas=Mari del Sud⟧ e porto molte merci e oggetti esotici dalla mia patria.\n\nForse, se dimostrerai il tuo valore alla mia tribù, farò baratti con te. E se hai degli Emblemi dell'Onore della mia tribù, forse baratteremo ancora di più.", "." },
   ["23c954791197d66d"] = { "Parlami del cannone.", "." },
   ["23cb3bed02e59707"] = { "Ah! È davvero divertente. Mi chiedo, piccoli elfi... per quanto pensate di poter resistere? Gli eserciti di Al'Akir sono infiniti, in questo luogo!", "." },

@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Italian
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-17 at commit `c645d51c`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-17 at commit `972a6fcd`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -9,19 +9,19 @@
 
 | Surface | English lines | Ship Italian | Nothing to translate | Done | Not yet |
 |---|---|---|---|---|---|
-| Quest text | 23,882 | 23,679 | 203 | 100.0% | 0 |
-| NPC dialogue (gossip, speech) | 11,909 | 11,809 | 100 | 100.0% | 0 |
+| Quest text | 24,465 | 24,257 | 208 | 100.0% | 0 |
+| NPC dialogue (gossip, speech) | 12,261 | 12,152 | 104 | 100.0% | 5 |
 | Book / letter pages | 1,265 | 1,209 | 56 | 100.0% | 0 |
-| Quest objective lines | 712 | 674 | 38 | 100.0% | 0 |
+| Quest objective lines | 721 | 683 | 38 | 100.0% | 0 |
 | Exploration / event objectives | 226 | 224 | 2 | 100.0% | 0 |
 | Item descriptions | 10,678 | 10,664 | 13 | 100.0% | 1 |
 | Spell tooltips + auras | 26,050 | 25,967 | 26 | 99.8% | 57 |
 | Interface strings | 16,585 | 15,466 | 1,116 | 100.0% | 3 |
 | NPC names | 13,173 | 10,320 | 2,853 | 100.0% | 0 |
-| **All** | **104,480** | | | **99.9%** | **61** |
+| **All** | **105,424** | | | **99.9%** | **66** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
-professions, internal strings): quest 139, ui 2.
+professions, internal strings): quest 138, ui 2.
 
 ### Nothing to translate (counted as done)
 
@@ -29,10 +29,10 @@ professions, internal strings): quest 139, ui 2.
 |---|---|---|
 | Quest objective lines | name only (`pipeline/objective_names.txt`) | 38 |
 | Exploration / event objectives | name only (`pipeline/area_names.txt`) | 2 |
-| Quest text | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 101 |
+| Quest text | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 106 |
 | Quest text | placeholder quest (never shown) | 93 |
 | Quest text | a bare label: a name or a one-word placeholder (ships as the English) | 9 |
-| NPC dialogue (gossip, speech) | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 100 |
+| NPC dialogue (gossip, speech) | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 104 |
 | Book / letter pages | Missing Text / picture-only page | 26 |
 | Book / letter pages | kept English by a drafter's decision (`pipeline/keep_english.tsv`: a proper name the Italian client writes the same, a developer or test NPC, a line with nothing to translate) | 26 |
 | Book / letter pages | a bare label: names and numbers only (ships as the English) | 2 |
@@ -48,6 +48,7 @@ professions, internal strings): quest 139, ui 2.
 
 | Surface | Why | Lines |
 |---|---|---|
+| NPC dialogue (gossip, speech) | no Italian yet | 5 |
 | Item descriptions | no Italian yet: the template has too many optional parts for one translation | 1 |
 | Spell tooltips + auras | no Italian yet: the template includes a spell the Forever tables do not hold | 37 |
 | Spell tooltips + auras | no Italian yet: the template has too many optional parts for one translation | 8 |

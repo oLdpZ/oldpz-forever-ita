@@ -43,11 +43,13 @@ WFJ.Data.add("gossip", {
   ["65d7094e82e3a089"] = { "Chi controlla la Stormpike Aid Station?", "." },
   ["65d8b0a519fdc9a4"] = { "Per imparare a conciare il cuoio e lavorare le pelli, vai a Orgrimmar, a nord. Uno degli Orgrimmar Grunt saprà indicarti la strada per l'istruttore di Conciatura.", "." },
   ["65e5099c3720c671"] = { "Certo che no, <caro/cara> <ragazzo/ragazza>. Voi tipi da «avventurieri» siete spesso vittime delle circostanze, in balia dei drammi politici che tendono a consumarsi tra il popolo e la corona.\n\nIl mio consiglio, quindi, è di cercare qualcos'altro, più precisamente: una nuova carriera.\n\nQuesto mondo ha già abbastanza eroi.", "." },
+  ["65e54f4bc1b3b4ad"] = { "Mettiti un po' di pane nella pancia.", "." },
   ["65e9eccafd53802a"] = { "Prendi quella testa e di sicuro farà prendere uno spavento a Daryl. Non che non se lo meriti, quel maledetto bastardo arrogante. Ma ah! Non vedo l'ora di vedere la sua faccia quando gliela mostrerai.", "." },
   ["65ebe1dcc258ce8b"] = { "Desidero questa ⟦Eternal Quintessence=Quintessenza Eterna⟧, duca Idraxis", "." },
   ["65eea82a01ff00ad"] = { "Muori, non credente!", "." },
   ["65f1b69b261e6f07"] = { "Come va la classifica dei regali? Chi è il più popolare?", "." },
   ["65f1d19a994958b3"] = { "Se sei qui per combattere, bene! Vedrai che i Magram sono i più forti!", "." },
+  ["65f21ca913b159d2"] = { "Ci vuole una cavalcatura ben addestrata per affrontare le raffiche del Monte Hyjal.", "." },
   ["65f7310425381421"] = { "La Frostwolf Relief Hut è sotto attacco! Se nessuno interviene, l'⟦Alliance=Alleanza⟧ la conquisterà!", "." },
   ["65fb9e12815e2353"] = { "Guardate il sangue che penetra nella neve, figli miei. L'elementale sarà legato a noi!", "." },
 })

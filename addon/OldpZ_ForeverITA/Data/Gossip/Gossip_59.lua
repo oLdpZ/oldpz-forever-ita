@@ -26,6 +26,7 @@ WFJ.Data.add("gossip", {
   ["594dee2b726b9d12"] = { "Per amore di tutto ciò che è santo e caro, dimmi che sei qui per liberarci da questa terra maledetta. Anche se lavoro per la Marshal Expeditions, ti darei i denti d'oro che ho in bocca pur di infilarmi nel tuo zaino e andarmene da qui.", "." },
   ["595352a77b064e3d"] = { "Guarda chi si vede. Cosa ti porto, {name}?", "." },
   ["59613702719d34e1"] = { "Una volta imparato a cavalcare un calcaventi, potrai intraprendere viaggi con la tua cavalcatura in tutto il mondo.\n\nÈ certamente più veloce che correre ovunque. Anche se non ti fermerò, se è quello che preferisci.", "." },
+  ["596822230767cbae"] = { "Attiva il pannello.", "." },
   ["596a1dd1b8319a67"] = { "{name} reclama la segheria! Se nessuno interviene, l'⟦Alliance=Alleanza⟧ la controllerà tra 1 minuto!", "." },
   ["596bb1a26dea2225"] = { "%s ringhia in segno d'intesa, poi si raddrizza e si allontana nella foresta.", "." },
   ["597a1671045ed8ca"] = { "%s annusa l'aria...", "." },

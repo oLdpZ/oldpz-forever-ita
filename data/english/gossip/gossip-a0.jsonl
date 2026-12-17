@@ -13,6 +13,7 @@
 {"id": "a04184dd5d7b3ebb", "field": "text", "en": "Hmm... well you seem capable enough. If you truly desire to learn, then nothing will stand in your way! I will guide you through your first steps on what I hope will be a long and fulfilling path.", "hash": "a04184dd5d7b3ebb", "src": "vmangos@13b49dc"}
 {"id": "a04353e9f5f8e0d0", "field": "text", "en": "GOSSIP_OPTION_ARMORER", "hash": "a04353e9f5f8e0d0", "src": "vmangos@13b49dc"}
 {"id": "a044fb85be44cb8e", "field": "text", "en": "Here's my list, Keldric. The usual stuff.", "hash": "a044fb85be44cb8e", "src": "vmangos@13b49dc"}
+{"id": "a04b96d3e37cc576", "field": "text", "en": "His breath alone is enough to put an end to his enemies...", "hash": "a04b96d3e37cc576", "src": "collector@1.60.1.71139"}
 {"id": "a04ece07b5a68841", "field": "text", "en": "Where Troggs and Leper Gnomes roam stands our home - Gnomeregan.$B$BOur families lost, our homes displaced. Scattered.$B$BOh how I long for the days of carefree Gnomeregan life, but those days are no more. We must make our stand! We must save Gnomeregan!", "hash": "a04ece07b5a68841", "src": "vmangos@13b49dc"}
 {"id": "a0528f04af1f8a18", "field": "text", "en": "The Frostwolf Graveyard is along the side of the road, not far north of Frostwolf Village.$B$BThe Horde currently controls it.", "hash": "a0528f04af1f8a18", "src": "vmangos@13b49dc"}
 {"id": "a056da986371dfb0", "field": "text", "en": "My forces cannot overcome the Qiraji defenses. We will not be able to get close enough to place your precious barrier, dragon.", "hash": "a056da986371dfb0", "src": "vmangos@13b49dc"}
@@ -33,7 +34,9 @@
 {"id": "a0888a9f9d9225b0", "field": "text", "en": "Falthir, I have lost my Zandalar Madcap's Mantle. Do you have a replacement?", "hash": "a0888a9f9d9225b0", "src": "vmangos@13b49dc"}
 {"id": "a08ed463765a5d4c", "field": "text", "en": "Alas, I have prattled on long enough. Should you find yourself in the port of Valanaar, seek out Elaadrin Evengale. Elaadrin was once my student, but now he serves as the Chief Magister of the High Order. He is headstrong and capable, and it's now up to him and young $R such as yourself to carry the hopes for our people forward.", "hash": "a08ed463765a5d4c", "src": "forever-vo@025070f", "npcs": [251903]}
 {"id": "a0913ed8dcb298bd", "field": "text", "en": "Yes, please do.", "hash": "a0913ed8dcb298bd", "src": "vmangos@13b49dc"}
+{"id": "a093fd7320800cdf", "field": "text", "en": "Security breach detected in site K-001. Engagement protocols initiated.", "hash": "a093fd7320800cdf", "src": "collector@1.60.1.71309"}
 {"id": "a095b6a6a2e0572b", "field": "text", "en": "What would you have me do, Rabine?", "hash": "a095b6a6a2e0572b", "src": "vmangos@13b49dc"}
+{"id": "a097576fc253f29a", "field": "text", "en": "Blood elves aside, these wilds are a fine place for an old orc to rest his bones. The hunting is good, and the meat is fresh.", "hash": "a097576fc253f29a", "src": "collector@1.60.1.71309", "npcs": [3621]}
 {"id": "a097fb0ec77cf499", "field": "text", "en": "Do you know someone... or something, rather, by the name of Eranikus?", "hash": "a097fb0ec77cf499", "src": "vmangos@13b49dc"}
 {"id": "a09d1ca3e0710369", "field": "text", "en": "Stormwind Stockade", "hash": "a09d1ca3e0710369", "src": "vmangos@13b49dc"}
 {"id": "a0a539f38486e87b", "field": "text", "en": "I swear, I didn't steal anything from you! Here, take some of my supplies, just go away!", "hash": "a0a539f38486e87b", "src": "vmangos@13b49dc"}

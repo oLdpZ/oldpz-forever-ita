@@ -32,6 +32,7 @@ WFJ.Data.add("gossip", {
   ["ab8c85862f3270cc"] = { "Non si ruba la merce!", "." },
   ["ab90378e3df779c9"] = { "Correte! Stanno arrivando!", "." },
   ["ab916f510b8ff8d1"] = { "Manca 1 minuto all'inizio della battaglia per la ⟦Alterac Valley=Valle d'Alterac⟧.", "." },
+  ["ab918cdde7419956"] = { "Io ogre. Io fame.", "." },
   ["aba3dbe111642bf7"] = { "Puoi darmi delle indicazioni?", "." },
   ["aba938d654c700ff"] = { "Devi ricordare che, sebbene questo regno sia la nostra casa da millenni, saremo sempre un po' estranei a questo luogo. Non siamo nel mondo terrestre che ha dato vita al nostro popolo. Siamo nel regno di ⟦Skywall=Celaria⟧, una parte del piano elementale.\n\nSiamo giunti qui come ospiti di spiriti con cui, in epoche passate, abbiamo trovato una causa comune. Ora che noi Shen'dorei ci ritroviamo privi della loro presenza, e forse della loro protezione, non si può dire come ci vedranno gli altri abitanti di questo piano.", "." },
   ["abafa51881bd6f33"] = { "Che ti serve?", "." },

@@ -18,6 +18,7 @@ WFJ.Data.add("gossip", {
   ["fb3f50efc7c7e9a9"] = { "Segugio all'orizzonte, si muove a trenta piedi al secondo. L'unica domanda è: occhio destro o sinistro? Proprio così, <ragazzo/ragazza>, ho una mira infallibile.", "." },
   ["fb513acd63589748"] = { "È gentile da parte tua chiederlo, {class}, ma abbiamo già tutto il Salmone Impanato che ci servirà per la guerra. Forse potresti chiedere agli altri raccoglitori qui: di sicuro avranno qualcosa in cui il tuo aiuto può servire.", "." },
   ["fb52c47ce12aba33"] = { "Ho perso un frammento dell'⟦Lord Valthalak's Amulet=Amuleto di Sire Valthalak⟧!", "." },
+  ["fb69cba2e7c688cd"] = { "Se non è adesso, forse lo sarà un giorno, in futuro.", "." },
   ["fb6cb65e34b664ed"] = { "Il nostro popolo crede che nulla vada sprecato. Quando siamo costretti a uccidere una creatura, prendiamo ciò che possiamo perché il suo sacrificio non sia stato vano.\n\nSe vuoi imparare il modo giusto di scuoiare una bestia uccisa, cerca Eladriel nella ⟦Craftsmen's Terrace=Terrazza degli Artigiani⟧.", "." },
   ["fb70539fecdfa3b6"] = { "Era ora. Avevo fame già un'ora fa.", "." },
   ["fb71e752003f5645"] = { "Avventure da terre vicine e lontane\n\nincontri con genti bizzarre e strane\n\nma se una domanda mi vuoi fare\n\nprima un semplice compito devi completare!", "." },
@@ -48,7 +49,9 @@ WFJ.Data.add("gossip", {
   ["fbd66ee318b84446"] = { "Osi toccarmi?!", "." },
   ["fbd730f4a08aa87b"] = { "Ti schiaccerò!", "." },
   ["fbe92b7ebd9933a5"] = { "Tutte le nostre raccolte sono completate, {class}. Ciò che abbiamo riunito è in viaggio verso la ⟦Cenarion Hold=Fortezza Cenariana⟧, a ⟦Silithus=Silitus⟧, e il resto non dovrebbe metterci più di $2113w giorni ad arrivare. A quel punto potrà iniziare la Guerra di ⟦Ahn'Qiraj=Ahn'qiraj⟧, non appena qualcuno di coraggioso e sconsiderato suonerà il gong proprio fuori dai cancelli laggiù.", "." },
+  ["fbe9c4138c6fde6f"] = { "<Il raptor ti mostra i denti.>", "." },
   ["fbf11a330733f673"] = { "Non posso credere che le nostre vite siano praticamente perdute per colpa di uno stupido medaglione! E sei sicur<o/a> che Anthion abbia parlato di Bodley?\n\nBe', hai fatto il tuo lavoro, quindi sbrighiamo la faccenda della tua ricompensa.", "." },
   ["fbf61df45afcd861"] = { "Non riesco proprio a sentirmi a mio agio senza un bel soffitto di granito sopra la testa. Tutte queste stelle lassù, c'è da farsi venire i brividi.", "." },
+  ["fbf8470fca705341"] = { "Le mie asce hanno sete del sangue del Crepuscolo. Dobbiamo trovare un varco e colpire con furia vendicativa.", "." },
   ["fbfd46688195b090"] = { "Per me una pinta di birra ⟦Dark Iron=Ferroscuro⟧. Oh, non sei <il/la> <cameriere/cameriera>?", "." },
 })

@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["22031047e11710e0"] = { "È giunto il momento, <fratello/sorella> <mio/mia> d'armi, di strappare la notte al Flagello!", "." },
   ["2205f04b042d088d"] = { "Maledizione rilevata. Rimozione in corso.", "." },
+  ["2206fd9b9b2a7260"] = { "Ma... dove stai andando?! Avevamo un patto!! No, NO! Miserabile mortale! MI HAI TRADITO!! TI BRUCERÒ LA CARNE DA QUELLE OSSA MISERABILI!", "." },
   ["220f936943e19a5e"] = { "Ben fatto, giovane <ladro/ladra>. Ben fatto davvero....", "." },
   ["2213664152c6b268"] = { "Okothos ti addestrerà, {name}.", "." },
   ["2213d6446a5f348a"] = { "Oh, sei tornat<o/a>, {name}! Hai il samophlange?", "." },
@@ -16,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["2248dbd6eebc7312"] = { "Se riesco a procurarmi gli ingredienti giusti, possiamo creare degli esplosivi che non solo mi permetteranno di danneggiare le attività della S.P.R. & Co., ma creeranno anche un diversivo.\n\nSo che ti ho fatto colpo, ma il bello deve ancora venire... Presto ti dirò di più.", "." },
   ["225312a647bfb1a1"] = { "Anch'io avrei bisogno di bere qualcosa e riposare. La troverai proprio nell'angolo nord-occidentale di ⟦Razor Hill=Tranciacolle⟧. Saluta da parte mia il locandiere Grosk.", "." },
   ["2253a57280bff35d"] = { "Hahaha, tue guardie niente contro Flagello!", "." },
+  ["2253c3636fb21c3c"] = { "Be', eccoci qui...", "." },
   ["225446e72ade1edb"] = { "Che posso fare per te, {name}?", "." },
   ["2255615801ce3085"] = { "Sono nel bel mezzo di un compito molto importante. Affari da cercatore. A meno che tu non abbia qualcosa di altrettanto importante da dire, e ne dubito, dovrai scusarmi.", "." },
   ["225e6b022042c26e"] = { "Bevi questo, ti aiuterà.", "." },
@@ -39,6 +41,7 @@ WFJ.Data.add("gossip", {
   ["22caaa705eca4eaa"] = { "Silenzio, servo! Avrò la mia vendetta! Morte a ⟦Stormwind=Roccavento⟧! Morte per pollo!", "." },
   ["22d6f1a626f5c459"] = { "Se vuoi che una cosa sia fatta bene, manda me a farla.", "." },
   ["22e176cf0c106888"] = { "Prendete una corda!", "." },
+  ["22e50fba1bc23bf3"] = { "Sognavo di entrare nel Kirin Tor fin da quando ero un ragazzino. Ma non è questo che avevo in mente!", "." },
   ["22e899d1750412b6"] = { "Ehi, salve, signore mie. Avete sentito della nuova piaga?", "." },
   ["22e92603ceeba523"] = { "Ho perso il mio ⟦Kris of Unspoken Names=Kris dei Nomi Innominati⟧. Puoi sostituirmelo?", "." },
   ["22eac5b1bebdcc1f"] = { "%s tende la mano verso il capitano Beltis mentre cade.", "." },

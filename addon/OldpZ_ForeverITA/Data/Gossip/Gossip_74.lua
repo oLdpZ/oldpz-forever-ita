@@ -22,6 +22,7 @@ WFJ.Data.add("gossip", {
   ["748f5075393fe67e"] = { "<Straniero/Straniera>, trova il principe Menethil caduto e poni fine al suo regno di terrore.", "." },
   ["7490ef62766003a8"] = { "Sì, mi è giunta voce che prima o poi ti avrei visto. Ma non prendo chiunque: prima devo assicurarmi che tu abbia la stoffa. Sei <disposto/disposta> a fare la mia piccola prova per scoprirlo?", "." },
   ["74927466708224cc"] = { "Mi fanno male i piedi.", "." },
+  ["74929dcae1307fd8"] = { "Non è stata colpa tua.", "." },
   ["7496b11e833f27ff"] = { "<Padrone/Padrona> {name}! Il maestro Kang ha chiesto di te! Forse è giunto il tuo momento!", "." },
   ["74980244e2e20e25"] = { "No! Ora i Defias si prenderanno di sicuro la fattoria!", "." },
   ["749a56ad4e98d8c8"] = { "Xon'cha custodirà i tuoi famigli in più. Lo trovi nella ⟦Valley of Honor=Valle dell'Onore⟧, alle stalle tra l'arena e la Hunter's Hall. Ora vattene!", "." },

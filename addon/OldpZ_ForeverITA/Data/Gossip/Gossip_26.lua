@@ -45,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["26ba31492039da7e"] = { "Vedetta, informa Althea che una terribile minaccia si sta radunando contro la nostra città. Dobbiamo prepararci!", "." },
   ["26bda30ddc190222"] = { "Ok, andiamocene, presto presto! Cerca di starmi dietro. Sto per darmela a gambe.", "." },
   ["26bde686b21b60c3"] = { "La tua ⟦Horde=Orda⟧ non è nulla per i Kolkar!", "." },
+  ["26cc78919c54f5d0"] = { "Mostrami i premi!", "." },
   ["26cd2f8854be0afb"] = { "Ti seguirò fino all'accampamento. Se parli con il mio assistente, Hornizz, ti darà la tua paga.", "." },
   ["26ce8e1581f800f5"] = { "Rimpianto. È tutto ciò che mi resta. Una sola decisione sbagliata e tante conseguenze orribili. Se solo avessi aspettato quegli ordini. Forse avrebbero descritto gli orrori che ci attendevano in quelle terre maledette! Forse dovevano assegnarci a un altro incarico? Alla fine, è stata colpa mia. È stata tutta colpa mia.", "." },
   ["26d197178c22ada1"] = { "Non metterti sulla nostra strada, Plasmatore di Venti!", "." },

@@ -34,6 +34,7 @@ WFJ.Data.add("gossip", {
   ["9eb1c58bf9618983"] = { "Ci vorrà solo un momento, {name}.", "." },
   ["9eb3c99142f7e230"] = { "Addio. Ci parleremo di nuovo, senz'altro.", "." },
   ["9eb5202a9f4d8276"] = { "<Mathredis fissa intensamente il libram.>\n\nSei qui per un'amalgama? Hai fatto ciò che il libram indicava?", "." },
+  ["9eb8550af55e82ff"] = { "Sono {race} e pratico la medicina, {race}. Se sei qui per imparare, farò del mio meglio per insegnarti.", "." },
   ["9ebbc7ac36008690"] = { "Basta così! Ci rivediamo alla base!", "." },
   ["9ebc72c6bc2b6791"] = { "Avanzi di verrospino! Dovrebbero fare al caso nostro. I pesci vanno matti per i verrospini.", "." },
   ["9ebdd7726a86e020"] = { "Costrizioni? Ci sono cose in questo mondo ben più costrittive di sbarre e catene, <signorino/signorina>. I non morti ci circondavano, tormentandoci di continuo con orribili atti di depravazione.\n\nAlla fine arrivò lui. Si presentò come il dottor Theolen Krastinov. Noi imparammo a conoscerlo come «il ⟦The Butcher=Macellaio⟧».", "." },

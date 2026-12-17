@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["1291b06a1412c441"] = { "Quell'istruttore si trova nella Crafter's Hall, sul lato occidentale di Valanaar.", "." },
   ["12a57a982bf1f1bd"] = { "%s spara d'istinto alle bottiglie...", "." },
   ["12a912c59161c319"] = { "La fine si avvicina rapida! Arrendetevi a Eranikus e sarete risparmiati dalla sofferenza eterna!", "." },
+  ["12ad697709687a70"] = { "Gli Zannanera resisteranno.", "." },
   ["12af60e3a096907c"] = { "Quel bigotto schifoso ha finalmente avuto ciò che si meritava. Che liberazione!", "." },
   ["12be16ef5841b3ee"] = { "Sarai stanc<o/a> dal viaggio. Riposa finché puoi.", "." },
   ["12bee1b0bfcbaca9"] = { "Finalmente arrivano i soccorsi...", "." },

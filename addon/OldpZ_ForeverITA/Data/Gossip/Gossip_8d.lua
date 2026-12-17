@@ -38,6 +38,7 @@ WFJ.Data.add("gossip", {
   ["8dae7099749d21a3"] = { "Ti prego.", "." },
   ["8db761e6dc39b029"] = { "Certi avventurieri pensano che l'incantamento non funzioni. Ho notato che quando li sfido a battaglia cambiano subito musica!", "." },
   ["8dbb03fccb017b63"] = { "A cosa servono quelle casse?", "." },
+  ["8dbdd58767862c4b"] = { "Il morso del nostro prossimo combattente è secondo solo al regno del terrore che scatena su chiunque entri nelle Colline Ispide.", "." },
   ["8dc0f925464aa4ff"] = { "In preda a cosa?", "." },
   ["8dc4ea8730f2b5f3"] = { "Shaha lor'ma. Che Elune sia con te.", "." },
   ["8dce57af5b58dc6c"] = { "⟦Blackrock Spire=Bastioni di Roccianera⟧", "." },

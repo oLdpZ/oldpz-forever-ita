@@ -39,6 +39,7 @@ WFJ.Data.add("gossip", {
   ["c9b80fff01718987"] = { "Affrontate il mio campione, mortali!", "." },
   ["c9bd63c1d9142ff7"] = { "Soffrirai in eterno, {race}.", "." },
   ["c9bf695140460fa9"] = { "%s muore.", "." },
+  ["c9c1999f519214ff"] = { "Perché sei in gabbia? Quattro protezioni e una chiave sembrano eccessive.", "." },
   ["c9cd2aa8078e3c46"] = { "Fuga stanca Jom-jom. Proteggi Jom-jom mentre riposa.", "." },
   ["c9cdb855939ed829"] = { "Gran signore Fordring, stai bene?", "." },
   ["c9d24e369ebe999f"] = { "Il tuo destino è segnato!", "." },

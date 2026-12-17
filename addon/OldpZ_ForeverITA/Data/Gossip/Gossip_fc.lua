@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["fc0512bc6654c09f"] = { "Ilifar, il tuo padrone ti chiama!", "." },
+  ["fc06730197224bcb"] = { "Ti perdono.", "." },
   ["fc094251053c2cff"] = { "Il sapere è al tempo stesso strumento e arma per chi ha la volontà di usarlo.", "." },
   ["fc0a633df460d182"] = { "Vuoi fondare una gilda, eh? Allora buona fortuna!\n\nParla con Aldwin Laughlin al Visitor's Center di ⟦Stormwind=Roccavento⟧. È nel ⟦Trade District=Quartiere del Commercio⟧, appena entri dalla ⟦Valley of Heroes=Valle degli Eroi⟧.", "." },
   ["fc0b9e03154e3f94"] = { "Le stelle mi parlano. Mi sussurrano degli orrori che attendono nella notte.", "." },

@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["33045672fe10e08c"] = { "Troverai la città di ⟦Lakeshire=Borgolago⟧ laggiù, oltre il ponte. Ma non la troverai un posto tranquillo. Se sei qui in cerca d'avventura, ragazzo, ricorda le mie parole: l'hai trovata!", "." },
   ["330ecf4282b48e8e"] = { "Soldato, mostra un po' di pietà al tenente Reethe.", "." },
+  ["3311668232adb92b"] = { "Quando queste terre caddero in mano all'⟦Horde=Orda⟧ degli orchi durante la Prima Guerra, il grosso delle forze militari dell'⟦Alliance=Alleanza⟧ si rivolse ad altre questioni. Le credevano perdute e ritenevano che gli sforzi bellici fossero spesi meglio sul fronte interno.\n\nSiamo d'accordo. Ma le Radure del Fiume sono la nostra casa, {name}. Senza l'aiuto del resto dell'esercito, i cavalieri e le cavallerizze di Farholde lanciarono un'audace campagna per riprenderci le nostre terre. Sotto il comando di Demar, sappiamo che un giorno queste terre torneranno a essere nostre.\n\nQuesta non è solo una battaglia per il controllo, {name}. È una guerra per il nostro diritto di nascita.", "." },
   ["331a7eaa7e6ad94c"] = { "Questo completo fa proprio risaltare l'azzurro dei miei occhi, non trovi? Dovrebbe essere evidente che di talento ne ho da vendere, quindi posso permettermi di svelarti qualcuno dei miei trucchi del mestiere. Ascolta bene, d'accordo?", "." },
   ["331c7cae59072031"] = { "Informazioni... Con i nostri esploratori e i nostri agenti controlliamo il flusso delle informazioni a Lordaeron. I movimenti del Flagello, i suoi possedimenti, tutto sotto i nostri occhi vigili...", "." },
   ["331cf5ab88ddac49"] = { "Fermi! Vermi, voi questo lo chiamate combattere? È patetico! Ora metteteci il cuore, tanto non vi serve più!", "." },
@@ -44,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["339bd1324a2d0303"] = { "Il pesce è squisito, Jessica.", "." },
   ["33aad5e6a20c50ce"] = { "Il Consiglio di ⟦Duskwood=Boscovespro⟧ deve agire. Il male aleggia nell'aria.", "." },
   ["33ab2c82af0f9a56"] = { "%s si agita in un sonno inquieto.", "." },
+  ["33ab9997b3092ae3"] = { "Ishnu-alah, <viaggiatore/viaggiatrice>, e ti do il benvenuto a ⟦Nighthaven=Nottequieta⟧.\n\nVuoi dare un'occhiata alla mia selezione di abiti raffinati?", "." },
   ["33aca3db81161a47"] = { "Credo che il tuo primo esercizio sarà scavare una miniera fino a ⟦Undercity=Sepulcra⟧. Eh, capito? Miniera... lascia perdere. Per arrivare a ⟦Undercity=Sepulcra⟧ va' sul retro delle ⟦Ruins of Lordaeron=Rovine di Lordaeron⟧, a sud di Brill, e prendi l'ascensore per scendere. Lì chiedi ulteriore aiuto a uno degli Undercity Guardian.", "." },
   ["33b2019434d59be4"] = { "È ora di picchiare!", "." },
   ["33b2ccf80a4f2820"] = { "Cominciamo una nuova battaglia, e stavolta battiamo l'⟦Horde=Orda⟧!", "." },
@@ -58,6 +60,7 @@ WFJ.Data.add("gossip", {
   ["33e00c0137106293"] = { "Chiedi a Kibler del tesoro! SQUAWK!", "." },
   ["33e474963d8855eb"] = { "Sono Bolvar Fordragon, Gran Signore di ⟦Stormwind=Roccavento⟧.", "." },
   ["33e838cdd76b1007"] = { "{name} ha assaltato le stalle!", "." },
+  ["33e98ad1ec10c4bb"] = { "Dov'è Yaely adesso?", "." },
   ["33eaa945ca6552f6"] = { "Hanno fatto irruzione nella Hall of Lights! Dobbiamo fermare gli intrusi!", "." },
   ["33f4dda6e26c3596"] = { "Sento l'odore della tua paura, {race}.", "." },
   ["33f6fe4b8130c3c9"] = { "Ok, prepariamo questo globo...", "." },

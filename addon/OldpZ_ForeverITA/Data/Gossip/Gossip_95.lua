@@ -19,6 +19,7 @@ WFJ.Data.add("gossip", {
   ["954e33b7c095f26b"] = { "Il vincitore della gara di velocità è... la squadra degli gnomi! Ottimo lavoro, ragazzi!", "." },
   ["95502afc2330d09d"] = { "Per favore, mostrami la Stone of Maraudon.", "." },
   ["9556ee0baa43361d"] = { "Ho un messaggio speciale per {name}. E dice che devi morire!", "." },
+  ["9557d6a91eaccbca"] = { "Pensavo proprio che saresti <finito/finita> in pasto ai coyote!", "." },
   ["955b79c824df3898"] = { "Non mettiamoci nemmeno a confrontare le cicatrici di guerra, amico mio.", "." },
   ["955bcc06a5f37ba1"] = { "Mi hai mostrato il tuo desiderio e hai pagato con pietre preziose. Ti insegnerò...", "." },
   ["955e7fccd94d995f"] = { "Abbiamo cercato di chiedere ai Pacificatori di venire ad aiutarci a scacciare i banditi, ma sono già troppo impegnati con il culto e non potevano risparmiare nessuno.", "." },

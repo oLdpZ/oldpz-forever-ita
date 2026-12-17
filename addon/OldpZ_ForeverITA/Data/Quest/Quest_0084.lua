@@ -81,7 +81,7 @@ WFJ.Data.add("quest", {
   [84377] = { "La fine dell'⟦Horde=Orda⟧ Oscura", "Porta la ⟦Head of Rend Blackhand=Testa di Rend Manonera⟧ al ⟦Master Mathias Shaw=Maestro Mathias Shaw⟧ a ⟦Stormwind=Roccavento⟧.", "Il fatto è compiuto. Dal'rend Manonera, Capoguerra dell'⟦Horde=Orda⟧ Oscura, giace morto ai tuoi piedi.\n\nPrendi la sua testa e portala al maestro Shaw.", nil, nil, 0x3409b38a, 0xb41d6d2b, 0x6335af8e, nil, nil, "...mm" },
   [84394] = { "Grande amico della biblioteca", nil, nil, nil, nil, 0xf10ee12c, nil, nil, nil, nil, ".mmmm" },
   [84395] = { "Patate Non Morte", nil, nil, nil, nil, 0xe94bc437, nil, nil, nil, nil, ".mmmm" },
-  [84396] = { "Magma o lava?", nil, nil, nil, nil, 0xddd086e3, nil, nil, nil, nil, ".mmmm" },
+  [84396] = { "Magma o lava?", nil, nil, "Hai portato qualcosa da aggiungere alla nostra collezione?", "Grazie, {name}. Il nostro sapere cresce grazie ai tuoi sforzi.\n\nSe scopri altre opere magiche che potrebbero giovare alla biblioteca, ti prego di portarmele.", 0xddd086e3, nil, nil, 0x1400fbf0, 0xe184a784, ".mm.." },
   [84397] = { "Kalimdor settentrionale - Una guida completa", nil, nil, nil, nil, 0x1b1a6b97, nil, nil, nil, nil, ".mmmm" },
   [84398] = { "Uno studio sulla Luce", nil, nil, nil, nil, 0xddb1ac83, nil, nil, nil, nil, ".mmmm" },
   [84399] = { "Ka-bum!", nil, nil, nil, nil, 0x41be4c43, nil, nil, nil, nil, ".mmmm" },

@@ -15,6 +15,7 @@ WFJ.Data.add("gossip", {
   ["3d41988fe22a669a"] = { "Eh, eh... Sei proprio un tipo curioso, eh, {name}? Be', ecco cosa devi fare.\n\nA nord di qui, tra le vecchie rovine, vive uno gnoll molto sgradevole di nome ⟦Miblon Snarltooth=Miblon Ringhiadenti⟧. Fa la guardia all'unica Evoroot che io conosca, ma la sorveglia giorno e notte! Pare che non dorma mai!\n\nQuello che puoi fare è corromperlo. Posso venderti un'esca che troverà gustosa: mettila a terra vicino a lui e lo distrarrà abbastanza a lungo da permetterti di prendere la Evoroot. Buona fortuna!", "." },
   ["3d46431167d289a2"] = { "I cannoni devono essere pronti presto.", "." },
   ["3d4c15087f30c106"] = { "Grazie per avermi liberato. Parla con mia sorella a Troncorotto. Io... devo trovare un posto per riposare...", "." },
+  ["3d542630adca0162"] = { "Questo zaino è pesante, ben chiuso e dotato di un'apparecchiatura trasmittente.", "." },
   ["3d5f4ac5c391f21b"] = { "La tua arma del Vil è pronta, {name}.", "." },
   ["3d62c09685b9234e"] = { "%s sente il richiamo della battaglia e si alza per servire il suo padrone.", "." },
   ["3d6822aece9196a0"] = { "Allora è con Komin ⟦Winterhoof=Zoccolo Artico⟧ che devi parlare, a Holistic Herbalism. Lo trovi sull'altura di mezzo.", "." },

@@ -33,6 +33,7 @@ WFJ.Data.add("gossip", {
   ["71ae797677172f16"] = { "Ho dedicato la mia vita alla ricerca delle sfere perfette di draenetista. Una vita intera, {race}!", "." },
   ["71b064ba5d4854fd"] = { "Parlami del Cult of the Damned.", "." },
   ["71b17c15c95edf55"] = { "Non preoccuparti per me! Uccidi questa bestia orrenda e purifica il mondo dalla sua lurida contaminazione!", "." },
+  ["71b843a6ae158d5c"] = { "No, ho capito. Va bene così. Non serve che aggiungi altro.\n\nTi prego, non dire nient'altro. Solo... dimentica che sia mai successo, d'accordo?", "." },
   ["71b8faa8fe9ce3ae"] = { "Non mescolare la pozione così, contadino maldestro! No, non smettere nemmeno di mescolarla! Lascia perdere... dammi quel mestolo prima di appiccare un incendio. Salverò quel che posso. Ora fai attenzione.", "." },
   ["71bdbaf0ded81376"] = { "Prendi una pietra dal tavolo, {name}. Ti servirà per la tua missione.", "." },
   ["71ccb961415c068a"] = { "%s afferra il coniglio e gli versa il liquido in gola, poi lo rimette nella gabbia.", "." },

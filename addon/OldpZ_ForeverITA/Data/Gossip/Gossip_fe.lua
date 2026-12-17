@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["fe00367add8bafe7"] = { "Salve, dama Ventolesto. Sono un membro dei Plasmatori di Venti e mi ha mandato Thrall a parlare con te.", "." },
   ["fe03921642f6fd32"] = { "Attenti a {name}!", "." },
+  ["fe0660d7b59f1968"] = { "Basta distrazioni. Al lavoro!", "." },
   ["fe0699d652a34bc1"] = { "Ti prometto un'eternità di pulizia dello sterco per quel fallimento!", "." },
   ["fe0eccd4d36f5e89"] = { "Può sembrare semplice, un grosso bastone con un enorme peso in cima. Ma quando lo brandisce tutta la forza di un tauren, questo bastone può abbattere muri di pietra.", "." },
   ["fe14e0379d624305"] = { "Se non verranno presto inviati altri rinforzi nelle ⟦Burning Steppes=Steppe Ardenti⟧, temo che il Flagello vi stabilirà una base operativa. Se puoi, dovresti andare là ad aiutare i difensori.\n\nNecropoli rimanenti: $2281W", "." },
@@ -18,6 +19,7 @@ WFJ.Data.add("gossip", {
   ["fe5b8003e7b4d513"] = { "Accidenti, mi dispiace. Non ho niente di nuovo da insegnarti. Perché non vai a parlare con Simon Tanner, nella Old Town di ⟦Stormwind=Roccavento⟧? È un umano con grandi muscoli e capelli rossi da sogno.", "." },
   ["fe5db32cb33f2f93"] = { "Grazie, amico.", "." },
   ["fe61e2b57b5ca103"] = { "Cavalieri dei montoni, IN RIGA!", "." },
+  ["fe685d62ad955f5f"] = { "Diffida di chiunque incontri con una tonaca grigia e la testa rasata. Si fanno chiamare Al'Aketh e sono una minaccia.\n\nHo perfino sentito che stanno facendo qualcosa ai piloni d'ancoraggio dell'isola.\n\nSe c'è da credere ai Plasmatori di Venti, quei piloni sono l'unica cosa che tiene Zephras sospesa qui nel piano elementale. Manometterli sarebbe una follia!", "." },
   ["fe753413db9afb9c"] = { "Troverai l'anziano Radastella fuori dai cancelli di ⟦Zul'Gurub=Zul'gurub⟧, nella Valle di Rovotorto.", "." },
   ["fe757cd44dde39c5"] = { "Ora mi serve solo un lazo d'oro.", "." },
   ["fe75e938357cdb33"] = { "Se cerchi un cacciatore, allora devi andare da Dazalar. Di solito lo trovi appena fuori dalla locanda di Dolanaar.", "." },

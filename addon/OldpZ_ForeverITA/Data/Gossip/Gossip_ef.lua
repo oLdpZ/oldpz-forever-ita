@@ -31,6 +31,7 @@ WFJ.Data.add("gossip", {
   ["efa9a75f32aebd13"] = { "Ehi, amico! Sei mai andat<o/a> a immergerti in fondo all'oceano? Ti svelo un piccolo segreto, eh. In fondo all'oceano puoi trovare delle fessure gorgoglianti: ti permettono di respirare aria sott'acqua. Ma teniamolo tra noi due, eh. Non mi serve concorrenza per le mie trappole per molluschi da altre parti... se capisci cosa intendo!", "." },
   ["efac364031c33add"] = { "Ah, libertà! Breve, ma così dolce...", "." },
   ["efb0073c3e4fb93c"] = { "Giù di morale? Vieni al Blue Recluse a divertirti!", "." },
+  ["efb3dc1d27b25023"] = { "Va bene! Va bene! Giù le mani dai vestiti, eh?", "." },
   ["efbc01906030ecc5"] = { "Non farti beccare a rubare niente! Cerca Shenthul e la sua Shadowswift Brotherhood nella Cleft of Shadow, sottoterra. Il tunnel che vi scende si trova a sud della Valle della Saggezza.", "." },
   ["efbc74f8f9c80d89"] = { "Insegnami a creare e applicare una ⟦Runecloth Bandage=Benda di Telarunica⟧, dottore.", "." },
   ["efbcb898d7bd298f"] = { "Sì, ma lo troverai più gratificante se sei esperto di Erbalismo! Dovrai curare e coltivare semi speciali. Lo ⟦Evergreen Pouch=Zaino Sempreverde⟧ che riceverai permette anche a un novizio di far crescere qualcosa, ma chi mostra un po' di talento per l'Erbalismo otterrà raccolti più abbondanti.", "." },

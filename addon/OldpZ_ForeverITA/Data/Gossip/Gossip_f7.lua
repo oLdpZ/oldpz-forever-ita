@@ -34,6 +34,8 @@ WFJ.Data.add("gossip", {
   ["f775e33ae623fec9"] = { "%s rivolge la sua attenzione verso di te.", "." },
   ["f77b3724e9f0a5d3"] = { "Accidenti, qui i pesci proprio non abboccano. Forse dovrei andare al ⟦Crystal Lake=Lago di Cristallo⟧ a tentare la fortuna lì!", "." },
   ["f77f1596b7a8412a"] = { "Dovrebbe bastare! Hic!", "." },
+  ["f77fa1c82f951330"] = { "Ah ah! Stasera si beve alla grande. Il primo giro lo offre la casa!", "." },
+  ["f7845d181b031f0c"] = { "Non finirò mai di lodare il tuo lavoro: cose davvero straordinarie quelle che sai fare con martello e incudine. Ora, non andare a dire in giro che ti ho suggerito di cercarti un goblin come maestro, ma è proprio quello che sto per fare. Si chiama ⟦Brikk Keencraft=Brikk Piegaferro⟧, e l'ultima volta che ne ho sentito parlare gestiva una bottega giù alla Baia del Bottino.", "." },
   ["f785c2d94840977d"] = { "Con i calderoni violati, ora possiamo introdurre l'agente neutralizzante nell'ambiente. Questo dovrebbe ripagare il Flagello con la sua stessa moneta, per così dire!\n\nRivolgiti all'alchimista Arbington per le informazioni sui reagenti da usare nei calderoni. Io mi occuperò di tutti i rapporti su come stiamo procedendo nel complesso per rivoltare la piaga contro il Flagello!", "." },
   ["f786ac6d6467c128"] = { "Ah, <sacerdote/sacerdotessa>, capiti proprio al momento giusto. Ti ringrazio.", "." },
   ["f7887b878f594b64"] = { "Azshara è sotto attacco in questo momento?", "." },

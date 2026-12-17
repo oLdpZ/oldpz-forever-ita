@@ -1,6 +1,7 @@
 {"id": "f3064ca7d7baf46d", "field": "text", "en": "The Stormpike General is dead!", "hash": "f3064ca7d7baf46d", "src": "vmangos@13b49dc"}
 {"id": "f30770a29a035b9b", "field": "text", "en": "Can I help you?", "hash": "f30770a29a035b9b", "src": "vmangos@13b49dc"}
 {"id": "f307b115424e88c1", "field": "text", "en": "The forest told me of your presence, but not why you were here. So, speak and enlighten me.", "hash": "f307b115424e88c1", "src": "vmangos@13b49dc"}
+{"id": "f30c3b17b713467f", "field": "text", "en": "This bow seems pretty standard-issue Night Watch weaponry.$B$BI believe I had bumped into Merrick once or twice, but nothing particular stood out about him. Even Althea said she couldn't place the name. Peculiar.", "hash": "f30c3b17b713467f", "src": "collector@1.60.1.71139", "npcs": [268]}
 {"id": "f3142bcd242ba0fe", "field": "text", "en": "Can you feel the power, $n??? It's time to ROCK!", "hash": "f3142bcd242ba0fe", "src": "vmangos@13b49dc"}
 {"id": "f31a2ab2697a03fa", "field": "text", "en": "The children of Sul will protect their master. Rise once more Sul'lithuz!", "hash": "f31a2ab2697a03fa", "src": "vmangos@13b49dc"}
 {"id": "f31ca8128d4d928d", "field": "text", "en": "You seek to lure me from my clutch? You shall pay for your insolence!", "hash": "f31ca8128d4d928d", "src": "vmangos@13b49dc"}
@@ -11,6 +12,7 @@
 {"id": "f340237288b241dc", "field": "text", "en": "Only in Nature do we find purity.", "hash": "f340237288b241dc", "src": "collector@1.60.1.70170", "npcs": [1992]}
 {"id": "f347900e11b680f6", "field": "text", "en": "I need to go. Evil stirs. Die well, Omarion.", "hash": "f347900e11b680f6", "src": "vmangos@13b49dc"}
 {"id": "f3562d70eb0ed868", "field": "text", "en": "The bottles are dusty but the liquor goes down clean!", "hash": "f3562d70eb0ed868", "src": "vmangos@13b49dc"}
+{"id": "f35850758f814805", "field": "text", "en": "The remains of a clan should be honored, not trodden upon by demons.", "hash": "f35850758f814805", "src": "collector@1.60.1.71139", "npcs": [267121]}
 {"id": "f35f6830f95fea32", "field": "text", "en": "I still do not fully understand.", "hash": "f35f6830f95fea32", "src": "vmangos@13b49dc"}
 {"id": "f36189401f11ad95", "field": "text", "en": "Continue with your story please.", "hash": "f36189401f11ad95", "src": "vmangos@13b49dc"}
 {"id": "f367e0013779d24a", "field": "text", "en": "Fordring shall never see his son.", "hash": "f367e0013779d24a", "src": "vmangos@13b49dc"}

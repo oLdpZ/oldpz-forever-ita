@@ -49,6 +49,7 @@ WFJ.Data.add("gossip", {
   ["60be05b0bcfec47b"] = { "L'ultimo l'hai lanciato tu, idiota. Tocca a me.", "." },
   ["60c0e3cfbbac6829"] = { "Lord Staghelm, dove vai? Spezzeresti il nostro legame per orgoglio?", "." },
   ["60c341a2a290288e"] = { "Ehi, ciao, <amico/amica>. Mi chiamo Remy. Vengo da ⟦Redridge=Crestarossa⟧, a est, e sono qui in cerca di affari, in cerca di affari. Hai qualcosa... hai qualcosa??", "." },
+  ["60d25f535cd4b17b"] = { "I nostri comandanti alle spalle segnalarono la ritirata, così le nostre forze cominciarono ad allontanarsi a turno dalla prima linea, verso il passaggio angusto che offriva una via di fuga. Un enorme wyrm del gelo comparve sopra la cresta della montagna...\n\n<Il veterano di guerra fa una lunga pausa.>\n\nLì è ancora troppo buio.\n\nLa presenza di Tobin nella battaglia è ancora bloccata nella mia mente... Solo i bei ricordi dei nostri anni giovanili tornano a filtrare nella mia anima.", "." },
   ["60da97c780585802"] = { "Calma, gente. Non vogliamo rivelare la nostra posizione.", "." },
   ["60def8a7b388810a"] = { "Dove stiamo combattendo il Flagello?", "." },
   ["60e3c3a074c13777"] = { "Quando sarà il momento giusto, dovrai immergere la torcia nella fiamma eterna e catturarla.", "." },

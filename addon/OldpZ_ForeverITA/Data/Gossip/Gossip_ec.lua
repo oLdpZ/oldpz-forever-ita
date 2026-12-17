@@ -10,6 +10,7 @@ WFJ.Data.add("gossip", {
   ["ec0c47d8f2393da2"] = { "Eccomi!", "." },
   ["ec12e21f3b9c1c98"] = { "Cosa posso fare per te?", "." },
   ["ec15cd69e926bad5"] = { "Cosa? Ma come? No! Non è possibile! Ho fatto così attenzione... non poteva saperlo!\n\nMenti! Menti, e ora morirai per il tuo inganno!", "." },
+  ["ec16534a3bea8ea3"] = { "Hanno perso la strada. Sono caduti nella depravazione e nel saccheggio insensato.", "." },
   ["ec2e6a3763077e1e"] = { "Chi controlla il ⟦Stonehearth Graveyard=Cimitero di Cordipietra⟧?", "." },
   ["ec2fca36c82aa905"] = { "Hai perso la tua casa?", "." },
   ["ec363f0f323d4961"] = { "Salute, {class}: se cerchi articoli in cuoio e forniture per la lavorazione del cuoio, sei nel posto giusto: questa è la bottega di chi ha lasciato quasi del tutto la vita da Paladino.", "." },
@@ -50,6 +51,7 @@ WFJ.Data.add("gossip", {
   ["ecebb83dfd086b20"] = { "Abbiamo quasi tutto il silithyst che ci serve! Non fermarti adesso!", "." },
   ["ecefd6be1fff1199"] = { "Voglio vedere i tuoi fuochi d'artificio.", "." },
   ["ecf02a5437b85780"] = { "Stanno bene, signore. Dovrebbero riprendersi tutti completamente.", "." },
+  ["ecf9bdcaf873757a"] = { "...alloggi piuttosto orrendi, non trovi?", "." },
   ["ecfb0b2e7c38eb70"] = { "Guardati le spalle, <straniero/straniera>.", "." },
   ["ecfda1984eeb5758"] = { "Le rune di protezione sono state distrutte! Date la caccia agli infedeli, fratelli miei!", "." },
 })

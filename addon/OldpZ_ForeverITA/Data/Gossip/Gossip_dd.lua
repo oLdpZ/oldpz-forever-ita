@@ -30,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["ddc9d9bd6a1984fb"] = { "PER MAGNI!", "." },
   ["ddceaa4afea9b1ea"] = { "%s aggiunge la foschia ai germogli di Petalorosso.", "." },
   ["ddd4983e2faf7796"] = { "Salve, {class}. Sono il gran meccanista Meccatork, degli esuli di Gnomeregan.", "." },
+  ["ddd60d0e9212a4ee"] = { "Espulsione d'emergenza in volo rilevata!", "." },
   ["ddda4cdf2de7edfd"] = { "La locanda in fiamme.", "." },
   ["dde4b97b977bfc65"] = { "Benvenuti al grande spettacolo, amici. Fatevi avanti a morire!", "." },
   ["ddeb4c2955e25171"] = { "Salute, amico mio, e benvenut<o/a> al più grande spettacolo di Azeroth!\n\nSu, fatti avanti e goditi tutto ciò che abbiamo da offrire. Lasciati stupire dalle meraviglie che la ⟦Darkmoon Faire=Fiera di Lunacupa⟧ ha scovato in questo mondo vasto e misterioso! Non abbiamo badato a spese per offrirti un divertimento che delizierà bambini di tutte le età!", "." },

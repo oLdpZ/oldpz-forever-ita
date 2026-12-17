@@ -17,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["53371757c5c8b517"] = { "Non approvo che tu sia ricorso all'alchimia per risolvere alcuni problemi, ma i risultati mi piacciono. Ottimo lavoro.", "." },
   ["53421fa25cad893e"] = { "Per raggiungere il traghetto di ⟦Rut'theran Village=Rut'theran⟧, devi andare a Darnassus e prendere il portale per ⟦Rut'theran Village=Rut'theran⟧, ai piedi di Teldrassil.", "." },
   ["53432902f775a059"] = { "Gli skycutter e i traghetti non partono da anni ormai. Per quanto ne sappiamo, non ci sono altre isole da cui importare merci. Eppure sono qui... non si sa mai.", "." },
+  ["5346cc73e5e03c60"] = { "Cerca i gufi di Hyjal che volano tra gli alberi. Sono bianchi! Facili da individuare in mezzo a tutto quel verde e quel marrone.", "." },
   ["5348e4d1faf5bb06"] = { "Vivo solo per servire, Capoguerra! Senza la tua guida la mia vita è vuota e priva di senso.", "." },
   ["534962e8a189e9cd"] = { "Capisco. Posso rispettare un uomo che tiene al proprio onore e non scende a compromessi sulle sue convinzioni.", "." },
   ["534d4d999983d8a6"] = { "%s si contorce in agonia. Il Discepolo sembra riuscire a farsi strada.", "." },

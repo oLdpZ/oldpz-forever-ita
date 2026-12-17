@@ -40,6 +40,7 @@ WFJ.Data.add("gossip", {
   ["7a9c2ceb942e85d6"] = { "Il mio papà pesca più pesci del tuo papà!", "." },
   ["7aa968d1f3bf0268"] = { "Sbrigati; dobbiamo partire presto.", "." },
   ["7aaa68757b99f666"] = { "Strano.", "." },
+  ["7aabc6de373403f7"] = { "Ci vediamo all'accampamento, <amico/amica>!", "." },
   ["7aadb15d825337d9"] = { "Ehi, che ti serve?", "." },
   ["7ab302d1872d155b"] = { "Le cose che ho fatto... cose così orribili...\n\n<Tarsis inizia a singhiozzare.>", "." },
   ["7abe00c543d45c00"] = { "Tutto il cibo e il materiale bellico che abbiamo raccolto è in viaggio verso ⟦Silithus=Silitus⟧. Dovrebbe arrivare in meno di un giorno. Qualcuno mi ha detto che, una volta radunato tutto vicino alla ⟦Cenarion Hold=Fortezza Cenariana⟧, qualcuno dovrà andare a suonare il gong all'Altare dello Scarabeo per aprire i cancelli di ⟦Ahn'Qiraj=Ahn'qiraj⟧ e dare inizio alla guerra.", "." },

@@ -5,6 +5,7 @@ WFJ.Data.add("gossip", {
   ["5b05df1b7af91251"] = { "Usato dai Barov della Scholomance come specchio sulle anime che ormai non possiedono più. Un ricordo prezioso.", "." },
   ["5b07011dc83fff01"] = { "Guarda, proprio sul pelo dell'acqua!", "." },
   ["5b17de1874ac4f9d"] = { "Lasciamo ⟦Nighthaven=Nottequieta⟧, <eroe/eroina>. Cercami al boschetto.", "." },
+  ["5b26b230903ffbc1"] = { "<L'uomo dall'aria stravolta borbotta tra sé frasi sconnesse.>", "." },
   ["5b293be3e4cbb2a2"] = { "<Annuisci>.", "." },
   ["5b2efd33f8a25eb0"] = { "Vuoi addestrarti con la guardia di Theramore, eh?", "." },
   ["5b2fb74d0a555f5b"] = { "Me la pagherai...", "." },

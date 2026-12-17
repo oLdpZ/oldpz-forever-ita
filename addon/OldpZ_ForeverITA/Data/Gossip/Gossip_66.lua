@@ -16,6 +16,7 @@ WFJ.Data.add("gossip", {
   ["6627ff465d91cdbf"] = { "Lui nome è ⟦Grizzle Halfmane=Grizzle Mezzachioma⟧. Lui in Royal Quarter con Regina Banshee e Dread Lord.", "." },
   ["66306e06def4f901"] = { "Che succede? Guarda!", "." },
   ["6641e5b5db2a4c78"] = { "<Vai a occuparti degli altri druidi.>", "." },
+  ["6648704b647ba6e8"] = { "Mi riposerò qui per un momento. Prosegui fino al ⟦Talrendis Point=Bivacco di Talrendis⟧ e informa la comandante Cantovero del mio salvataggio. Di sicuro te ne sarà grata.", "." },
   ["665b05720ec29e2e"] = { "Il culto degli Al'Aketh sta diventando un grosso problema e i Pacificatori sembrano impotenti. Possiamo solo sperare che i Plasmatori di Venti e l'Alto Ordine mettano da parte i loro battibecchi e collaborino con i Pacificatori per proteggerci.\n\nIo di certo non voglio entrare in un culto!", "." },
   ["6664313dd507885a"] = { "Dal molo a nord puoi salire su una nave che ti porterà a ⟦Rut'theran Village=Rut'theran⟧ e a Darnassus. Dal molo a sud trovi un passaggio attraverso il Grande Mare fino al ⟦Menethil Harbor=Porto di Menethil⟧, su Khaz Modan, e poi a ⟦Southshore=Riva del Sud⟧, nelle ⟦Hillsbrad Foothills=Alture di Colletorto⟧. Se ti dirigi al molo a ovest, puoi salire su una nave che salpa per ⟦Stormwind=Roccavento⟧.\n\nBuon viaggio!", "." },
   ["66677624f2ce9454"] = { "<Nasconditi dietro l'armadio e cerca di ascoltare la conversazione dei cultisti.>", "." },

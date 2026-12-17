@@ -7,6 +7,7 @@ WFJ.Data.add("gossip", {
   ["491bd43b002a6e73"] = { "Di certo non è stato Mot a mandarti da me? Lui sa come stanno le cose. Non sei ancora in grado di capire ciò che potrei insegnarti. Va' da mio figlio Mot, proprio lì fuori, e finisci l'addestramento con lui.", "." },
   ["491e13730759a957"] = { "Nascosta nel ⟦Mage Quarter=Quartiere dei Maghi⟧ c'è una piccola bottega chiamata Alchemy Needs. Attraversando il ⟦Mage Quarter=Quartiere dei Maghi⟧ vedrai ogni sorta di negozi strani, ma se resti lungo il bordo esterno la troverai di sicuro.", "." },
   ["49212b505322a208"] = { "Persino i demoni sanno provare paura...", "." },
+  ["4928132535233e0e"] = { "Ripensandoci, venire qui non è stata una buona idea.", "." },
   ["492a3b94c57c26a1"] = { "Ho moltissimo lavoro da fare. Sei qui per aiutarmi con le mie ricerche?", "." },
   ["4938875a67b733da"] = { "La ⟦Coldtooth Mine=Miniera di Dentefreddo⟧ appartiene all'⟦Alliance=Alleanza⟧.", "." },
   ["493f07ec33ac4a6d"] = { "%s nota le tue vili tattiche di battaglia e fugge dallo scontro.", "." },
@@ -29,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["497f560353808768"] = { "Sogno, {name}... oh sì, sogno. Nei miei sogni muoio mille volte in mille modi diversi. Qualcuno chiamerebbe incubi i sogni come i miei. IO NO! Nei sogni muoio nel cuore della battaglia. Per ogni mia singola morte, diecimila nemici dell'⟦Horde=Orda⟧ cadono davanti a me. È glorioso!", "." },
   ["497fc36e3df7a504"] = { "Non so come facciano... quelle cassette della posta devono essere portali magici o roba simile. Pensa che vedo gente radunata tutto il giorno attorno alla cassetta della posta accanto alla banca, che tira fuori spade, scudi e armature di ogni tipo da quella scatoletta!", "." },
   ["499b5330403da3ef"] = { "Centro! Quel dannato nano non sa di cosa parla. L'unico difetto del fucile di Grumlar è la mira di Grumlar.", "." },
+  ["49a199adb26fa3d7"] = { "Indicizzazione in corso.", "." },
   ["49abe2c645224d52"] = { "L'ultimo santuario di fanatici impazziti. È lì che creano le loro uniformi scarlatte, intrise di magia dal filo scarlatto incantato!\n\nA Stratholme, avventuriero!", "." },
   ["49ad68a926009f2f"] = { "%s si lascia sfuggire una risata sinistra.", "." },
   ["49af4aa89722ad27"] = { "Molti non sono d'accordo su questo punto. Io credo che la chiave sia la semplice comunicazione. I canti del vento ci arrivavano così chiari quando gli spiriti erano ancora qui. Da quando se ne sono andati è calato il silenzio, e il nostro potere di plasmavento si è indebolito.\n\nEppure alcuni di noi sentono ancora qualcosa. Un tono sommesso. Frammenti di una melodia. Chi riesce ancora a sentire e a vedere nei piani elementali deve diventare più forte. Credo che questa sia la chiave della nostra salvezza.", "." },
@@ -52,5 +54,6 @@ WFJ.Data.add("gossip", {
   ["49f571bee726d514"] = { "Torno alla Colonia, Tinkee. Mi serve un Uovoscilloscopio!", "." },
   ["49f646642d40903e"] = { "Il futuro riserva molta morte e incertezza, non diversamente dal passato.", "." },
   ["49f66c6d1cecc229"] = { "Ho pagato il tuo prezzo, ⟦Gloom'rel=Furien'rel⟧. Ora insegnami i tuoi segreti!", "." },
+  ["49f8afb56967eaf9"] = { "Signore e signori, un nuovo sfidante desidera debuttare sul ring.", "." },
   ["49f9248ee79d3593"] = { "Quelle bestie schifose sono dappertutto.\n\nSe preferisci cacciare all'aperto, la maggior parte la troverai attorno a ⟦Plaguewood=Malaselva⟧ e ⟦Terrordale=Valterrore⟧, con una buona concentrazione nella Galleria dell'Orrore Brulicante. È probabile che compaiano anche in quasi ogni accampamento del Flagello nelle ⟦Eastern Plaguelands=Terre Infette Orientali⟧.\n\nSe invece ami esplorare i sotterranei con tenacia, ne troverai parecchie a Stratholme e alcune della varietà necrodemone a Scholomance.", "." },
 })

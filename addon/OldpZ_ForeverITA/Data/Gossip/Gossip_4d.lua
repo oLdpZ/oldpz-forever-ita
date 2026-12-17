@@ -47,7 +47,9 @@ WFJ.Data.add("gossip", {
   ["4dd0eb89c5ee90aa"] = { "Ma certo, {name}. Hai l'aria di una persona fidata... Affidabile! Lo capisco a un miglio di distanza...\n\nComunque, tornando a quello che dicevo. Per fare l'⟦Videre Elixir=Elisir Videre⟧ serve una pianta di Evoroot. Il resto degli ingredienti è roba da poco, davvero, ma l'Evoroot, beh, quella può essere un po' difficile da trovare.", "." },
   ["4dde5c252191bbbc"] = { "Ecco, {name}. Prendi un Forziere di Casse di Contenimento e un Canto della Manifestazione. Ti serviranno per la tua missione.", "." },
   ["4ddfdb6bd4d3ec3a"] = { "Ti ha mandato giù da me la mia dolce Kali? È la luce dei miei occhi.", "." },
+  ["4de119d70d75fa4d"] = { "Sei pien<o/a> di bruciature. Come hai fatto?", "." },
   ["4dec125cbdbcef82"] = { "Siamo sotto assedio! All'armi! Uccidete questo {name}!", "." },
   ["4df269e7ade06f40"] = { "Forse non lo sai, ma oltre a essere un abile sarto, Jormund è anche un ammazzagiganti! Beh, deve aver sentito alcuni di noi scambiarsi storie quando ha urlato di averne uccisi sette in un colpo solo!\n\nDovresti fargli visita al suo negozio, sul lato nord della ⟦Great Forge=Grande Forgia⟧, e vedere se ti racconta la storia!", "." },
   ["4df6683b3161627b"] = { "%s scambia qualche parola sommessa con {name} e <gli/le> consegna un piccolo oggetto.", "." },
+  ["4dfa06748c6e7771"] = { "Abbiamo perso molti dei nostri cercando di mantenere le posizioni. Forse questo basta per fare progressi ed eliminare la loro presenza una volta per tutte.", "." },
 })

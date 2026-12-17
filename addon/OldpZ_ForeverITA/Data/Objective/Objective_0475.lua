@@ -3,6 +3,9 @@ local _, WFJ = ...
 WFJ.Data.add("objective", {
   [475002] = { "Completa 3 campi di battaglia nella ⟦Warsong Gulch=Forra dei Cantaguerra⟧", 0x932860bb, "." },
   [475012] = { "Uccidi 25 giocatori nella ⟦Warsong Gulch=Forra dei Cantaguerra⟧", 0x6757253f, "." },
+  [475013] = { "Completa 3 campi di battaglia nel ⟦Arathi Basin=Bacino d'Arathi⟧", 0xa98e93bc, "." },
+  [475014] = { "Uccidi 25 giocatori nel ⟦Arathi Basin=Bacino d'Arathi⟧", 0xa5edc350, "." },
+  [475015] = { "Completa 3 campi di battaglia nelle Isole dei ⟦Darkspear=Lanciascura⟧", 0x983a6bff, "." },
   [475024] = { "Impara: ⟦Apprentice Riding=Apprendista in Equitazione⟧", 0x90bd4f18, "." },
   [475063] = { "Ingranaggi sinistro e destro regolati", 0xcd70dfd6, "." },
   [475072] = { "Seme di spina piantato vicino alla torre di deposito", 0xb5563293, "." },

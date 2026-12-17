@@ -21,7 +21,7 @@ WFJ.Data.add("gossip", {
   ["f64a38d679891c06"] = { "Pericolo? Non ci sono state segnalazioni di niente del genere. E i nostri cavalieri delle viverne sono troppo occupati per perdere tempo a inseguire storie di fantasmi.", "." },
   ["f64af4a53ee70a4c"] = { "Il mio sogno è servire un giorno ai tuoi ordini, <padrone/padrona> {name}. Sempre che tu mi giudichi mai all'altezza di simili cose...", "." },
   ["f64cfee276a1a590"] = { "La tua sfida è fallita!", "." },
-  ["f6510123edb3c379"] = { "Dovremo lavorare sulle tue abilità furtive, {class}. Ti ho sentito arrivare appena hai messo piede sull'altopiano.", "." },
+  ["f651a4c1b145dca8"] = { "Le persone che hai ucciso erano civili. Ciò che hai fatto è aberrante.", "." },
   ["f652f6b91595bf6e"] = { "Solo i giusti saranno salvati da ciò che sta per venire! Morte ai miscredenti!", "." },
   ["f653239efcfa4c0e"] = { "Dov'è l'acqua, Emma? Prendi l'acqua, Emma? Se non fosse per me, quella gente non saprebbe nemmeno che aspetto ha l'acqua.", "." },
   ["f655cb5b7f756ef3"] = { "⟦Razorfen Kraul=Gallerie di Lamaspina⟧", "." },
@@ -30,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["f677deaa0a786e8c"] = { "Allora perché sei qui? Cosa dovremmo fare, se non c'è speranza?", "." },
   ["f679880d04edb4e7"] = { "Questo mi piace sentire!", "." },
   ["f679881a04edb4f4"] = { "Così mi piace.", "." },
+  ["f67cf8e3945bc8d3"] = { "Addio, discepoli del magifabbro.", "." },
   ["f681118120d19ae8"] = { "Ben fatto!", "." },
   ["f68438145a50f09b"] = { "L'Elfo della Notte giace immobile, con numerose ferite e un'alterazione del colorito tipica di chi soffre per un avvelenamento.", "." },
   ["f689a251bac256b3"] = { "Noi difendiamo. Noi resistiamo. Noi mostriamo che siamo una cosa sola. Uniti. Noi distruggiamo. Il loro dio cadrà.", "." },
@@ -51,5 +52,6 @@ WFJ.Data.add("gossip", {
   ["f6ee09b0247875c3"] = { "Mmmh... SENTO ODORE DI CIBO!", "." },
   ["f6f3fc2231b4166d"] = { "Oh, basta con questi discorsi folli, nuotatori. Spaventerete i pochi clienti che abbiamo con le vostre storie di fantasmi da ubriachi!", "." },
   ["f6f5b95ae5b636a5"] = { "Ti porgo i miei cordiali saluti, {race}. Ti sei allontanat<o/a> parecchio dai sentieri battuti solo per parlare con qualcuno che vive in una caverna. Confido che ci sia una ragione per questa visita strana, eppure non imprevista. Sì?", "." },
+  ["f6fb03d8b69e394e"] = { "Brill è da questa parte. Continuiamo a muoverci.", "." },
   ["f6fddae86839a7b4"] = { "Manca ancora molto, {name}?", "." },
 })

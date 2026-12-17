@@ -23,6 +23,7 @@
 {"id": "4357101097d98707", "field": "text", "en": "I'm far too busy to be playing 'guess the smell' with you, $r. State your business or get out of my sight!", "hash": "4357101097d98707", "src": "vmangos@13b49dc"}
 {"id": "4363f24e0fc620ef", "field": "text", "en": "Do not trouble me, recruit. Submit yourself to Commander Cyclas or Skypriest Aanders if your hands are idle.", "hash": "4363f24e0fc620ef", "src": "forever-vo@025070f", "npcs": [252068]}
 {"id": "4366e6c07f9643f8", "field": "text", "en": "Jeztor's coming for you, Stormpike!", "hash": "4366e6c07f9643f8", "src": "vmangos@13b49dc"}
+{"id": "436f10e2dec37751", "field": "text", "en": "Ooh, looks like somebody ruffled old Buzzbeak's feathers.", "hash": "436f10e2dec37751", "src": "collector@1.60.1.71139"}
 {"id": "437280c13549b9b1", "field": "text", "en": "We need more wolves! Come to the stables and help!", "hash": "437280c13549b9b1", "src": "vmangos@13b49dc"}
 {"id": "43740eb78425d500", "field": "text", "en": "The village of Dolanaar atop Teldrassil is home to Elder Bladeleaf.", "hash": "43740eb78425d500", "src": "vmangos@13b49dc"}
 {"id": "437500bc404c8a7d", "field": "text", "en": "%s emerges from the log hovel and catches you tampering with the grain stores!", "hash": "437500bc404c8a7d", "src": "vmangos@13b49dc"}
@@ -48,6 +49,7 @@
 {"id": "43d26914a5849adf", "field": "text", "en": "We do not have much time; double your efforts.", "hash": "43d26914a5849adf", "src": "collector@1.60.1.70938"}
 {"id": "43d86777bfd306e1", "field": "text", "en": "Our fates lie ahead...", "hash": "43d86777bfd306e1", "src": "vmangos@13b49dc"}
 {"id": "43db7a267f63bdd8", "field": "text", "en": "We must focus if we are to spawn our dragonflight!", "hash": "43db7a267f63bdd8", "src": "vmangos@13b49dc"}
+{"id": "43df306eba5239b2", "field": "text", "en": "Thank you for your care.", "hash": "43df306eba5239b2", "src": "collector@1.60.1.71139"}
 {"id": "43e049092393e40a", "field": "text", "en": "Rise, servants of the Nightmare! Rise and destroy this world! Let there be no survivors...", "hash": "43e049092393e40a", "src": "vmangos@13b49dc"}
 {"id": "43e8edf00728577b", "field": "text", "en": "%s lays an egg!", "hash": "43e8edf00728577b", "src": "vmangos@13b49dc"}
 {"id": "43f313a38df56747", "field": "text", "en": "Our defenses are failing!  By the light we must prevail!", "hash": "43f313a38df56747", "src": "vmangos@13b49dc"}

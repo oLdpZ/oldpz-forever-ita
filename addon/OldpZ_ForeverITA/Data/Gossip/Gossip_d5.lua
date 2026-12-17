@@ -31,6 +31,7 @@ WFJ.Data.add("gossip", {
   ["d5815ba064d5a476"] = { "Mennet ha detto che dovevo chiederti un set di Strumenti dei Ladri.", "." },
   ["d583b52c44a6f1d0"] = { "Che c'è? Non vedi che ho da fare?", "." },
   ["d584b29e5afa1efd"] = { "Le nostre antiche terre si trovano nel nordest dei Regni Orientali. Prendeva il nome da Lordain in persona, ed era un tempo un regno fiero e potente. La sua storia è ricca e offre molte lezioni a nobili e re rampanti. Uno dei suoi momenti determinanti fu l'aiuto alla fondazione dell'⟦Alliance=Alleanza⟧ che conosciamo oggi.\n\nPurtroppo la sua storia è anche oscura, e i suoi attuali abitanti ne profanano le terre giorno dopo giorno. C'è ancora molto di importante nelle rovine che ora si trovano sopra ⟦Undercity=Sepulcra⟧, ma è una follia tentare quel viaggio e aspettarsi di tornare ancora tra i vivi.", "." },
+  ["d59b71d5448be31b"] = { "Conosco un solo modo per portare le cose nel regno degli spiriti, {race}, ma di sicuro tu saprai inventarti qualcosa di meglio.", "." },
   ["d59bf460d552fa53"] = { "Vendo stoffa, e questo è il mio saluto predefinito.", "." },
   ["d5ad7e0c0adcd9a9"] = { "<Allontanati dal cavallo scheletrico.>", "." },
   ["d5add6a068b92bf8"] = { "%s sfoglia le pagine del libro.", "." },

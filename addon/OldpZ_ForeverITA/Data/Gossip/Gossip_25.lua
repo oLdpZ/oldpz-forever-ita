@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["250008c5e959183f"] = { "Cosa sai dirmi dell'ippogrifo ⟦Sharptalon=Grinfiafina⟧?", "." },
   ["2505aee721f2c6b5"] = { "Be', sembra che abbiamo raccolto tutto ciò che servirà all'⟦Alliance=Alleanza⟧; ora aspettiamo solo l'⟦Horde=Orda⟧. Credo che tra poco andrò a vedere se c'è un gelato di Tigule & Foror nei paraggi.", "." },
+  ["250e945976156355"] = { "Per gli spiriti, che pesca! Giù il cappello, {class}. Sei davvero <un/una> maestr<o/a> del mare.", "." },
   ["2513e3218b19ea37"] = { "Questo era il Brandicenere, folle! Mentre il Flagello cominciava a materializzarsi intorno a noi, la lama di Mograine prese a brillare... a vibrare... il giovane Mograine lo avrebbe preso come il segnale per fuggire. Si gettarono su di noi con una fame come non ne avevo mai vista. Eppure...", "." },
   ["251d6343c74c3b5c"] = { "So che stavolta funzionerà... I miei ultimi 13 tentativi erano solo prove!", "." },
   ["2524e4457a3e6a1e"] = { "Salve! È un piacere conoscerti!\n\nVedo che hai un buono speciale. Dammelo e ti offrirò qualcosa in cambio.", "." },
@@ -18,7 +19,6 @@ WFJ.Data.add("gossip", {
   ["25629ad2d58e52e0"] = { "Va' con le benedizioni di Al'Akir. Ma bada: chi si avvicina ai fedeli del Signore del Vento con false intenzioni affronterà presto la Sua ira.", "." },
   ["2575388d3fa83af2"] = { "Benvenut<o/a> alle Scuderie Chiarosole!", "." },
   ["2578d91ce6c6c683"] = { "La magia attira %s!", "." },
-  ["257942dcdb3c2a2f"] = { "<Molkar sbircia nella borsa. Un sorrisetto gli increspa le labbra e svanisce solo per un attimo quando scorge un totem palesemente falso. Fa finta di non vederlo.>\n\nNon so cosa abbia spinto un estraneo a portare un simile dono al nostro clan. È una grande fortuna per il nostro popolo, perché ultimamente il Clan Magram è stato insolitamente feroce.\n\nNon devi più muoverti con cautela nel nostro villaggio. Informerò Uthek, che parlerà con il Khan.", "." },
   ["257ec981239d870b"] = { "Sto per chiudere, comprate finché potete!", "." },
   ["257f859aec74893a"] = { "⟦Sentinels=Sentinelle⟧, difendetemi!", "." },
   ["258029e806ac748e"] = { "Devi avere reputazione Osannato presso gli elfi della notte di Darnassus prima che io ti insegni a cavalcare, {class}.", "." },

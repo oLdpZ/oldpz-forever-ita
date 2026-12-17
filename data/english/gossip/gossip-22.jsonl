@@ -1,4 +1,5 @@
 {"id": "2205f04b042d088d", "field": "text", "en": "Curse detected. Clearing.", "hash": "2205f04b042d088d", "src": "collector@1.60.1.70938"}
+{"id": "2206fd9b9b2a7260", "field": "text", "en": "Wha- where are you going?! We had a deal!! No, NO! You miserable mortal! YOU DOUBLE-CROSSED ME!! I'LL SEAR THE FLESH FROM YOUR MISERABLE BONES!", "hash": "2206fd9b9b2a7260", "src": "collector@1.60.1.71139"}
 {"id": "220f936943e19a5e", "field": "text", "en": "Well done, young rogue. Well done, indeed....", "hash": "220f936943e19a5e", "src": "vmangos@13b49dc"}
 {"id": "2213664152c6b268", "field": "text", "en": "Okothos will train you, $n.", "hash": "2213664152c6b268", "src": "vmangos@13b49dc"}
 {"id": "221732b87fd9d720", "field": "text", "en": "Guse? Jeztor? Are they... flat spin?? Seas of Southshore??", "hash": "221732b87fd9d720", "src": "vmangos@13b49dc"}
@@ -12,6 +13,7 @@
 {"id": "2248dbd6eebc7312", "field": "text", "en": "If I can get the proper ingredients, we can create some explosives that will not only allow me to damage the Venture's Co.'s operations, but also cause a distraction.$B$BI know you're impressed, but it gets better... I'll tell you more soon enough.", "hash": "2248dbd6eebc7312", "src": "vmangos@13b49dc"}
 {"id": "225312a647bfb1a1", "field": "text", "en": "I could use a drink and some rest myself.  You'll find it right in the northwest corner of Razor Hill.  Say hi to Innkeeper Grosk for me.", "hash": "225312a647bfb1a1", "src": "vmangos@13b49dc"}
 {"id": "2253a57280bff35d", "field": "text", "en": "Hahaha, your guards no match for Scourge!", "hash": "2253a57280bff35d", "src": "vmangos@13b49dc"}
+{"id": "2253c3636fb21c3c", "field": "text", "en": "Well, here we are...", "hash": "2253c3636fb21c3c", "src": "collector@1.60.1.70938"}
 {"id": "225446e72ade1edb", "field": "text", "en": "What kin I do for ye, $n?", "hash": "225446e72ade1edb", "src": "vmangos@13b49dc"}
 {"id": "2255615801ce3085", "field": "text", "en": "I'm in the middle of a very important task.  Prospector business.  Unless you have something equally important to say, which I doubt, then you'll have to excuse me.", "hash": "2255615801ce3085", "src": "vmangos@13b49dc"}
 {"id": "225e6b022042c26e", "field": "text", "en": "Drink this, it will help.", "hash": "225e6b022042c26e", "src": "vmangos@13b49dc"}
@@ -34,6 +36,7 @@
 {"id": "22caaa705eca4eaa", "field": "text", "en": "Silence, servant! Vengeance will be mine! Death to Stormwind! Death by chicken!", "hash": "22caaa705eca4eaa", "src": "vmangos@13b49dc"}
 {"id": "22d6f1a626f5c459", "field": "text", "en": "If you want something done right, you send me to do it.", "hash": "22d6f1a626f5c459", "src": "collector@1.60.1.70888", "npcs": [258023]}
 {"id": "22e176cf0c106888", "field": "text", "en": "Get a rope!", "hash": "22e176cf0c106888", "src": "vmangos@13b49dc"}
+{"id": "22e50fba1bc23bf3", "field": "text", "en": "I dreamed of joining the Kirin Tor ever since I was a little boy. But this is not what I had in mind!", "hash": "22e50fba1bc23bf3", "src": "collector@1.60.1.71139", "npcs": [275210]}
 {"id": "22e899d1750412b6", "field": "text", "en": "Well hello there ladies. Heard about the new plague?", "hash": "22e899d1750412b6", "src": "vmangos@13b49dc"}
 {"id": "22e92603ceeba523", "field": "text", "en": "I have lost my Kris of Unspoken Names. Are you able to replace it for me?", "hash": "22e92603ceeba523", "src": "vmangos@13b49dc"}
 {"id": "22eac5b1bebdcc1f", "field": "text", "en": "%s reaches out towards Captain Beltis as he falls.", "hash": "22eac5b1bebdcc1f", "src": "vmangos@13b49dc"}

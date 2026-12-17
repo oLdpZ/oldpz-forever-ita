@@ -55,5 +55,6 @@ WFJ.Data.add("gossip", {
   ["41edfcd55e90ace4"] = { "<Benvenuto/Benvenuta> allo ⟦Steelgrill's Depot=Scalo di Grigliafredda⟧!", "." },
   ["41f46cb4b9c62073"] = { "Conoscerai il rifugio che solo la morte può offrire...", "." },
   ["41f59cfe906685ed"] = { "Ah, guarda che ora è! Devo tornare al mio posto... lassù.", "." },
+  ["41f9424f83d8b29f"] = { "Il regno di Dalaran, un tempo fiorente e fiero, andò incontro a un triste destino quando arrivò la Legione Infuocata. Il potente Kirin Tor non esitò a riportare la città dei maghi al suo antico splendore. Le sue guglie torreggianti gettano un'ombra perfino sulla montagna più alta di Alterac.\n\nLa barriera arcana che proteggeva la città e i suoi abitanti ha assolto il suo scopo e, sebbene la città non abbia ancora aperto i confini a tutti gli alleati, tende una mano accogliente a chiunque sia disposto ad aiutarla a rifiorire nella sua maestà.", "." },
   ["41fa5c689eb6df14"] = { "Oh, adesso si fa sul serio! Pensavi che anch'io fossi senza compagnia, eh?!", "." },
 })

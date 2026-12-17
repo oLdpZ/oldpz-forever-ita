@@ -31,6 +31,7 @@ WFJ.Data.add("gossip", {
   ["e57b8d0280bf2cf0"] = { "Senti il richiamo della caccia, {class}? Devi ascoltare con attenzione, ma il richiamo viene dal profondo di te. Viene dal profondo di tutti noi.", "." },
   ["e57f9d65bff20883"] = { "Dove pensavi che fosse il maestro delle viverne? Va' in cima alla Sky Tower nella ⟦Valley of Strength=Valle della Forza⟧!", "." },
   ["e581a55da6659009"] = { "Non posso mostrarti come controllare un'ombra del Vuoto finché non ne avrai sottomessa una.", "." },
+  ["e5928381580f8c75"] = { "Il mastro pescatore Escastorta ha fatto popolare queste acque di tastyfish di alta qualità per poter tenere il suo torneo settimanale.\n\nIo? Sono qui per consegnare i premi! Che tu vinca o che tu abbia solo qualche tastyfish d'avanzo, sono la ragazza giusta.", "." },
   ["e593ad53b09df6bc"] = { "Cosa? Vuoi dire che questo non riesci a ucciderlo con le tue sole forze?", "." },
   ["e599f76ad5659214"] = { "Credi di poterci evocare? Siamo noi che evochiamo, non tu! Ti pestiamo per bene per questo e ti succhiamo il midollo dalle ossa!", "." },
   ["e59d3aba546b43ad"] = { "Ti serve un'illusione?\n\nSe la tua illusione dovesse svanire nel bel mezzo della tua missione, torna da me e ti ridarò il travestimento.\n\nSe dovessi fallire nelle tue imprese, non arrenderti! Torna da me. Ti aiuterò finché non avrai completato i tuoi obiettivi.", "." },

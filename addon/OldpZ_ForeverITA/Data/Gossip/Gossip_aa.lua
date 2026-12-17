@@ -46,6 +46,7 @@ WFJ.Data.add("gossip", {
   ["aaba3d1f901064e8"] = { "Questo chiaro di luna ti porterà a ⟦Ironforge=Forgiardente⟧. Ma chi vorrebbe lasciare questa festa?", "." },
   ["aac0240547a347fe"] = { "Tutti noi, lavorando insieme, abbiamo compiuto una grande impresa. Ora ce ne attende una ancora più grande. Aspettiamo solo che l'Orda completi le sue raccolte e poi affronteremo insieme i Silitidi e i loro padroni.", "." },
   ["aacfb5cab16a76ce"] = { "Ma suo figlio è morto.", "." },
+  ["aad2f789c68d7920"] = { "Il lavoro per ricostruire e guarire Hyjal comincia dentro di noi. Non possiamo percorrere questa vetta con il veleno nel cuore o la vendetta nella mente.\n\nSi spreca molta energia nel tentativo di eguagliare la furia di un nemico.\n\nCosa possiamo fare per sciogliere le vecchie ferite e aiutare a risanare questa terra?", "." },
   ["aad4769c0344732e"] = { "Ben fatto! Da qui in poi dovrei farcela senza aiuto. Ricordati di parlare con Delgren quando torni all'⟦Maestra's Post=Accampamento di Maestra⟧, a ⟦Ashenvale=Valtetra⟧.", "." },
   ["aad78abfa10ba7f6"] = { "Ok, al lavoro!", "." },
   ["aae0a55d50c2df33"] = { "Insetti!", "." },

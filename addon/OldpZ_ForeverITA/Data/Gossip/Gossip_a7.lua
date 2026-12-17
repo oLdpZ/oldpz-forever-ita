@@ -12,6 +12,7 @@ WFJ.Data.add("gossip", {
   ["a7370b86067de9ff"] = { "Il Forte di ⟦Nethergarde=Guardiafatua⟧ ha sempre bisogno di altre provviste: provviste per aiutare i nostri maghi nelle loro ricerche, e provviste per tenere i nostri difensori in perfetta forma per combattere.", "." },
   ["a7372c04315d0679"] = { "Nessun motivo, grazie, Alvarion. Vorrei chiederti un'altra cosa.", "." },
   ["a737bdadcacfef5c"] = { "Fammi installare questi Ingranaggi Giromeccanici e Ingranaggi Stabilizzatori, e poi accendiamo il Recombobulator.", "." },
+  ["a746f2a4d45abb4d"] = { "<Il cavallo nitrisce piano mentre ti avvicini.>", "." },
   ["a747f3db4f0edd9d"] = { "Grazie, {name}. Che la Luce ti benedica, <fratello/sorella>, e guidi il tuo cammino.", "." },
   ["a748415fa65fae51"] = { "Barnil, mi sa che ho perso il Capitolo I.", "." },
   ["a7533681c2c3ed25"] = { "Vuoi imparare a usare un'arma, eh? Be', non startene lì a bocca aperta, parla, <ragazzo/ragazza>!", "." },

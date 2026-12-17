@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["a103213413e3b0c4"] = { "Temo che stia arrivando qualcosa di oscuro.", "." },
+  ["a103b70d591a55fc"] = { "Buona fortuna a entrambi, ma soprattutto a Kronk.", "." },
   ["a1065ac42f4f0683"] = { "Voglio unirmi a un gruppo diretto in questa spedizione. <Questa scelta ti metterà in coda alla pietra dell'incontro>", "." },
   ["a109d7b9158efdb9"] = { "Libertà! Finalmente le mie catene sono spezzate!", "." },
   ["a10a988922243366"] = { "Eva, ho perso la Spectral Essence. Me ne serve un'altra.", "." },
@@ -54,7 +55,9 @@ WFJ.Data.add("gossip", {
   ["a1b8347a468c71db"] = { "Allora, vediamo se ho capito bene. Hai messo il frammento dello scettro che ⟦Anachronos=Anacronos⟧ aveva affidato al tuo Stormo dentro un pesciolino creato da te, e adesso ti aspetti che io costruisca una... una boa di arcanite o qualcosa del genere... per stanare il tuo pesciolino? E magari attirarmi l'ira di un Signore degli Elementi? Mi sfugge qualcosa? Magari devo farlo senza vestiti, durante un'eclissi di sole, in un anno bisestile?", "." },
   ["a1bb0a9ca31ec3b7"] = { "%s pianta i semi del frutto.", "." },
   ["a1bbaddf51e96718"] = { "Ah, salve. Hai l'aria di chi ha una domanda per me.", "." },
+  ["a1bc7ade22944c11"] = { "Mi delude profondamente sapere che Wrynn è stato ucciso nel tentativo di fuga... un tentativo che non avresti mai dovuto permettere.\n\nDiscuteremo del tuo fallimento quando tornerò dai Regni Orientali, ma per ora è tempo di ritirarsi dall'isola. Per fortuna non ci serve più il re vivo per la prossima fase del nostro piano.\n\nUccidi i prigionieri. Non lasciare traccia della vostra presenza laggiù. Ah, ed elimina anche i Defias. Hanno fatto il loro dovere.", "." },
   ["a1bf13b43157a5aa"] = { "Le ⟦The Barrens=Savane⟧, con il loro sole cocente e gli abitanti ostili, sono il posto perfetto per mettere alla prova la tua forza e la tua tempra.", "." },
+  ["a1c3ee8f1bf96f1c"] = { "Cosa offri?", "." },
   ["a1c856836e5784eb"] = { "Grurk stupido? Tu prova aprire scatola! Forse tu furbo come gnomo???", "." },
   ["a1ef3baeb9b0e807"] = { "Piano! Ci stavo arrivando!\n\nDunque eccolo lì, ritto in piedi con tutto quel sangue e quelle budella che gli colavano addosso, quando chi ti arriva?\n\nI Ferroscuro! Non hai sentito una parola di quello che ho detto??\n\nBeh, i Ferroscuro sono un po' più furbi di quegli orchi ⟦Blackrock=Roccianera⟧. Sono arrivati preparati. E per preparati intendo che erano circa 300... *hic* scusa.", "." },
   ["a1fc4a83c10df844"] = { "Saluta il mio piccolo amico.", "." },

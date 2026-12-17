@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["28de61b30d49dee0"] = { "Le mie ossa sono deboli, i miei occhi vedono solo oscurità e il mio corpo sente solo dolore; ma va bene così, perché la mia volontà è mia.", "." },
   ["28e1c40960d1c573"] = { "Mortale incosciente!", "." },
   ["28e5daf7fb0dca0f"] = { "<L'etichetta del meccatrotto riporta:\n\nCrimson-Blastdasher XL 300. Ora con più aderenza sui terreni e un nuovo, elegante colore!>", "." },
+  ["28e9f180ed178514"] = { "Jereman, cosa pensi degli altri Dei Selvatici?", "." },
   ["28f00bd562a8b78d"] = { "Bene, sei arrivat<o/a>. Non abbiamo molto tempo. Sei pront<o/a>?", "." },
   ["28f3f62a99478c78"] = { "⟦Azure Templar=Templare di Zaffiro⟧! Possiedo il tuo stemma di richiamo. Rispondi alla mia chiamata!", "." },
   ["28f4f57a46522564"] = { "Salute, {name}. Come procedono le tue ricerche nel demoniaco e nell'arcano? Hai scoperto qualche oscuro segreto di recente?", "." },

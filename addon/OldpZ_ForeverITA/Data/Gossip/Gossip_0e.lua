@@ -19,6 +19,7 @@ WFJ.Data.add("gossip", {
   ["0e6b07ab0fcac51d"] = { "L'anziano Barbabronzea si trova a ⟦Ironforge=Forgiardente⟧, la dimora ancestrale dei Barbabronzea.", "." },
   ["0e74d0bfb73b4136"] = { "Aaahhh... Un'altra gloriosa vittoria per l'⟦Horde=Orda⟧!", "." },
   ["0e751740f689b1db"] = { "Oh, lo farò, amico mio. Lo farò senz'altro. Abbi cura di te anche tu.", "." },
+  ["0e798a0aaeb3ce12"] = { "Ehi! Sarà bello stapparla più tardi!", "." },
   ["0e87d25f5c43a30d"] = { "I Sabbiafurente regnano supremi!", "." },
   ["0e88a2ffae0bf6f3"] = { "Ah, la libertà dal terribile incubo! Ti ringrazio, mio fedele Discepolo, insieme ai tuoi coraggiosi compagni.", "." },
   ["0e895246a20cfcee"] = { "Vivranno, se non altro per vedere i frutti del loro lavoro: la distruzione e il caos che di certo seguiranno quando la legione di ⟦Blackrock=Roccianera⟧ invaderà la gola.", "." },

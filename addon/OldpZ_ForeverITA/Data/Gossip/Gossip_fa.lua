@@ -25,6 +25,7 @@ WFJ.Data.add("gossip", {
   ["fa66496542f847fe"] = { "Sogni?", "." },
   ["fa67522c3f7ccc01"] = { "Abbattere le barriere? Le barriere sono cadute da giorni, sciocchi. No, sto solo accendendo un faro... perché i veri servitori di Al'Akir lo seguano.", "." },
   ["fa6ee2b2b8b93afb"] = { "%s corre dagli altri operai del ponte, ansimando.", "." },
+  ["fa6f73ae5ead31fb"] = { "<La puzzola soffia e sprigiona tutt'intorno un odore pungente mentre batte in ritirata.>", "." },
   ["fa708549b595ec43"] = { "Ehi! Che succede?", "." },
   ["fa722cfa8b32e5fe"] = { "Grazie! Grazie, <sacerdote/sacerdotessa>. Ora posso affrontare quei wendigo con la Luce dalla mia parte!", "." },
   ["fa7470b7748fc6a3"] = { "Le creature di ⟦Winterspring=Fontefredda⟧ sono un buon punto da cui cominciare.\n\nPerò potrebbero esserci anche altri posti dove cercare...", "." },

@@ -20,6 +20,7 @@ WFJ.Data.add("gossip", {
   ["8466e0cb96c89741"] = { "Sto per fare a pezzi {name}.", "." },
   ["846c913423739963"] = { "Lysta, evoca i prigionieri non morti.", "." },
   ["8474c47c689bcca5"] = { "Noi volere vilsegugio come famiglio. Noi dare da mangiare e trattare bene e insegnare a riportare legnetto. Tu trova stregoni in ⟦Magic Quarter=Quartiere della Magia⟧, su anello esterno di città.", "." },
+  ["8476969c15574c3d"] = { "Ehilà, amico! Che bello vedere una faccia amica in mezzo a tutto questo pantano. Comunque, mi sa che ti farebbe comodo qualche moneta in più. Che ne dici?", "." },
   ["847c1c5beaf9fd2f"] = { "Bah! Prima di arrivare a tiro del vecchio Trollplow saresti già <ridotto/ridotta> in macerie!", "." },
   ["84876ebd8bd82c81"] = { "Ah, <sacerdote/sacerdotessa>, capiti proprio al momento giusto. Ti ringrazio.", "." },
   ["84936fd1f6fe7f03"] = { "Ecco un po' di Unguento per Piante Cenariano: per questo mi basta una sola Lesser Nether Essence, {name}. L'essenza è di gran lunga la cosa più potente che io possa usare per trasformare le spade in aratri, per così dire. Se ti serve altro unguento, mi trovi qui!", "." },

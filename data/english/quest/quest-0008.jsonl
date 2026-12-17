@@ -360,7 +360,7 @@
 {"id": 8183, "field": "progress", "en": "$N, the reek of an evil soul surrounds you.  Have you been cursed by the Soulflayer?", "hash": "a530809b3ba29c51", "src": "vmangos@13b49dc"}
 {"id": 8183, "field": "completion", "en": "Ah, the Heart of Hakkar.  So the Soulflayer has been slain!  Our world is saved!$B$B$N, your service to us cannot be overstated.  You truly are a hero of this realm!", "hash": "af2be6fe5f80d9d8", "src": "vmangos@13b49dc"}
 {"id": 8193, "field": "title", "en": "Master Angler", "hash": "0e93896b320a74b7", "src": "wdb@1.60.1.70450"}
-{"id": 8193, "field": "progress", "en": "Today between 2pm and 4pm we have a contest to determine who the greatest angler of them all is!   Just be the FIRST PERSON to bring me 40 Tastyfish fished from the Tastyfish schools found along the coast of Stranglethorn before anyone else does and you will be declared the Master Angler! $B$B If you are not the first person to bring me 40 fish, my apprentice here will still reward you with money for each 5 Tastyfish you bring her.$B$B Oh, and don't delay, Tastyfish go bad quickly!\n", "hash": "17676055dbca5203", "src": "vmangos@13b49dc"}
+{"id": 8193, "field": "progress", "en": "Every Sunday, we have a contest to determine the greatest anglers of them all! Just be among the FIRST 250 PEOPLE to bring me some Tastyfish fished from the Tastyfish schools found along the coasts of Stranglethorn and you will be declared a Master Angler!$B$BIf you're too slow, my apprentice here will still reward you with money for some Tastyfish you bring her.$B$BOh, and don't delay, Tastyfish go bad quickly, so don't even think about holding onto them for next week!", "hash": "d427bb51e19494b7", "src": "collector@1.60.1.71139"}
 {"id": 8193, "field": "completion", "en": "Hurry up and turn those in if you want to be declared the Master Angler!  I have been standing around here for HOURS with nothing to eat!   Hand those suckers over!", "hash": "25300c551e6681fc", "src": "vmangos@13b49dc"}
 {"id": 8195, "field": "title", "en": "Zulian, Razzashi, and Hakkari Coins", "hash": "55f547c2f12cd527", "src": "wdb@1.60.1.71037"}
 {"id": 8201, "field": "title", "en": "A Collection of Heads", "hash": "d1be34355367cbd0", "src": "wdb@1.15.9.69722"}
@@ -372,6 +372,7 @@
 {"id": 8221, "field": "progress", "en": "*Whir* *Click*$B$B  I seek rare fish for Fishmaster Bluegill to catalogue.   If you bring me a Keefer's Angelfish, I will provide you with this fine reward. $B$B *Zzzap* *Whir*", "hash": "2cf7fe9fcc8afbcb", "src": "vmangos@13b49dc"}
 {"id": 8221, "field": "completion", "en": "*Whir* $B$B Identification of Keefer's Angelfish complete. $B$B Your Reward is now available. $B$B *click-click* *Bzzzz*", "hash": "c5570f3f862c4567", "src": "vmangos@13b49dc"}
 {"id": 8222, "field": "title", "en": "Glowing Scorpid Blood", "hash": "42c8c6cea28e9e0c", "src": "wdb@1.60.1.71037"}
+{"id": 8223, "field": "title", "en": "More Glowing Scorpid Blood", "hash": "f837e5ab2ede85b6", "src": "wdb@1.60.1.71346"}
 {"id": 8224, "field": "title", "en": "Rare Fish - Dezian Queenfish", "hash": "ddffff039061f63e", "src": "wdb@1.60.1.70450"}
 {"id": 8224, "field": "progress", "en": "*Whir* *Click*$B$B  I seek rare fish for Fishmaster Bluegill to catalogue.   If you bring me a Dezian Queenfish, I will provide you with this fine reward. $B$B *Zzzap* *Whir*", "hash": "3373cf5a271f9b98", "src": "vmangos@13b49dc"}
 {"id": 8224, "field": "completion", "en": "*Whir* $B$B Identification of Dezian Queenfish complete. $B$B Your Reward is now available. $B$B *click-click* *Bzzzz*", "hash": "955d8be494ce9269", "src": "vmangos@13b49dc"}
@@ -385,6 +386,7 @@
 {"id": 8227, "field": "completion", "en": "Why, you found my favorite measuring tape! I love this tape! I measured some of the biggest fish I ever caught with it...$B$BBut, I lost this tape in Zul'Gurub... you've been to Zul'Gurub? Did you see the fabled Gahz'ranka?$B$BWell... do you want to catch him?", "hash": "ccac2a233086a57d", "src": "vmangos@13b49dc"}
 {"id": 8228, "field": "title", "en": "Could I get a Fishing Flier?", "hash": "b9940f6d7827e2e5", "src": "wdb@1.60.1.71037"}
 {"id": 8229, "field": "title", "en": "Could I get a Fishing Flier?", "hash": "b9940f6d7827e2e5", "src": "wdb@1.60.1.71037"}
+{"id": 8229, "field": "completion", "en": "There be a Fishin Contest in Booty Bay this Sunday! Here are the rules for ya!", "hash": "a4fae08ee98684e1", "src": "collector@1.60.1.71139"}
 {"id": 8230, "field": "title", "en": "Collin's Test Quest", "hash": "fed429e70febde53", "src": "wdb@1.60.1.70450"}
 {"id": 8231, "field": "title", "en": "Wavethrashing", "hash": "44de0f035f2c7410", "src": "wdb@1.15.9.69722"}
 {"id": 8231, "field": "objectives", "en": "Bring 6 Wavethrasher Scales to Ogtinc in Azshara.  Ogtinc resides atop the cliffs northeast the Ruins of Eldarath.", "hash": "4d0a92ac74d38373", "src": "wdb@1.15.9.69722"}
@@ -829,12 +831,14 @@
 {"id": 8382, "field": "completion", "en": "War comes, $N, and with it comes untold horrors. You have done all that could be asked of you and for that you should be rewarded.$B$BShould this... this prophecy ever come to pass...$B$B<Geologist Larksbane turns pale.>$B$BThe future of us all could be at an end.$B$BThese armaments will prove invaluable to your campaign in this desert.", "hash": "7f77ec54b45d7466", "src": "vmangos@13b49dc"}
 {"id": 8383, "field": "title", "en": "Remember Alterac Valley!", "hash": "ea2379c421ace9ee", "src": "wdb@1.60.1.71037"}
 {"id": 8384, "field": "title", "en": "Claiming Arathi Basin", "hash": "637e1f39f9a30fbc", "src": "wdb@1.60.1.71037"}
+{"id": 8384, "field": "completion", "en": "Excellent work, $C! Your efforts will help to provide the Alliance with the resources it needs.", "hash": "2c5e6d7b0b5b0597", "src": "collector@1.60.1.71037"}
 {"id": 8385, "field": "title", "en": "Concerted Efforts", "hash": "3f0cde759d9ead6b", "src": "wdb@1.60.1.71037"}
 {"id": 8386, "field": "title", "en": "Fight for Warsong Gulch", "hash": "beadcb52038ad2ae", "src": "wdb@1.60.1.71037"}
 {"id": 8387, "field": "title", "en": "Invaders of Alterac Valley", "hash": "40e3f8880f3f38ff", "src": "wdb@1.60.1.71037"}
 {"id": 8388, "field": "title", "en": "For Great Honor", "hash": "9131d27ab62107c5", "src": "wdb@1.60.1.71037"}
 {"id": 8389, "field": "title", "en": "Battle of Warsong Gulch", "hash": "6925d5447401180f", "src": "wdb@1.60.1.71037"}
 {"id": 8390, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "wdb@1.60.1.71037"}
+{"id": 8390, "field": "completion", "en": "Excellent work, $N! As long as Arathi Basin stays under our control our supplies will be well stocked.", "hash": "3c72d78a1cd7d423", "src": "collector@1.60.1.70938"}
 {"id": 8391, "field": "title", "en": "Claiming Arathi Basin", "hash": "637e1f39f9a30fbc", "src": "wdb@1.60.1.71037"}
 {"id": 8391, "field": "completion", "en": "Excellent work, $C! Your efforts will help provide the Alliance with the resources it needs.", "hash": "c58d6fd2ae8db694", "src": "collector@1.60.1.70959"}
 {"id": 8392, "field": "title", "en": "Claiming Arathi Basin", "hash": "637e1f39f9a30fbc", "src": "wdb@1.60.1.71037"}

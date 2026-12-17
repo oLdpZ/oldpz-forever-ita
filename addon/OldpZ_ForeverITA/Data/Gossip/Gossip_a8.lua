@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["a88abadbc30af46b"] = { "Cos'è questo rumore?", "." },
   ["a88ca7cb776ae16c"] = { "Non abbocca niente....", "." },
   ["a892886186ad4819"] = { "Se tu non parla con Mizzle, tu non diventa re! Parla con Mizzle l'Astuto!", "." },
+  ["a8a1eb22a3b02b13"] = { "Noi... Viviamo... DI NUOVO.", "." },
   ["a8a520e8655729fb"] = { "Usurpatore?", "." },
   ["a8a59d52a5f2dbf4"] = { "Cosa!?", "." },
   ["a8a7efd1db1cc9eb"] = { "Silenzio! Credi che i nostri draghi appestati si schiuderanno e si addestreranno da soli?", "." },

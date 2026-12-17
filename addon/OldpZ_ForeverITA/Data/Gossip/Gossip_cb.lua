@@ -30,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["cb60e184345828fa"] = { "In realtà anch'io sto ancora imparando. L'esperta è Rhiannon. È lì, vicino alle casse. Puoi imparare molto da lei.", "." },
   ["cb6ec7510c3ca0c0"] = { "Non posso aiutarti finché non avrai appreso di più sulle basi. Torna da me quando sarai <pronto/pronta>.", "." },
   ["cb74f02ebf151f3d"] = { "Se non sapessi come stanno le cose, penserei che mi stai prendendo in giro, mortale; ma sì, è per lo più corretto. Puoi restare completamente <vestito/vestita>.", "." },
+  ["cb77915772f0e3ca"] = { "Se desideri imparare, dimostraci che sei qui per aiutare.", "." },
   ["cb82772153bd26a2"] = { "Continua, per favore.", "." },
   ["cb833365167dae8f"] = { "Il nostro maestro Malfurion resta perduto nel Sogno, {class}. La sua è la luce di un faro che ci indica la via, e dobbiamo fare tutto ciò che è in nostro potere per preservarla.", "." },
   ["cb8eb0440a902e7b"] = { "Il cibo! Ecco un argomento in cui posso affondare le zanne! Mi dicono che abbiamo messo in ghiaccio e da parte $2095w Controfiletti di Lupo su $2096w, $2102w Pinnagialla Maculato al Vapore su $2103w e $2105w Salmoni Impanati su $2106w.", "." },

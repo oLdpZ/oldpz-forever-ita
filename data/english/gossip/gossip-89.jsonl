@@ -18,6 +18,7 @@
 {"id": "894e010f6b140893", "field": "text", "en": "Thorfin Stoneshield came to us all the way from Ironforge to bring us his expertise in hunting.  If you don't mind breathing the smoke filled air of the Dwarven District then you'll find him at his house in the northeast area of the district.", "hash": "894e010f6b140893", "src": "vmangos@13b49dc"}
 {"id": "8954346868a93389", "field": "text", "en": "Anu'dorini Talah. Ru shallora enudoril.\n", "hash": "8954346868a93389", "src": "vmangos@13b49dc"}
 {"id": "89582086aa735f18", "field": "text", "en": "Welcome to the Lion's Pride Inn.  Make yourself at home!", "hash": "89582086aa735f18", "src": "vmangos@13b49dc"}
+{"id": "895b3ac38362a4f3", "field": "text", "en": "Are ye dull? Even \"allies\" keep secrets from each other. If this man really is the king, or knows where he is, Jaina will want to make sure she gets every bit of information she can out of him before she lets Stormwind in on what she's got.", "hash": "895b3ac38362a4f3", "src": "collector@1.60.1.71139", "npcs": [260271]}
 {"id": "8961ca8934e85fba", "field": "text", "en": "There's one in Orgrimmar.  Go north and talk to one of their grunts.", "hash": "8961ca8934e85fba", "src": "vmangos@13b49dc"}
 {"id": "896333d916d247f3", "field": "text", "en": "He's mine...", "hash": "896333d916d247f3", "src": "vmangos@13b49dc"}
 {"id": "8965394305f1b4af", "field": "text", "en": "Well, I'm off to the Gelkis.  They're not as dumb as the Maraudines, but they're more reasonable.", "hash": "8965394305f1b4af", "src": "vmangos@13b49dc"}
@@ -45,6 +46,7 @@
 {"id": "89e52da8df5c6eeb", "field": "text", "en": "Where the two lovers fell, a tree would bloom. The elves call it the heartswood. It will surely serve your ends.", "hash": "89e52da8df5c6eeb", "src": "vmangos@13b49dc"}
 {"id": "89e71d4fd3bf1eb8", "field": "text", "en": "Hail, $C! I'd welcome you to Stranglethorn...but this is not a welcome place.$B$BWe have dark matters to discuss. I pray the Light will guide us...", "hash": "89e71d4fd3bf1eb8", "src": "collector@1.60.1.70862", "npcs": [739]}
 {"id": "89eb0bbc0658b3e0", "field": "text", "en": "Though I find the cool grass which covers Teldrassil as good a bed as any, the beds which Saelienne keeps at the Inn in Craftsman's Terrace are quite suitable for those with a taste for luxury.", "hash": "89eb0bbc0658b3e0", "src": "vmangos@13b49dc"}
+{"id": "89ed5a29ab24d60e", "field": "text", "en": "As soon as I recover I will take flight for the summit. If I am able, I will find out what became of the other Wild Gods there. Be well, $N.", "hash": "89ed5a29ab24d60e", "src": "collector@1.60.1.71139"}
 {"id": "89edb16e93002123", "field": "text", "en": "I guess I'd better do something about this!", "hash": "89edb16e93002123", "src": "vmangos@13b49dc"}
 {"id": "89f37217f09cb1b0", "field": "text", "en": "Lady teach you make magic items.  She at inner ring of The Apothecarium.", "hash": "89f37217f09cb1b0", "src": "vmangos@13b49dc"}
 {"id": "89f51d47ff4fb16a", "field": "text", "en": "Hey, citizen!  You look like a stout one.  We guards are spread a little thin out here, and I could use your help...", "hash": "89f51d47ff4fb16a", "src": "vmangos@13b49dc"}

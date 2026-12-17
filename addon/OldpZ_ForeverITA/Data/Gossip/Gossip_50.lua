@@ -21,6 +21,7 @@ WFJ.Data.add("gossip", {
   ["5067b283d56d6030"] = { "Ti diamo il benvenuto al Castello di ⟦Stormwind=Roccavento⟧, cittadino.", "." },
   ["506d41844d8c249e"] = { "Cerchi addestramento nell'arte del combattimento armato?", "." },
   ["506f1064a78c71b9"] = { "Sappiamo perché?", "." },
+  ["506f9ed9260409ac"] = { "Far quadrare i conti è impossibile con tutti questi lavori! Di questo passo non apriremo mai.", "." },
   ["507c889f221aa5ef"] = { "Jin'rokh, mi serve aiuto per recuperare un pezzo della mia Vindicator's Battlegear.", "." },
   ["5084e1037f7e4dcc"] = { "Non sono qui per onore, {name}. Sono qui per l'orgoglio di un orco.\n\nSe non avessi respinto le avances di Belgrom, di certo sarei ancora a Orgrimmar a occuparmi di faccende serie.\n\nIl suo debole per le donne è noto a molte guerriere di Durotar, ma questo non gli impedisce di fare il seduttore.\n\nPer sua fortuna non ha insistito ancora a lungo con me: gli sarebbe mancato ben più delle dita delle mani.", "." },
   ["50893d2b328d942b"] = { "Noi sente e obbedisce.", "." },

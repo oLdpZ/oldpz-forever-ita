@@ -1,5 +1,8 @@
 {"id": 475002, "field": "text", "en": "Complete 3 Warsong Gulch Battlegrounds", "hash": "932860bbc9b790d8", "src": "wdb@1.60.1.71037"}
 {"id": 475012, "field": "text", "en": "Kill 25 players in Warsong Gulch", "hash": "6757253f456edd47", "src": "wdb@1.60.1.71037"}
+{"id": 475013, "field": "text", "en": "Complete 3 Arathi Basin Battlegrounds", "hash": "a98e93bc071a5df2", "src": "wdb@1.60.1.71346"}
+{"id": 475014, "field": "text", "en": "Kill 25 players in Arathi Basin", "hash": "a5edc3509e73a6ed", "src": "wdb@1.60.1.71346"}
+{"id": 475015, "field": "text", "en": "Complete 3 Darkspear Islands Battlegrounds", "hash": "983a6bff96a420f1", "src": "wdb@1.60.1.71346"}
 {"id": 475024, "field": "text", "en": "Learn: Apprentice Riding", "hash": "90bd4f1872f708fe", "src": "wdb@1.60.1.71427"}
 {"id": 475063, "field": "text", "en": "Left and right gears adjusted", "hash": "cd70dfd61f6fb3a8", "src": "wdb@1.60.1.71037"}
 {"id": 475072, "field": "text", "en": "Thorn seed planted near storage tower", "hash": "b556329383d72a97", "src": "wdb@1.60.1.71037"}

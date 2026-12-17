@@ -44,6 +44,7 @@ WFJ.Data.add("gossip", {
   ["b9dca4c04a838e95"] = { "Sì, mio signore.", "." },
   ["b9de3732a0afa032"] = { "Beh, eccomi qui. Ed è ora di tornare tra voi...", "." },
   ["b9edb4682b074a59"] = { "Non ho mai visto niente del genere. Nessuna perdita di concentrazione o di lucidità mentre il soggetto è dominato. Che cosa le hai fatto?", "." },
+  ["b9ee27f6c973968b"] = { "Un'altra vittoria per <il/la> <nostro/nostra> <impavido/impavida> sfidante! Oggi qui fuori è proprio un bagno di sangue.", "." },
   ["b9f6cf1a94a0f20c"] = { "Se vuoi seguire la via del ladro, è Syurna che cerchi. Dimora nell'⟦Cenarion Enclave=Enclave Cenariana⟧, scendendo il sentiero a spirale dentro l'albero più a occidente.", "." },
   ["b9fa9b1f944ce6c3"] = { "Argh! Cos'è stato? Non dovrebbe funzionare così!", "." },
 })

@@ -37,7 +37,7 @@ game version 1.60.x.
 - **Item and spell tooltips** and **interface text** (windows, buttons, menus, messages), using Blizzard's official Italian client text wherever it uses the same words as Forever.
 - **Names** of items, spells, zones, factions and NPCs, including above characters' heads and in the game's windows.
 
-In numbers: **5,848** quests, **11,809** NPC dialogue lines, **928** book pages, **208** letter pages, **10,677** item tooltips, **20,087** spell tooltips, **15,466** interface texts.
+In numbers: **5,868** quests, **12,152** NPC dialogue lines, **928** book pages, **208** letter pages, **10,677** item tooltips, **20,087** spell tooltips, **15,466** interface texts.
 
 ### <span style="color:#E8C77E;">Italian NPC voices</span>
 
@@ -99,7 +99,7 @@ This addon is made by a fan. It is not affiliated with or endorsed by Blizzard E
 - **Tooltip di oggetti e abilità** e **testi dell'interfaccia** (finestre, pulsanti, menu, messaggi), con il testo del client italiano ufficiale di Blizzard dove usa le stesse parole di Forever.
 - **Nomi** di oggetti, abilità, zone, fazioni e PNG, anche sopra la testa dei personaggi e nelle finestre del gioco.
 
-In numeri: **5.848** missioni, **11.809** righe di dialogo dei PNG, **928** pagine di libri, **208** pagine di lettere, **10.677** tooltip degli oggetti, **20.087** tooltip delle abilità, **15.466** testi dell'interfaccia.
+In numeri: **5.868** missioni, **12.152** righe di dialogo dei PNG, **928** pagine di libri, **208** pagine di lettere, **10.677** tooltip degli oggetti, **20.087** tooltip delle abilità, **15.466** testi dell'interfaccia.
 
 ### <span style="color:#E8C77E;">Voci italiane dei PNG</span>
 

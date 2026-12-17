@@ -30,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["7dc467cc277ce4a2"] = { "Tante vite dei Martelli Selvaggi perdute... intere famiglie cancellate...", "." },
   ["7dc64c54962ce411"] = { "%s agita il pugno per la frustrazione.", "." },
   ["7dd6621860f42ca4"] = { "%s si affretta verso la sua fioriera.", "." },
+  ["7dd95b01496f123b"] = { "Mi serve un volo in ippogrifo per lasciare Hyjal.", "." },
   ["7dddcd481f39c46e"] = { "Ogni speranza è perduta!", "." },
   ["7def6f7f1146c475"] = { "Dai, non mollarmi proprio adesso!", "." },
   ["7df8b1f7c6ecd095"] = { "Grazie mille... Da qui so tornare all'⟦Whitereach Post=Accampamento di Manto Bianco⟧. Mi raccomando, parla con ⟦Motega Firemane=Motega Crestardente⟧: magari riesci a convincerlo a non rimandarmi a casa.", "." },

@@ -49,6 +49,7 @@ WFJ.Data.add("gossip", {
   ["16d76d118578268e"] = { "A noi shen'dorei serve altra stoffa per rifornire le nostre scorte. Ogni tua donazione sarà messa a buon uso e accrescerà di certo la tua stima presso i Plasmatori di Venti.", "." },
   ["16ddd301e9f687cd"] = { "Vestiti!? Non ti serviranno a niente contro del buon acciaio! Bah, se sei proprio <sicuro/sicura> di voler fare <il/la> <sarto/sarta>, vai da Magar's Cloth Goods nel Drag.", "." },
   ["16e301eb52e3caa4"] = { "Temo di non avere nulla da insegnare a chi ha la tua esperienza. Ma non sei ancora alla fine della strada. Parla con Lucan Cordell, là dietro il bancone. Ti guiderà nella prossima fase del tuo viaggio.", "." },
+  ["16e7c678ea5de00e"] = { "Stavo... stavo andando a Lathar'Lazal a consegnare rifornimenti per l'ultima opera del fabbro magico quando... quando tutto si è fatto buio. Ricordo un ponte sopra di me che si incrinava... l'acqua che si riversava dai giardini pensili...\n\nDove... dove sono? Chi sei?", "." },
   ["16e7d84a2668ddb0"] = { "Ora è il tempo in cui l'anno è nuovo e la luna splende luminosa.\n\nÈ il nostro tempo... quello in cui gli antichi si risvegliano.", "." },
   ["16e80a3df89b9e7e"] = { "Noi entra in gilda? No? Ok, tu trova maestro di gilda su piattaforma est in ⟦Trade Quarter=Quartiere del Commercio⟧.", "." },
   ["16ede15083785b4f"] = { "Vincent! Tu e i tuoi miserabili simili non avrete più successo nel mettere in fuga me e i miei figli di quanto ne abbiano avuto quei pezzenti rimasugli del Kirin Tor.", "." },

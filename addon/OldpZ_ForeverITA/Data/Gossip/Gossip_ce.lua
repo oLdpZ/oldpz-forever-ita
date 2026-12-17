@@ -11,6 +11,7 @@ WFJ.Data.add("gossip", {
   ["ce2241a077ce24b0"] = { "La Torre di Brinarossa è sotto attacco! Se nessuno interviene, l'⟦Alliance=Alleanza⟧ la distruggerà!", "." },
   ["ce2339364d66efc2"] = { "Implora pietà!", "." },
   ["ce270f8925bba181"] = { "Lascia che vada a prendere un po' d'acqua per il reagente dell'inchiostro.", "." },
+  ["ce275af771e8efb1"] = { "<Il pozzo è rozzo ma funzionale. L'asse cigola quando gira e la corda tende a impigliarsi. Avrebbe proprio bisogno di un miglioramento.>", "." },
   ["ce2aa5926f6ff9eb"] = { "Come posso evocare un demone?", "." },
   ["ce32da4878b198ed"] = { "Tracciamento", "." },
   ["ce397cc24fb3fd24"] = { "%s fa scrocchiare le nocche.", "." },

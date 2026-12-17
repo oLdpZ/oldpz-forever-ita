@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["687f27e9071103c7"] = { "Hai già addomesticato l'Ice Claw Bear?", "." },
   ["6881870c711e283c"] = { "Consideralo fatto, Jeztor. Dammi un segnalatore.", "." },
   ["68827e303e7a6504"] = { "%s inizia a fabbricare...", "." },
+  ["68965bdfc72348ba"] = { "Cos'hai scoperto dal pugnale di Ira?", "." },
   ["6897c3475726ef54"] = { "Teletrasportami nella tana degli Imperatori Gemelli, per favore.", "." },
   ["689ac350516217ba"] = { "Ho bisogno di addestramento, signore!", "." },
   ["689ef04bb0d6b9ce"] = { "Sbrigatevi! Queste mostruosità non resteranno a bada a lungo.", "." },

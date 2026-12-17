@@ -87,7 +87,7 @@ PFQUEST      ?= $(INPUTS)/pfquest-quests.lua
 PFQUEST_SHA  ?= 7786596
 # The Japanese project's English (ADR-106): a clone of the upstream repo, pinned like the other sources.
 UPSTREAM     ?= $(INPUTS)/wfj-upstream
-UPSTREAM_SHA ?= 065ac52d
+UPSTREAM_SHA ?= f5f90565
 # The clients whose English the import merges, oldest first. Each client's inputs (its table CSVs with
 # their tables-source.txt stamp, questcache.wdb, the missing.txt the cache import writes) live in their own folder,
 # $(INPUTS)/clients/<client>-<build>/. `import` runs every client's imports once, in this order, under

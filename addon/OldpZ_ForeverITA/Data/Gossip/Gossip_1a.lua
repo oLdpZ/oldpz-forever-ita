@@ -3,6 +3,8 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["1a0adf723c86e47d"] = { "Ti sei guadagnat<o/a> il mio potere.", "." },
   ["1a13412892690e5c"] = { "Salute, <compagno/compagna> {class}. So che è uno shock, ma sei stat<o/a> riportat<o/a> in vita e ti è stata data un'altra possibilità di servire la Luce. Vieni con me e ti aiuterò ad abituarti a questa nuova realtà.", "." },
+  ["1a138e6c75e14187"] = { "L'unico... l'inimitabile... B-O-N-E-G-N-A-W!", "." },
+  ["1a14db07c5319f46"] = { "Il nostro prossimo lottatore si è allenato per anni, padroneggiando... ehm, l'arte di infliggere... dolore! Avete capito bene! Dolore!", "." },
   ["1a1a96cd7a7419b5"] = { "Ehi! Allontanati da lì!", "." },
   ["1a1ec46941144445"] = { "Vuoi abbassare le nostre difese globali per accontentare un magistrato paranoico e un accampamento di gentaglia che con ogni probabilità soffre di un colpo di calore.", "." },
   ["1a29e24c7eed9805"] = { "Ti ha convocato ⟦Lago Blackwrench=Lago Strazionero⟧, maestro degli stregoni di ⟦Ironforge=Forgiardente⟧. Faresti bene a presentarti da lui subito. Lo troverai nel quartiere della Caverna degli Inganni.", "." },

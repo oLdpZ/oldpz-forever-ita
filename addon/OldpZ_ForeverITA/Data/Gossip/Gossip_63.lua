@@ -17,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["635d1cf61926684f"] = { "Tu hai domande, ma sono troppo grandi perché io possa rispondere, {name}. Devi scambiare due parole con l'orco Yelmak, nel Drag di Orgrimmar. Ti aiuterà lui.", "." },
   ["635e9436140580a6"] = { "Sembra che %s non riesca più a lanciare incantesimi. Felcurse sta facendo effetto!", "." },
   ["6362329550d11bb9"] = { "Sono Ulysses Rackmore, capitano del Gallant. E questo è il diario degli ultimi giorni della mia nave condannata.\n\nNavigavamo verso la Roccaforte di Piumaluna con un carico di rifornimenti quando i naga assaltarono le fiancate del Gallant. Li respingemmo, ma sapevamo che sarebbero tornati. Temendo di perdere i miei beni più preziosi, guidai il Gallant verso un'isola al largo di ⟦Desolace=Desolanda⟧, una con antiche rovine degli elfi della notte. E lì lasciai il mio forziere del tesoro.", "." },
+  ["63667943338d23ed"] = { "Siete tutti sciocchi a rinnegare il Crepuscolo!", "." },
   ["636b9a885815d2b9"] = { "Visto cosa intendo? Entra subito.", "." },
   ["636c67a0248dfa00"] = { "Non promette niente di buono!", "." },
   ["636e2ca25052dde6"] = { "%s comincia a evocare un ⟦Blackhand Veteran=Veterano Manonera⟧!", "." },

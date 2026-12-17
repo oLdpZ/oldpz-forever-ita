@@ -30,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["5475eaabd126ccac"] = { "Davvero? Chiamali, servitore.", "." },
   ["5476cf471d3f99fe"] = { "È da un po' che non ti si vede da queste parti. Hai trovato il tomo e le verghe?", "." },
   ["547ad6651b4db0be"] = { "Le tue capacità superano le mie competenze. Georgio Bolero, il maestro di Duncan's Textiles qui dietro l'angolo, potrebbe aiutarti a migliorare le tue abilità.", "." },
+  ["547dce158005a320"] = { "Siamo le lame dell'ira di Elune.", "." },
   ["54805afa085bc7f7"] = { "Ci siamo, {name}. La mia roba dovrebbe essere in quella stanza. Coprimi, entro!", "." },
   ["5486f890fa35a178"] = { "<⟦Lady Sylvanas Windrunner=Dama Sylvanas Ventolesto⟧ ti osserva in silenzio.>", "." },
   ["54875ae89acbe73d"] = { "Non sai quello che fai! Dobbiamo distruggerti per il tuo stesso bene.", "." },

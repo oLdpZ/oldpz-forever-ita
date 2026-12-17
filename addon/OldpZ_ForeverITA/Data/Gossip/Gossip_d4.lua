@@ -31,6 +31,7 @@ WFJ.Data.add("gossip", {
   ["d4840318b445995e"] = { "Pozioni e oli: sono queste le cose che Yelmak ti insegnerà, se ti riterrà all'altezza. Cerca la sua bottega in mezzo al Varcolargo.", "." },
   ["d48da2343f725705"] = { "⟦Warsong Gulch=Forra dei Cantaguerra⟧, dici? Allora vorrai parlare con la bella Lylandris, laggiù nel Salone delle Armi.", "." },
   ["d48e979a34d289dc"] = { "%s non può più muoversi.", "." },
+  ["d4917949650f48e3"] = { "Questa città è un luogo meraviglioso, ma la trovo anche inquietante. Concentrare tanta magia in un solo luogo comporta molti pericoli, come il mio popolo sa bene.", "." },
   ["d494ba6cc9fa71ea"] = { "Un sorriso da un orecchio all'altro...", "." },
   ["d49a8d45089d74c1"] = { "Dunque desideri saperne di più sulle nostre armi elfiche? Che la tua prima lezione abbia inizio.", "." },
   ["d49d5e041c0e2bd4"] = { "I venti sussurrano i racconti delle tue battaglie contro i Gurubashi, <sacerdote/sacerdotessa>. Persino i reali cominciano a parlare delle tue imprese. Si dice che re Rastakhan abbia perfino fatto il tuo nome.\n\nÈ giunto il momento di infondere l'Occhio. Dammi il talismano e compirò il rito.", "." },
@@ -56,6 +57,7 @@ WFJ.Data.add("gossip", {
   ["d4e48356dc5cc8e7"] = { "Allora è con ⟦Thelman Slatefist=Thelman Spezzardesia⟧ che vuoi parlare. Lo trovi al cospetto del re, nel Castello di ⟦Stormwind=Roccavento⟧.", "." },
   ["d4e550e46bef0ba5"] = { "E poi cosa fece Ragnaros?", "." },
   ["d4e86fc70fb73ea1"] = { "I Defias trionferanno! Nessun avventuriero smidollato ci fermerà!", "." },
+  ["d4f0e2be81d2fc94"] = { "Dov'è quel cane?", "." },
   ["d4f508c301db50ad"] = { "Non ho altro da insegnarti. Parla con Karolek se vuoi migliorare le tue abilità di conciatura.", "." },
   ["d4fd517de1f38af5"] = { "Accedi agli schemi segreti di Ingegneria degli Gnomi!", "." },
 })

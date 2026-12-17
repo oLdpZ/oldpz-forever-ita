@@ -34,6 +34,7 @@ WFJ.Data.add("gossip", {
   ["188d55c3847a7427"] = { "ssSSMELME!! Rrraagh...", "." },
   ["188e9130c0a2e877"] = { "Anu therador mali {class}. Dove posso guidarti?", "." },
   ["1891f964e2b192a6"] = { "Capitolo sui Cristalli Arcani e l'arcanite.", "." },
+  ["189c8c8d8d7caa4d"] = { "Oh, {name}! Sei tu! Non sapevo quando saresti <tornato/tornata>.\n\nCosa ha detto Tarrel? Ha... detto qualcosa?", "." },
   ["18a307ae9775aedf"] = { "%s si china per esaminare il suo colpo.", "." },
   ["18b7ed96c13d58c9"] = { "{name}, che bello rivederti! Ti stai divertendo alla Fiera?\n\nVuoi fare a braccio di ferro? No, certo che no... ci tieni al tuo braccio!", "." },
   ["18bb2fc6d1d7d895"] = { "Arathi è ancora bagnata dal sangue di grandi guerrieri e il cozzare dell'acciaio risuona ancora per tutta Alterac. Non farmi perdere tempo, a meno che tu non porti notizie dal fronte!", "." },

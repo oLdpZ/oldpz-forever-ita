@@ -48,6 +48,7 @@ WFJ.Data.add("gossip", {
   ["a4afa885ddfb6779"] = { "Hai fatto tuoi i nostri nemici. Dividerò volentieri le acque con te.", "." },
   ["a4b2b07cded87133"] = { "Va' nella ⟦Valley of Honor=Valle dell'Onore⟧ e cerca Xon'cha vicino alle stalle.", "." },
   ["a4b96a71bec35493"] = { "%s versa l'acqua corrotta sul gatto.", "." },
+  ["a4b9759e6b80ccb1"] = { "Gli spiriti siano con te, {class}. Sono contento di vedere che hai completato l'addestramento con ⟦Xar'Ti=Xar'ti⟧.\n\nLei è bravissima a gestire questi raptor e ad aiutare a capire il legame tra raptor e cavaliere. Cavalcare una di queste splendide creature non è roba per i deboli di cuore.", "." },
   ["a4c32965a4d1f8e3"] = { "%s ride mentre guarda le bestiole scappare.", "." },
   ["a4cc040b853164ba"] = { "Noi molto più puliti di quegli ogre a Tanaris. Per tutto il deserto, a perdita d'occhio: cacca di ogre. Qui no, <signore/signora>, qui no!", "." },
   ["a4de044414909735"] = { "Lo ⟦The Scepter of the Shifting Sands=Scettro delle Sabbie Mutevoli⟧ è di nuovo integro, {name}.\n\nSei tu che devi guidare i tuoi eserciti nella maledetta città fortezza di ⟦Ahn'Qiraj=Ahn'qiraj⟧ e fare giustizia dei suoi abitanti.\n\nRecati a ⟦Silithus=Silitus⟧ e presenta lo ⟦The Scepter of the Shifting Sands=Scettro delle Sabbie Mutevoli⟧ a ⟦Jonathan the Revelator=Jonathan il Rivelatore⟧.", "." },
@@ -58,4 +59,5 @@ WFJ.Data.add("gossip", {
   ["a4f17e3ab1ab189a"] = { "Posso insegnarti a maneggiare il martello da fabbro, se vuoi imparare.", "." },
   ["a4f1afa5a691ea01"] = { "%s sussulta.", "." },
   ["a4f555325ea003a9"] = { "Bodley, dimmi cosa sta succedendo.", "." },
+  ["a4fae08ee98684e1"] = { "C'è una gara di pesca alla ⟦Booty Bay=Baia del Bottino⟧ questa domenica! Eccoti le regole!", "." },
 })

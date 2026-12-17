@@ -27,6 +27,7 @@ WFJ.Data.add("gossip", {
   ["eb717850c107007c"] = { "Pare che l'ultima parte delle merci che abbiamo raccolto verrà spedita a ⟦Silithus=Silitus⟧ entro domani. E una volta fatto, qualcuno dovrà andare a suonare il gong sullo Scarab Dais, fuori da ⟦Ahn'Qiraj=Ahn'qiraj⟧, per aprire i cancelli. È allora che le nostre bende torneranno utili.", "." },
   ["eb75d69a0f9064b2"] = { "L'oscurità era calata sui miei occhi, ma tu mi hai strappato al mio sogno empio. Mi hai salvato, {name}.\n\nE ora ti supplico... di perdonarmi.", "." },
   ["eb7bac46e653a8f1"] = { "Lo scontro è cominciato. {name}, preparati a combattere!", "." },
+  ["eb84a5f7a715bfe8"] = { "È ora di mettere alla prova la loro abilità contro il nostro amico volante... Buzzbeak!", "." },
   ["eb9b28d091f3b7af"] = { "Finalmente! Qualcuno che mi libera da questa cella!\n\nIl sommo esecutore Hadrec ci ha mandati a raccogliere informazioni sul Forte, perché si potesse elaborare un piano per rovesciare Arugal una volta per tutte.\n\nMa il vecchio mago ha molti assi nella manica, e un sigillo magico ci ha scoperti. Mi hanno gettato in questa prigione. Vincent non ha avuto la stessa fortuna.\n\nDevo tornare subito da Hadrec a fargli rapporto. Ma prima forzerò per te la serratura della porta del cortile. Forse puoi tentare la sorte contro i nemici in agguato là oltre.", "." },
   ["eba2888488f3fa5d"] = { "Spero di poter mandare qualche valoroso ad aiutare ⟦Ashenvale=Valtetra⟧ e le ⟦Sentinels=Sentinelle⟧.", "." },
   ["eba39e519075fcef"] = { "Ho dovuto andare a requisire un Abominio... un Abominio!", "." },
@@ -41,4 +42,5 @@ WFJ.Data.add("gossip", {
   ["ebe5f1442d53de72"] = { "Dammi il cucciolo di ippogrifo!", "." },
   ["ebe6ad8601976d7d"] = { "Rin'wosho, mi servono delle riparazioni.", "." },
   ["ebee92b9619d6131"] = { "Quale campo di battaglia ti interessa?", "." },
+  ["ebf5375a225f1c7f"] = { "Il regno di Dalaran si trova a ovest delle ⟦Alterac Mountains=Montagne d'Alterac⟧. Trova i ⟦Hillsbrad Fields=Campi di Colletorto⟧ e dirigiti a nord: vedrai di sicuro le guglie imponenti del Kirin Tor.", "." },
 })

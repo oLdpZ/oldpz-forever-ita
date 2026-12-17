@@ -24,6 +24,7 @@ WFJ.Data.add("gossip", {
   ["427609bc26578b8e"] = { "⟦Davil Lightfire=Davil Fiocafiamma⟧ è stato sconfitto! Il ⟦Darrowshire=Borgo di Darrow⟧ è perduto!", "." },
   ["42778da898ec6614"] = { "Ehi, mon, tu sei qui per portarmi barre di mithril, di sicuro. Ci sono grossi guai in arrivo nel deserto di ⟦Silithus=Silitus⟧, ad ⟦Ahn'Qiraj=Ahn'qiraj⟧. Noi e l'⟦Alliance=Alleanza⟧ stavolta facciamo di tutto per fermare quegli insetti, ed è per questo che vedi tutti qui.\n\nL'⟦Horde=Orda⟧ mi chiede di raccogliere $2009w per lo sforzo bellico, ma io ne ho solo $2008w. Allora mi aiuti o no?", "." },
   ["427792f0efd2800f"] = { "Benvenut<o/a> nella mia barberia! Offriamo tagli, colorazioni e altro.\n\nPossiamo sistemare la barba, fare piercing, tatuaggi da {race}, tutto ciò di cui potresti aver bisogno.\n\nAccomodati, e ci mettiamo al lavoro.", "." },
+  ["427ba3e37a2f611c"] = { "Quando ho sentito che c'era tutta una nuova combriccola di elfi che cascava letteralmente dal cielo, ho pensato: \"È LÌ che devo stare\". Un'intera nuova società di polli creduloni dagli occhi sognanti... ehm... di clienti!", "." },
   ["427cc287e7272380"] = { "Vai dritto nella zona nord-ovest della ⟦Valley of Honor=Valle dell'Onore⟧. Lì troverai la Hunter's Hall.", "." },
   ["42a354f3ad27d654"] = { "%s entra in una furia berserker!", "." },
   ["42a41b5d749d499a"] = { "Hai ragni o scarafaggi, {class}? Corrono veloci, ma se tu sei più veloce scoprirai che sono una vera prelibatezza!", "." },

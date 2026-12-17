@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["ea02c0dd1c9132d7"] = { "L'⟦Horde=Orda⟧ ha preso la East Frostwolf Tower!", "." },
   ["ea0348978aa13a60"] = { "Stai dicendo sciocchezze, mago.", "." },
+  ["ea06a7fe79130133"] = { "Non saremo mai al sicuro finché il rianimatore non sarà distrutto!", "." },
   ["ea08380a2c00979d"] = { "Ho bisogno di un teletrasporto per Naxxramas.", "." },
   ["ea0a750229cd214d"] = { "%s si asciuga la fronte.", "." },
   ["ea1282cc06bd17e4"] = { "Immagino che tu non sia qui per parlare della mia adorata Kali. E va bene. Pozioni, allora. Nessuno ti ha mai detto che pensi sempre e solo a una cosa?", "." },
@@ -36,6 +37,8 @@ WFJ.Data.add("gossip", {
   ["ea6809cd554445a1"] = { "State all'erta! I mezzorsi Blackwood sono numerosi in questa zona...", "." },
   ["ea6f3c131e96e1cf"] = { "Osi darmi ordini, mortale? No, non credo. Sparisci, insignificante elfo!", "." },
   ["ea7b8e4c8960f808"] = { "Certo, perché no? (Addestrare Ingegneria, qualunque cosa sia?)", "." },
+  ["ea7e4ca9808e9477"] = { "Riconosco questo cristallo! Un tempo ornava la statua di Malorne nel suo santuario, ma durante la guerra i demoni devono averlo scagliato giù dal fianco della montagna.\n\nÈ un peccato: il cristallo ha assorbito energia vile e ora racchiude un certo potere malsano. Temo di doverlo distruggere.\n\nGrazie per avermelo portato.", "." },
+  ["ea8b10b6aa7dac5f"] = { "No! Non puoi prendermi il potere!", "." },
   ["ea8b6f1f7d62b8e3"] = { "Ti do il benvenuto nella mia bottega, è bello vedere qui a ⟦Stormwind=Roccavento⟧ qualcun altro che pratica la Sartoria. Sei qui per una lezione, forse?", "." },
   ["ea8c62887c49ced3"] = { "Restituisci l'amuleto! Ridammi ciò che è stato rubato!!", "." },
   ["ea8e8790634a0f7c"] = { "Buongiorno, <ragazzo/ragazza>! Forse potresti aiutarmi con alcune faccende da sbrigare.", "." },
@@ -57,6 +60,8 @@ WFJ.Data.add("gossip", {
   ["eadd51340effa30c"] = { "Non merito tanto, signore.", "." },
   ["eadde088653f7dc7"] = { "Udite, abitanti di Tanaris! Sia noto a tutti che {name} è un membro osannato del Mithril Order. Un fabbro d'onore, dedizione e pazienza infinita. Tre urrà per {name}!", "." },
   ["eae5b0529361e224"] = { "Mostramele!", "." },
+  ["eae671f6e987f267"] = { "È troppo tardi, sciamano. La tempesta cresce e non c'è niente che tu possa fare per fermarla!", "." },
   ["eaf5d7b612a775cb"] = { "Sfrontatezza. Al maestro ⟦Ravenholdt=Corvolesto⟧ la sfrontatezza non piace.", "." },
+  ["eaff521f0eb86ea1"] = { "%s ulula di gioia alla vista del suo pranzo!", "." },
   ["eaff9284e1e3663c"] = { "Maledetti coboldi. Non riesco a combinare niente con loro che corrono avanti e indietro e mi stanno tra i piedi. Be', non ho niente di meglio da fare. Vuoi imparare qualche tecnica di estrazione? O forse ti servono solo degli attrezzi nuovi?", "." },
 })

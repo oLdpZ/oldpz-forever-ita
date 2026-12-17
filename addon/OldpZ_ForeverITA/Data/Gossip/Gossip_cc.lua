@@ -23,6 +23,7 @@ WFJ.Data.add("gossip", {
   ["cc6714e6229cdfd6"] = { "La speranza è una MALATTIA dell'anima! Questa terra appassirà e morirà!", "." },
   ["cc72a531f6edb265"] = { "Ah, Ner'zhul. Non è un nome da pronunciare alla leggera, ma ti avevo chiesto una risposta.\n\nE Ner'zhul è quella giusta.", "." },
   ["cc779bdac0bebdf8"] = { "Il tuo acciaio è forte, la tua abilità ancora di più. Porta il tuo acciaio e la tua forza dalla mia compagna ⟦Shayis Steelfury=Shayis Furiaferro⟧: nel forgiare armature nemmeno io sono alla sua altezza.", "." },
+  ["cc79fc381e01a318"] = { "Ah! È proprio quello che ho detto a quei selvaggi che ho lasciato a morire nel deserto.\n\nNon ho alcun affetto per la tua gente, {race}. Siete una piaga per questa terra, proprio come l'⟦Alliance=Alleanza⟧.", "." },
   ["cc8444f693f1e339"] = { "Vado a mettere in sicurezza il piano di sotto.", "." },
   ["cc9055aca1dc67e7"] = { "E alla fine fu Ragnaros a darmi un nome, quando rinacqui come accolito del fuoco: Lathoric... ⟦Lathoric the Black=Lathoric il Nero⟧.", "." },
   ["cc958e9d8d3e13e5"] = { "Cosa serve per il calderone al ⟦Gahrron's Withering=Podere di Gahrron⟧?", "." },

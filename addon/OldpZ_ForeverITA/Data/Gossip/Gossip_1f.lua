@@ -17,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["1f638bba0ecbffc0"] = { "Smettila di guardarmi così. Non andrò in giro all'avventura come te, ma questo non vuol dire che non possa avere un po' di muscoli. A forza di mescolare, le braccia diventano forti.", "." },
   ["1f6774b05569de28"] = { "In posizione!", "." },
   ["1f6908c8eb32224e"] = { "Laggiù! Possibile?", "." },
+  ["1f6eb40212d3fae7"] = { "Quell'istruttore si trova al margine sud-orientale della città, vicino al molo dell'Alto Ordine.", "." },
   ["1f7271056e391c59"] = { "Salute, {class}. Ti do il benvenuto alla ⟦Cenarion Hold=Fortezza Cenariana⟧. Da qui colpiremo i silitidi dove sono più forti. Spero che tu sia qui per darci una mano.", "." },
   ["1f7692eb8ab0a701"] = { "Jarad, per noi apri tu.", "." },
   ["1f7c780a3ad66050"] = { "Ehi, mica male. Benone, allora. Che ne dici di sbrigare una commissione per me?", "." },

@@ -37,6 +37,7 @@ gossip	0b53b3167810ac17	text	0b53b3167810ac17	TEST
 gossip	0c44c249eb2a1a61	text	0c44c249eb2a1a61	Proudtusk!
 gossip	0f83476212bb69b9	text	0f83476212bb69b9	sdsd
 gossip	105d550e2012702f	text	105d550e2012702f	Left Combat
+gossip	10cbf5af882094c8	text	10cbf5af882094c8	Uugh...
 gossip	12eaf635d794f67b	text	12eaf635d794f67b	HhuuuNNNngh!
 gossip	134513fae70452bc	text	134513fae70452bc	Generic Text
 gossip	17ea41b3d100936c	text	17ea41b3d100936c	Babba booey....
@@ -58,6 +59,7 @@ gossip	3cd1d0c6cb45eb6a	text	3cd1d0c6cb45eb6a	Aman melar ul buras Enkilzar ul ka
 gossip	3d81a117a1e8fcda	text	3d81a117a1e8fcda	AAAAAAAAAAAAAAAARGH!
 gossip	413b25d55ac4baf1	text	413b25d55ac4baf1	ROOKERY MINION death DEBUG
 gossip	453313f0c474ea31	text	453313f0c474ea31	Hmm...
+gossip	473bc6b3c4692b41	text	473bc6b3c4692b41	A noth nandige Waldir Vohl Falhedring.
 gossip	60941e4970c33522	text	60941e4970c33522	ROOKERY MINION SPAWN DEBUG
 gossip	62e46b272668e5b6	text	62e46b272668e5b6	capture point Progress1
 gossip	62e46b282668e5b7	text	62e46b282668e5b7	capture point Progress2
@@ -76,6 +78,7 @@ gossip	7d3d68c940b7b9a3	text	7d3d68c940b7b9a3	UUUUUuuuuurrrgh!!
 gossip	7f47c67332e9a0f8	text	7f47c67332e9a0f8	GOSSIP_OPTION_QUESTGIVER
 gossip	8019d546ce4a4816	text	8019d546ce4a4816	GOSSIP_OPTION_AUCTIONEER
 gossip	845d07a32ac53fb1	text	845d07a32ac53fb1	Argh!
+gossip	860053110ec7b695	text	860053110ec7b695	Nandige Eloderung, mod. A melka agol gloin va se regen se ru bor ko vassild A bur algos nud va i vil skilde vastrungen.
 gossip	8954346868a93389	text	8954346868a93389	Anu'dorini Talah. Ru shallora enudoril.
 gossip	898460ace604834e	text	898460ace604834e	Natalia?
 gossip	8d1594325e6e7307	text	8d1594325e6e7307	Upperdeck Promotion - Landro Default
@@ -104,6 +107,7 @@ gossip	b3811fffbe9beed9	text	b3811fffbe9beed9	DING!
 gossip	b929c7a4f762a927	text	b929c7a4f762a927	Testing 1
 gossip	b929c7a5f762a928	text	b929c7a5f762a928	Testing 2
 gossip	b929c7a6f762a929	text	b929c7a6f762a929	Testing 3
+gossip	c06fcdac0a597da0	text	c06fcdac0a597da0	Ok-hoga Ganrokh - Rugosh we mok Gimil
 gossip	c27966bc5ad8e8e4	text	c27966bc5ad8e8e4	Jungle Fever
 gossip	c2c60260e03140da	text	c2c60260e03140da	Arrrgh!
 gossip	c67a46777861c2ab	text	c67a46777861c2ab	Me, o ealdor Veldbarad. Bor nud faergas me thor se o daegil aldonoth? Majis Y gol nuff nud o algos se ash?
@@ -208,6 +212,9 @@ quest	4133	title	55a2ff513586e8fe	Vivian Lagrave
 quest	4263	title	0aa8e793ce2de2d8	Incendius!
 quest	4862	title	be9d4fa6f6d37512	En-Ay-Es-Tee-Why
 quest	5056	title	e75213da8cea7769	Shy-Rotam
+quest	5063	title	a43afc2ea35eedd1	Cap of the Scarlet Savant
+quest	5067	title	485974679cc5b35a	Leggings of Arcana
+quest	5068	title	bec80770b0a6d094	Breastplate of Bloodthirst
 quest	5088	title	23d8ed72144ac1f0	Arikara
 quest	5126	progress	000c2356b6a1e74a	...
 quest	5522	title	14b273d779acf514	Leonid Barthalomew
@@ -225,6 +232,7 @@ quest	79952	title	6bc7959f37aeabcb	RwlRwlRwlRwl!
 quest	87760	title	be7697173a0898d6	Holy Diver
 quest	91548	title	4acf1b9b871dc65b	Vek'zol
 quest	91862	title	8615ca23f53ffb0a	Lumina Windsinger
+quest	92102	progress	000c2356b6a1e74a	...
 quest	92480	title	a0dc56abab190782	zzOLD UNUSED Cult Ambush
 quest	92534	title	0b64e98b59084d57	jktestquest1a
 quest	93128	title	67d27edabd2d5d44	Khan Jehn
@@ -235,6 +243,7 @@ quest	95820	title	1d925e2f398fe0a8	Karolek
 quest	96130	title	5e7713ac11bc8203	Chakuyak
 quest	96222	title	a9d55f09bf36ff26	Khan Hratha
 quest	97029	title	81e4c1c3848252ba	Eluvi'ana
+quest	97267	title	0cb66942f80bc6d3	Unsullied Owl Statuette
 quest	98326	title	08b6e05feae7de2c	Frosthowl
 quest	98338	title	33acc140a20dbd02	REUSE ME
 quest	98426	title	8b24958752dae992	REUSEME

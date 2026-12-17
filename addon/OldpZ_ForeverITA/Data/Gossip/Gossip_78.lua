@@ -45,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["78badfc416ca537c"] = { "Ti sei <guadagnato/guadagnata> il privilegio di addestrarti con un istruttore di grado superiore. Va' dal mio amico Roxxik, laggiù.", "." },
   ["78bb0662bf44689e"] = { "Ho bisogno di addestramento, Keryn.", "." },
   ["78bc90d0706cf79f"] = { "Noi esuli di Gnomeregan ci troviamo in guai ancora peggiori, perché le nostre riserve di stoffa stanno finendo! Forse puoi aiutarci, eh?!\n\nPortami tutti i pezzi di stoffa in più che hai, per aiutarci a ricostituire le scorte. Donandoli, ti guadagnerai il rispetto e la fiducia degli gnomi di ogni dove. E questo non si compra con il denaro! Be', con la stoffa sì, a quanto pare, ma non è questo il punto...", "." },
+  ["78bcd985131fa403"] = { "Nessun problema, il barbiere è appena a nord-ovest dell'ingresso di ⟦Ironforge=Forgiardente⟧.\n\nTi rimetteranno a nuovo in un baleno!", "." },
   ["78c1898eab5ab4c2"] = { "Henze è salvo, {name}? Ci sei <riuscito/riuscita>?\n\nTra la tua abilità con le armi e il potere della Luce, immagino che la ⟦Heroes' Vigil=Veglia degli Eroi⟧ sia al sicuro da qualunque minaccia dei Defias, ma spetta al re e ai suoi consiglieri dirlo.", "." },
   ["78c254176eeefc9f"] = { "Perché sei qui, {name}? Hai del piombo negli stivali?\n\nHai gli ordini d'assalto: il maestro di guerra Garrick ne ha bisogno nel ⟦Field of Strife=Pian della Discordia⟧ per poter lanciare l'attacco! Vai!", "." },
   ["78c26d654b23318f"] = { "Qualcosa per me, {class}?", "." },

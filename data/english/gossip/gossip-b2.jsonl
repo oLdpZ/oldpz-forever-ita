@@ -7,6 +7,7 @@
 {"id": "b21585ebb764ad48", "field": "text", "en": "What do you think I could teach you? Roxxik would do a much better job. You can find him in Orgrimmar. Now be off!", "hash": "b21585ebb764ad48", "src": "vmangos@13b49dc"}
 {"id": "b21690e5c438d888", "field": "text", "en": "I be...eternal...", "hash": "b21690e5c438d888", "src": "collector@1.60.1.70862"}
 {"id": "b21db46ea478a3cc", "field": "text", "en": "What's an elf like you doing inside a cave like this?", "hash": "b21db46ea478a3cc", "src": "vmangos@13b49dc"}
+{"id": "b2249c92d4c3261f", "field": "text", "en": "Greetings, traveler! I am Bryanna Embreeze. I am the main supplier for the Theramore Expeditionary Force. As you improve your standing with the Theramore Expeditionary Force, I can offer you an additional selection of goods that you can use inside Darkspear Islands.", "hash": "b2249c92d4c3261f", "src": "collector@1.60.1.71139", "npcs": [263569]}
 {"id": "b2276c81ee78e3ee", "field": "text", "en": "Served!", "hash": "b2276c81ee78e3ee", "src": "vmangos@13b49dc"}
 {"id": "b227e05612c466a7", "field": "text", "en": "Where is Elder Morndeep?", "hash": "b227e05612c466a7", "src": "vmangos@13b49dc"}
 {"id": "b22bc7189e3b55ee", "field": "text", "en": "You are a fool, soon to forfeit his life. No?", "hash": "b22bc7189e3b55ee", "src": "vmangos@13b49dc"}
@@ -27,6 +28,7 @@
 {"id": "b26678fe3a7a13c3", "field": "text", "en": "Skinning?  The only thing ye look like ye could skin is yer own knee!  Ha!  Now why don't you go see Balthus Stoneflayer so he can teach you how to properly skin some animals.  You'll find him in Finespindle's Leather Goods on the northern side of The Great Forge.", "hash": "b26678fe3a7a13c3", "src": "vmangos@13b49dc"}
 {"id": "b26ce58a29567893", "field": "text", "en": "Well now, ye'll need papers to form a guild, and Jondor Steelbrow can help you get started with the process.  He can be found over at the Ironforge Visitor's Center when yer ready to get started.", "hash": "b26ce58a29567893", "src": "vmangos@13b49dc"}
 {"id": "b274d66176cdc9f3", "field": "text", "en": "What business do you have in the Echo Isles, $C?", "hash": "b274d66176cdc9f3", "src": "collector@1.60.1.70959", "npcs": [266881]}
+{"id": "b277581a8bb2d4a3", "field": "text", "en": "Greetings, lost one! I come in the name of the Church of the Holy Light.", "hash": "b277581a8bb2d4a3", "src": "collector@1.60.1.70938"}
 {"id": "b27a12ca5eac02a2", "field": "text", "en": "There is no way out.", "hash": "b27a12ca5eac02a2", "src": "vmangos@13b49dc"}
 {"id": "b27b004e0924c762", "field": "text", "en": "A faint whisper is heard from within the stone...$B$BGreetings, little one.  Do you have news for the Templar?", "hash": "b27b004e0924c762", "src": "vmangos@13b49dc"}
 {"id": "b280f0fca835d403", "field": "text", "en": "Rogues' Quarter attacked by Scourge!  Help!", "hash": "b280f0fca835d403", "src": "vmangos@13b49dc"}

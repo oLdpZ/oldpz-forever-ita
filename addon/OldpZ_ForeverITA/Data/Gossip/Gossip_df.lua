@@ -10,6 +10,7 @@ WFJ.Data.add("gossip", {
   ["df25832767fdf3ea"] = { "Questo Grande Inverno ti farò assaggiare la mia lama! Yeargh!", "." },
   ["df2faa33dc6ecf96"] = { "Dov'è l'anziano Sassoforte?", "." },
   ["df486a358ff59a52"] = { "Tanto tempo fa, durante i miei viaggi, ho incontrato un uomo che mi ha detto: «Impara a usarlo alla perfezione e potrai averlo».\n\nCosa credi che voglia dire? Non lo sapevo allora e, a dire il vero, non lo so nemmeno adesso...", "." },
+  ["df50f6302eca9a4a"] = { "Addosso, Slug!", "." },
   ["df590779c98c3a63"] = { "Molti ti direbbero che lo zampalunga è un famiglio ridicolo. Ma la sua intelligenza e la sua lealtà lo rendono una creatura difficile da eguagliare in molte situazioni. Se la razza ti interessa, forse posso insegnare a te e al tuo famiglio alcuni talenti che ho appreso negli anni.", "." },
   ["df62a86015a240f7"] = { "Cosa porta <un/una> giovane {class} come te a far visita a chi coltiva la terra da una vita, come me?", "." },
   ["df6d0e3f3f539572"] = { "Devo fare i preparativi necessari prima che il rituale del risveglio possa cominciare. Devi proteggermi!", "." },

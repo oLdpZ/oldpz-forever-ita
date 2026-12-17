@@ -42,6 +42,7 @@ WFJ.Data.add("gossip", {
   ["a2b01da73756fef9"] = { "Prendetelo!", "." },
   ["a2b23d8a5bf0abb1"] = { "Ben trovati, viaggiatori di ⟦Duskwood=Boscovespro⟧! La mia incredibile merce è in vendita per poco tempo a ⟦Darkshire=Borgoscuro⟧. Affrettatevi!", "." },
   ["a2b4c01388511582"] = { "E ora la guerra, lei sta per arrivare. Resta solo da mandare tutte queste merci e armi alla ⟦Cenarion Hold=Fortezza Cenariana⟧ a ⟦Silithus=Silitus⟧, e sarà fatto entro un giorno. Poi qualche anima coraggiosa dovrà suonare il gong vicino alle porte di ⟦Ahn'Qiraj=Ahn'qiraj⟧ per aprirle e dare inizio alla guerra.", "." },
+  ["a2ba33d59909e699"] = { "Allora, cosa ti serve da me?", "." },
   ["a2bc248a107c6922"] = { "Sì, gestisco questo negozio da un po' di tempo. Gli affari vanno piuttosto bene ultimamente. Passano molti nuovi avventurieri...", "." },
   ["a2ccae0f96491199"] = { "Dove mi conduce ora il mio sentiero, Jorn?", "." },
   ["a2d1d95379ac1750"] = { "Qualcosa affligge questa torre. Mi è venuta una malattia, e anche gli altri dipendenti della S.P.R. & Co. che lavorano vicino o dentro la torre si sono ammalati. Proprio la settimana scorsa due delle nostre pattuglie sono morte, solo per tornare subito in vita come automi senza mente! La forza vitale mi sta abbandonando. Sento che sto perdendo il controllo. Impulsi che prendono il sopravvento... Impulsi malvagi... Non ancora... Ascolta... La mia è una posizione di potere. Questa posizione mi dà accesso ad alcune informazioni riservate.", "." },

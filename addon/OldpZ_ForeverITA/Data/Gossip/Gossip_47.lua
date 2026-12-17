@@ -21,6 +21,7 @@ WFJ.Data.add("gossip", {
   ["4760a888d757f635"] = { "Mi serve un passaggio.", "." },
   ["4761cd0695929b55"] = { "%s comincia a sprigionare fumo e prende fuoco! Hai la sensazione di dover SCAPPARE!", "." },
   ["4769c047a010f78e"] = { "Io sono ⟦Balgaras the Foul=Balgaras l'Infetto⟧. E tu, {name}, stai per diventare nient'altro che cenere e polvere.", "." },
+  ["4769f81fbe742512"] = { "Non importunarmi, creatura mondana!", "." },
   ["476a9fd89049cf1e"] = { "Parla con il satiro prigioniero", "." },
   ["476af8c4b5742ab5"] = { "Posso andare a raccogliere altre pietre per la mia collana, papà?", "." },
   ["4771c2f623d487df"] = { "La tua astuzia è davvero cresciuta, {name}.", "." },

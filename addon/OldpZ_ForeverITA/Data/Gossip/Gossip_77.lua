@@ -2,7 +2,6 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["7700dbc07ef4547b"] = { "Pare che Skarr abbia trovato il suo prossimo sfidante! Non vorrei essere nei panni di quel povero sciocco!", "." },
-  ["7702037f4070ebd5"] = { "La minaccia è stata eliminata?", "." },
   ["7705d302cc424b4f"] = { "Non rischierebbe di disfare la trama, se non viene ancorata a dovere prima di iniziare il lancio?", "." },
   ["7705d50c2f6971f5"] = { "Ah, errore mio, {name}. Ti chiedo scusa. Non mi ero accorto che possedessi la Torcia. Sono lieto di fare la tua conoscenza.\n\nMolti avventurieri arrivano fin qui in cerca di tesori perduti o attratti dalla promessa di creature mistiche da uccidere, solo per essere respinti da un santuario apparentemente vuoto. Ma noi conosciamo la verità, non è così, {name}?\n\nQuesto santuario cela un segreto più grande ai membri comuni dell'⟦Horde=Orda⟧. Per noi è sacro.", "." },
   ["77088fb2462aea8f"] = { "Se ti serve tempo per riposare e recuperare le forze, il posto migliore è la locanda di Dolanaar. Il locandiere Keldamyr si prenderà cura di te.", "." },
@@ -15,6 +14,7 @@ WFJ.Data.add("gossip", {
   ["7723dccfa9fcd4b9"] = { "Giri il corpo e vedi sull'orchessa morta i segni di lame e incantesimi: la sua armatura è quasi distrutta, i capelli incollati al viso.\n\nDalla descrizione che ne ha fatto Mankrik, non hai alcun dubbio che fosse sua moglie.\n\nLa notizia lo sconvolgerà, ma senti che deve conoscere la verità.", "." },
   ["77260b3feead6251"] = { "Mi dispiace, <fratello/sorella>, ma non venderò i miei raptor a chi non ha dimostrato di essere almeno Amichevole con la tribù ⟦Darkspear=Lanciascura⟧. Quando ti farai valere e ci dimostrerai di essere almeno Amichevole, allora i miei raptor saranno a tua disposizione.", "." },
   ["7726e70c9ac4be60"] = { "Scalporosso, Sabbiafurente, Fendicranio, Ramovile e Scorzasecca. Tutti giurano fedeltà a Jin, e le loro anime a Hakkar. Hai perso.", "." },
+  ["7728ac6cdfca0ba4"] = { "Tutto verrà bruciato fino alle fondamenta, come queste, se lasciamo la montagna ai demoni.", "." },
   ["772983d9ea7580b6"] = { "Mi interessa l'addestramento da stregone.", "." },
   ["772a3d65ac619a4b"] = { "Ho perso la mia ⟦Zandalar Haruspex's Tunic=Giubba dell'Aruspice degli Zandalari⟧, Maywiki. Ne hai una di ricambio?", "." },
   ["772d5039a8a49278"] = { "Dove dovrei cercare E'ko?", "." },
@@ -44,6 +44,7 @@ WFJ.Data.add("gossip", {
   ["779fde1907aa1f52"] = { "Ben combattuto, Narrisha. La prossima volta vi prendiamo, Squadra Rossa!", "." },
   ["77b00f24b14f2449"] = { "Sono troll, insegno sartoria, e questo è il mio saluto predefinito.", "." },
   ["77b1591306410d00"] = { "Tutti i membri dell'⟦Horde=Orda⟧ sono uguali ai miei occhi, {name}. Abbiamo sopportato tutti molti fardelli, e se non fosse per la saggezza e l'onore, non saremmo migliori del Flagello o del mio popolo quando il nostro sangue era contaminato dal demone Mannoroth.\n\nÈ tuo dovere aiutare l'⟦Horde=Orda⟧ e difendere il nostro modo di vivere. Ma è anche tuo dovere sapere quando concedere grazia e compassione, all'amico come al nemico.\n\nCerca di capirlo bene. Questa è la nuova ⟦Horde=Orda⟧, non un esercito generato dai demoni e privo di libero arbitrio.", "." },
+  ["77b1e3527751546f"] = { "Credo di aver approfittato fin troppo dell'ospitalità. Andiamocene da qui.", "." },
   ["77b1fb92b96417b8"] = { "Smettila di fare il bambino, ⟦Razal'blade=Razal Lamatorta⟧. È ora che inizi a comportarti come uno delle forze d'élite del Capoguerra. Non vuoi finire come Gargal, vero?", "." },
   ["77b3acaff9fd8786"] = { "Se hai sentito che tutte le raccolte dell'⟦Horde=Orda⟧ e dell'⟦Alliance=Alleanza⟧ sono state completate, allora hai sentito bene, {class}. Tutte le merci per la guerra che abbiamo raccolto e preparato vengono spedite alla ⟦Cenarion Hold=Fortezza Cenariana⟧, a ⟦Silithus=Silitus⟧, e manca meno di un giorno all'arrivo delle ultime. Dopodiché, credo, non resterà che aspettare di vedere chi ricomporrà lo scettro con cui suonare il gong, che aprirà i cancelli di ⟦Ahn'Qiraj=Ahn'qiraj⟧ e annuncerà la guerra.", "." },
   ["77b7bdd21b4efd5b"] = { "Mi serve un Focalizzatore Vitreo.", "." },

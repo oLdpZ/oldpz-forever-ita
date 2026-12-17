@@ -32,6 +32,7 @@ WFJ.Data.add("gossip", {
   ["afae813357def975"] = { "Panini, focaccine e pane. Appena sfornati!", "." },
   ["afb71b417c494309"] = { "Adesso mi ci vorrebbe proprio un bacio. Sai dove posso trovarne uno?", "." },
   ["afbcc8845c745012"] = { "Non c'è di che! Devo rimettermi in cammino... state attenti, tutti quanti.", "." },
+  ["afbe349abed2aa9c"] = { "Confluenza prismatica allineata.", "." },
   ["afbf809c23e03b6b"] = { "In cambio di un ⟦Sulfuron Ingot=Lingotto di Sulfuron⟧ ho l'autorizzazione a concederti una copia dei progetti per forgiare un Martello di Sulfuron.\n\nOra, chi è avventuroso come te starà probabilmente pensando: \"A che mi servirebbe mai un martello così, quando quello che ho già è di gran lunga superiore?\"\n\nBe', lascia che ti dica una cosa, <bello/bella>: non c'è niente di più superiore di ciò che può diventare il Martello di Sulfuron!", "." },
   ["afc6232e03eb7e57"] = { "%s scrolla le spalle.", "." },
   ["afcd3a9e3132d1a3"] = { "La scuola di negromanzia nota come Scholomance si trova sull'isola in rovina di Caer Darrow, nelle ⟦Western Plaguelands=Terre Infette Occidentali⟧.", "." },

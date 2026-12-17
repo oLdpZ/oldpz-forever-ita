@@ -38,5 +38,6 @@ WFJ.Data.add("gossip", {
   ["29cdff81f5ad0961"] = { "Contaci!", "." },
   ["29d8a20ef6e35cfe"] = { "Userò bene il tempo, mio signore. Grazie.", "." },
   ["29db4ac3fde21f99"] = { "Mio fratello diceva che con questa rotta commerciale avremmo fatto un sacco di soldi, ma non mi aveva detto che toccava a me vivere da questa parte. Se ripassi di qui con lo zeppelin, potresti portarmi qualcosa da mangiare? A Orgrimmar vendono la carne migliore, e mi farebbe proprio comodo qualcosa che non sia morto settimane prima di smettere di muoversi.", "." },
+  ["29efb5e7bba8fbd8"] = { "La cara Hyacinth aiuta quando può, ma è solo una creatura piccola e volubile.", "." },
   ["29f81c8ae83030ee"] = { "La leggenda narra che nei luoghi di conflitto estremo, in quelle che oggi sono note come ⟦Plaguelands=Terre Infette⟧, possano sgorgare dal terreno sorgenti pure e sacre. L'acqua di quelle sorgenti è stata chiamata '⟦Blood of Heroes=Sangue degli Eroi⟧' da artigiani e gente comune, in onore di coloro che caddero nella guerra contro il Flagello.", "." },
 })

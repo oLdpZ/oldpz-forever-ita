@@ -25,6 +25,7 @@ WFJ.Data.add("gossip", {
   ["be75ed09b7b88b08"] = { "Mmm, ti ha mandato Swart da me, vero?\n\nBe', di Swart ci si è sempre potuti fidare, quindi vuol dire che sei pront<o/a> a prendere parte alla prossima sapta: la sapta del fuoco.\n\nLo vedo già nei tuoi occhi, l'ardore, il desiderio. Hai assaggiato il potere e ora ne vuoi ancora. Pazienza, {name}. Ricorda ciò che ti ha insegnato la terra. Potere e distruzione arriveranno facilmente, ma devi comunque sapere quando trattenere la mano.", "." },
   ["be78092f11a43928"] = { "Salute. Insegno ai maghi tra gli gnomi, e tu sei <un/una> <mago/maga>.", "." },
   ["be7cd833904df3eb"] = { "Qui, <buono/buona> a nulla...! Se vuoi renderti utile, ascolta in fretta!", "." },
+  ["be8bd9f21c22d0ad"] = { "Salute, <viaggiatore/viaggiatrice>.\n\nSe vuoi procurarti forniture dai Guardiani di Hyjal, io o Aisarra possiamo aiutarti. Lei fornisce schemi di professione a chi si è dimostrato degno, mentre io offro altre merci che non richiedono la perizia di un artigiano.", "." },
   ["be916e2d0a7798ce"] = { "Ti invidio davvero, {name}. Fai un lavoro straordinario.", "." },
   ["be98493744061bd6"] = { "Sveglia, ragazzi! Il nemico è in vista! In formazione, subito!", "." },
   ["bea36a2118f99cbb"] = { "Mmmmm... Quello gli ha sfiorato la spalla. Grumlar aveva ragione, il mirino è leggermente storto. Ma è abbastanza facile da sistemare.", "." },
