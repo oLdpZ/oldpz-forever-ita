@@ -548,8 +548,14 @@ Data\Unit\Unit_0215.lua
 Data\Unit\Unit_0216.lua
 Data\Unit\Unit_0218.lua
 Data\Unit\Unit_0220.lua
+Data\Unit\Unit_0222.lua
 Data\Unit\Unit_0227.lua
+Data\Unit\Unit_0228.lua
 Data\Unit\Unit_0230.lua
+Data\Unit\Unit_0235.lua
+Data\Unit\Unit_0236.lua
+Data\Unit\Unit_0237.lua
+Data\Unit\Unit_0240.lua
 Data\Unit\Unit_0242.lua
 Data\Unit\Unit_0244.lua
 Data\Unit\Unit_0246.lua

@@ -8,6 +8,7 @@ WFJ.Data.add("unit", {
   [259054] = { "Patriarca delle Pianure Selvagge", nil, 0x365ad7e8, nil, ".m" },
   [259055] = { "Cacciatrice delle Pianure Selvagge", nil, 0x84bb69b3, nil, ".m" },
   [259056] = { nil, nil, 0x3380d728, nil, "em" },
+  [259058] = { "Sciamano Plasmatore di Venti", nil, 0x9d0466ed, nil, ".m" },
   [259118] = { "Muln Terra Furiosa", nil, 0xebe59302, nil, ".m" },
   [259119] = { nil, nil, 0x2b95d766, nil, "em" },
   [259190] = { nil, nil, 0x5cf3c894, nil, "em" },

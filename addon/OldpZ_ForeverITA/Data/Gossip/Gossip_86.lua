@@ -14,6 +14,7 @@ WFJ.Data.add("gossip", {
   ["861c4c41d2641eca"] = { "%s ha l'aria stanca. Poi sbadiglia e si sdraia accanto ad ⟦A-Me 01=E-Mi 01⟧", "." },
   ["86222efd23b1bb0f"] = { "E di onore ne avrai molto, non ho dubbi. Parla con Martin Lindsey alle Pozze delle Visioni. È una grotta sul fianco dell'⟦Spirit Rise=Altura degli Spiriti⟧.", "." },
   ["862f76834e644458"] = { "La ⟦Might of Kalimdor=Forza di Kalimdor⟧ fermerà la loro avanzata!", "." },
+  ["8630e801d50c144a"] = { "Una Pietra del Flagello dell'Invasore è l'insegna delle truppe scelte del Flagello. A volte si trovano addosso alle più forti tra le truppe schierate nelle ⟦Plaguelands=Terre Infette⟧. Uccidere una creatura simile è davvero una sfida, ma una sfida da accogliere con gioia quando si porta un distintivo per sconfiggere il male.\n\nAl momento l'⟦Argent Dawn=Alba d'Argento⟧ offre un emblema del valore in cambio di dieci di queste insegne. Portamele qui e farò in modo che tu riceva la giusta ricompensa.", "." },
   ["8631479d57a91197"] = { "Confido che la Luce sia con te, {name}. C'è qualcosa in cui posso aiutarti?", "." },
   ["86358ad34cb9fff6"] = { "Hai fatto bene a cercarmi. Ti chiederei un piccolo favore. In cambio, posso insegnarti molto.", "." },
   ["863cc235a53b93ad"] = { "Preda misera.", "." },

@@ -21,6 +21,7 @@ WFJ.Data.add("gossip", {
   ["f941b72266268d1e"] = { "E a tagliare il traguardo è l'auto degli gnomi! Vincono gli gnomi!", "." },
   ["f942cc351a1c711a"] = { "Non vale la pena rispondere.", "." },
   ["f94ba3aced283379"] = { "Le ⟦Silverwing Sentinels=Sentinelle Alargentea⟧ saranno in debito con te, {class}. Troverai Elfarran, il nostro maestro di battaglia, nel Castello di ⟦Stormwind=Roccavento⟧, presente all'udienza del re bambino. Che la Dea vegli su di te!", "." },
+  ["f94d946a7e7d810b"] = { "I Kor'kron non abbandonano i propri compagni. Ho bisogno che tu trovi degli alleati ed entri in quel forte. Trova il comandante e portalo fuori di lì. Lo scontro era quasi finito mentre fuggivamo, e sono certa che gli umani l'abbiano fatto prigioniero.", "." },
   ["f952964e1692d7f4"] = { "Ora resta un solo passo per liberarci della minaccia dello Scortica Anime...", "." },
   ["f954053dee41e01b"] = { "Abbiamo tutti i lingotti di rame che ci servono. Grazie per l'aiuto, {class}. Potresti dare una mano con gli altri materiali che si stanno raccogliendo qui.", "." },
   ["f958144a90778e7c"] = { "Io non ti do problemi, capo.", "." },

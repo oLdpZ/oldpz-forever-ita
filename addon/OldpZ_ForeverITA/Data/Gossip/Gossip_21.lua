@@ -49,6 +49,7 @@ WFJ.Data.add("gossip", {
   ["21d7bc6549c462e8"] = { "Attendiamo una partita di uova di drago nero dalle ⟦Burning Steppes=Steppe Ardenti⟧. Crediamo che, studiandole, faremo enormi progressi nelle nostre conoscenze.", "." },
   ["21da45b0cf853349"] = { "L'altro giorno ho sentito ⟦Regnus Thundergranite=Regnus Tuonabestie⟧, nell'Salone delle Armi, vantarsi di un nuovo trofeo per la sua tana. Se cerchi l'addestramento di un cacciatore esperto, Regnus è quello giusto.", "." },
   ["21ed3e29db13698f"] = { "Oh, santo cielo, non di nuovo... Siediti, <giovanotto/signorina>.\n\nDi sicuro Rutgar ti ha già raccontato parte della storia, quindi ti risparmio i dettagli noiosi e vengo dritto al sodo.", "." },
+  ["21ee3b7e3b40b192"] = { "Siamo finiti in mezzo a una dannata battaglia, ecco cos'è successo. Ci avevano mandati qui per infiltrarci nelle segrete sotto il forte dell'Isola di Alcaz e prelevare un obiettivo di grande valore.\n\nAvevamo appena eliminato le guardie umane all'esterno e stavamo per scendere nelle profondità del forte quando una forza di naga ci ha presi sul fianco. A quanto pare avevano le loro mire su quel posto!", "." },
   ["21f2c6ec74f55d10"] = { "La vostra morte alimenta la mia forza!", "." },
   ["21f50b800008877b"] = { "La Torre di Brinarossa è stata distrutta dall'⟦Alliance=Alleanza⟧!", "." },
   ["21f6fcb886c2bc76"] = { "<La testa di Othmar ti osserva da poco lontano.>\n\nChe... cosa... vuoi...\n\n<Lurido/Lurida>... {race}...", "." },

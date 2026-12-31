@@ -8,6 +8,7 @@ WFJ.Data.add("unit", {
   [260235] = { "Chelatrappola", nil, 0xb1537216, nil, ".m" },
   [260343] = { nil, nil, 0x0a6af52a, nil, "em" },
   [260359] = { nil, nil, 0x0b38c33f, nil, "em" },
+  [260383] = { "Sergente Ulka", nil, 0x037b5046, nil, ".m" },
   [260390] = { "Capitano Monetastorta", nil, 0x039fac2b, nil, ".m" },
   [260391] = { "Capitano Haynes", nil, 0x20daad9d, nil, ".m" },
   [260405] = { "Capitano del Porto Frizzavapore", nil, 0x6dcdf2f7, nil, ".m" },

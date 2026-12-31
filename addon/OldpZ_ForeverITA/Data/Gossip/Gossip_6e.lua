@@ -48,6 +48,7 @@ WFJ.Data.add("gossip", {
   ["6ed8c284491135c1"] = { "Di' al direttore che ora questa prigione è nostra!", "." },
   ["6edb42d5d7a22ac8"] = { "Cyndra non sarà frizzante come le sue pozioni, ma i suoi modi gentili sono adatti a insegnare il mestiere. La trovi appena a est della locanda di Dolanaar.", "." },
   ["6eddabd2707bec3e"] = { "Il mastro artigiano Omarion è svanito una notte. Come un peto al vento... Puf! Sparito! Bah, ora resto solo io a fabbricare la roba per i ragazzi al fronte.", "." },
+  ["6ee783d56a9853cc"] = { "Dov'è il comandante adesso?", "." },
   ["6ee81efe6788ba3d"] = { "Nessuno può resistere ai Serpent Lords!", "." },
   ["6eea63550b5d2185"] = { "Che combattimento eccezionale! Hai reso orgoglioso un vecchio. Continua così e stasera la birra la offro io.", "." },
   ["6eec29471dc66aad"] = { "{name} conquista la miniera! Se nessuno interviene, l'⟦Alliance=Alleanza⟧ la controllerà fra 1 minuto!", "." },

@@ -8,4 +8,5 @@ WFJ.Data.add("unit", {
   [274852] = { nil, nil, 0xf1af30ac, nil, "em" },
   [274853] = { "Bottaio Ishtar", nil, 0xdd2ac58a, nil, ".m" },
   [274916] = { "Guardiamorte Vigile", nil, 0x7542ab47, nil, ".m" },
+  [274974] = { "⟦Orgrimmar Grunt=Grunt di Orgrimmar⟧ Rabbioso", nil, 0x71fb9880, nil, ".m" },
 })

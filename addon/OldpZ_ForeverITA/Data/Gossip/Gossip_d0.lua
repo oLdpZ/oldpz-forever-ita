@@ -9,6 +9,7 @@ WFJ.Data.add("gossip", {
   ["d01b24f1447d91de"] = { "Onori la mia specie, {name}. Abbatti i nemici di Kalimdor! Mostra loro cosa significa deturpare la terra dell'eterna luce stellare.\n\nTi sei <guadagnato/guadagnata> un altro potenziamento. Dammi il tuo anello con sigillo, così che io possa rafforzarne il potere.", "." },
   ["d01de45166da4d03"] = { "Hai tanta fretta di morire? Sarò felice di accontentarti...", "." },
   ["d02361ed268d1225"] = { "Capito.", "." },
+  ["d02436a4f309b800"] = { "Sono riuscito a rimediare un'armatura e una lama mentre uscivo, nel caso trovassi guai in superficie.\n\nNon so come ringraziarti per avermi salvato. Dubito che ci rivedremo, quindi spero che la ricompensa che ti ho promesso sia sufficiente. Solo, ehm, fa' attenzione quando l'avrai presa. È preziosa, ma può anche portare guai.\n\nRicorda soltanto... se qualcuno te lo chiede, Mason Connery è morto.", "." },
   ["d029618373c7816a"] = { "Narain, mi serve un altro kit speciale.", "." },
   ["d02a50fc0c9d6c3a"] = { "Mi interessa l'addestramento da sarto.", "." },
   ["d02c969df99ba7ad"] = { "<Bibbly annusa l'aria.>\n\nLo senti questo odore? È l'odore di un goblin di successo.\n\n<Bibbly annusa di nuovo l'aria.>\n\nO forse è l'odore di queste vecchie ossa?", "." },

@@ -5,6 +5,7 @@ WFJ.Data.add("gossip", {
   ["95062a863bb6ca1f"] = { "Ottimo lavoro, tutti quanti! Il Flagello nel castello è stato sconfitto.", "." },
   ["95074dc701121123"] = { "<Continua ad ascoltare.>", "." },
   ["9514cfda25ca2fb3"] = { "Uccidetela! Prendete la fattoria!", "." },
+  ["951f5ecb45a62c04"] = { "Che c'è di nuovo, {class}? Hai qualcosa per me?", "." },
   ["952031770d5eefb4"] = { "Per la Luce! Non va per niente bene. C'è qualcosa che non capisci, {name}.", "." },
   ["9521b42d8c75c952"] = { "Aaahh... Molto bene. Ora sparisci!", "." },
   ["952de74b1700a45d"] = { "Banca in torre centrale di ⟦Trade Quarter=Quartiere del Commercio⟧. Tu non sbagliare.", "." },

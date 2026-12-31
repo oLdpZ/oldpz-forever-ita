@@ -43,6 +43,7 @@ WFJ.Data.add("gossip", {
   ["419e261a84312fea"] = { "Godetevi il tempo che vi resta come «ospiti» nel regno del mio signore, finché il suo giudizio non arriverà, inevitabile. Non saprete quando, ma arriverà.", "." },
   ["41a8b4ed9d3be8f3"] = { "Vorrei sapere dove trovare un istruttore di professioni qui vicino.", "." },
   ["41aeed650c795c10"] = { "Presto, {name}! Dobbiamo trovare un riparo!", "." },
+  ["41b1920ebc4ad7a4"] = { "Fatto prigioniero, credo. Copriva la nostra retroguardia mentre io guidavo la ritirata, ma l'ho visto prendere un colpo di martello da guerra sul braccio dell'ascia e un altro sull'elmo. È crollato di schianto. Sono certa che fosse gravemente ferito, ma si muoveva ancora quando l'ho perso di vista.\n\nSiamo tornati al molo, ma i naga avevano affondato la nostra barca. Gli altri due superstiti sono morti poco dopo e, finché non sei arrivat<o/a> tu, pensavo che non avrei tardato a seguirli.", "." },
   ["41b42720128b57e5"] = { "<Abbassa la fiamma nel braciere.>", "." },
   ["41c28d4c93a11143"] = { "Enormi cristalli risonanti qiraji squarciano la crosta terrestre di Kalimdor. Creature colossali di ossidiana irrompono dalla terra appena spaccata.", "." },
   ["41c56b032ee85f7c"] = { "Quali richieste?", "." },

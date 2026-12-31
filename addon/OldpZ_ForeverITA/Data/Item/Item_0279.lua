@@ -47,6 +47,8 @@ WFJ.Data.add("item", {
   [279390] = { "Da consegnare al piano più basso di Dun Garok.", 0xc37b032c, "u" },
   [279395] = { "Apri una fiala e posala a terra in un punto elevato con una buona visuale.", 0x841fffbc, "u" },
   [279415] = { "Tutto ciò che resta di una manifestazione di odio ardente.", 0x627fc455, "u" },
+  [279450] = { "Usa: Combina $N1 Operative Insignia.", 0xaff8a3f5, "u" },
+  [279471] = { "Usa: Aggiunge questo giocattolo alla tua collezione di Giocattoli.", 0x0ae5b1c7, "u" },
   [279488] = { "Aumenta di $N1 il tuo livello effettivo di furtività. L'effetto raddoppia di notte.", 0x66c4bda3, "u" },
   [279493] = { "Aumenta del $N1% tutta la minaccia generata.", 0x78253b7d, "u" },
   [279519] = { "Ricevi Cenarius' Gift per $D1.", 0xd0d2b2cf, "u" },

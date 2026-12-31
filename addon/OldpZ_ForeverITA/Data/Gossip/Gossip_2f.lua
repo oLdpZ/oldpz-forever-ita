@@ -54,6 +54,7 @@ WFJ.Data.add("gossip", {
   ["2fe22e083f9b20d1"] = { "Ah sì, la Scuoiatura. Nessuno maneggia un coltello da scuoiatore meglio di ⟦Yonn Deepcut=Yonn Taglio Fondo⟧. Lo trovi nella grande tenda all'angolo nord-ovest del villaggio.", "." },
   ["2feee9f60bf322c7"] = { "È stato un incidente. Dovevi farlo.", "." },
   ["2ff39446e9d63573"] = { "Devo dire che sono colpito, {name}. Quando ho affrontato il mio vilsegugio, ne sono uscito a malapena vivo. Sento che hai il potenziale per diventare uno degli stregoni più potenti di quest'epoca.", "." },
+  ["2ff7240a1339358f"] = { "Mamma mia! Dici di averlo estratto direttamente da un gigante? Sei matt<o/a>!\n\nQuesto è il pezzo di azsharite più grosso che abbia mai visto, e più puro dei... \"regali\"... che i giganti di solito lasciano sulle colline.\n\nDeve pesare un bel po': lascia che te lo tolga dalle mani! Avrai un generoso compenso per il ritrovamento, naturalmente.", "." },
   ["2ffaa63d361ca82c"] = { "Bisogna fare qualcosa per la tribù dei Selvanera.", "." },
   ["2ffbb1f19876b79d"] = { "Nella gita di ieri, Marduk ci ha mostrato che i draghi tollerano la carne di umanoidi uccisi da poco, ma solo se sono morti lentamente e dolorosamente.", "." },
 })

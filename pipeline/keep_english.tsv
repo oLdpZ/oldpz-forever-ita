@@ -25,14 +25,17 @@ book	2351	text	76a7d3de61af5e0e	<HTML> <BODY> <IMG src="Interface\Pictures\14679
 book	2828	text	3d72f53a489145b1	<HTML> <BODY> <IMG src="Interface\Pictures\21037_crudemap_256"/> </BODY> </HTML>
 book	2858	text	0f909e654bdc84cf	<HTML> <BODY> <H1 align="center"> Anthony Ray Stark </H1> <H2 align="center"> 1961 - 2005 </H2> </BODY> </HTML>
 book	1002904615	text	02c5227a409d84eb	A deh bwoyar, di icense di iman. A mek fus'obeah nyamanpo so craaweh. Dim Fus smadda atuad deh is difus, Riva deh ginnalka wi fus honnah. Is iman ginnalka chakari di atuad fus'obeah, Di fus'obeah dim deh difus so ting fu mek deh difus.
+book	1214271860	text	cc58774ec98be837	WF 43.4, 67.8
 gossip	000c2356b6a1e74a	text	000c2356b6a1e74a	...
 gossip	001246e411f736bd	text	001246e411f736bd	Eh?
 gossip	0014954c35ae7b6f	text	0014954c35ae7b6f	NO!
 gossip	0014a5ac35b2778f	text	0014a5ac35b2778f	No!
 gossip	0041b5e33180b73c	text	0041b5e33180b73c	Raaaaaaaaaaaaarrrr!
 gossip	005f2f383e1146c8	text	005f2f383e1146c8	Martens, Reblock, Adinay, Nikeson...
+gossip	028d3da7ecdc5fa0	text	028d3da7ecdc5fa0	A noth ve hamerung rogesh regenthor odes nud.
 gossip	039ca46f29d1762f	text	039ca46f29d1762f	Uldaman
 gossip	03e660b4e0127533	text	03e660b4e0127533	...Sampson, Yorick, Chamley...
+gossip	0adb0b90cfe0642c	text	0adb0b90cfe0642c	Wos ash me melka va wos nevren ve kaelsig wos danagarde?
 gossip	0b53b3167810ac17	text	0b53b3167810ac17	TEST
 gossip	0c44c249eb2a1a61	text	0c44c249eb2a1a61	Proudtusk!
 gossip	0f83476212bb69b9	text	0f83476212bb69b9	sdsd
@@ -60,6 +63,7 @@ gossip	3d81a117a1e8fcda	text	3d81a117a1e8fcda	AAAAAAAAAAAAAAAARGH!
 gossip	413b25d55ac4baf1	text	413b25d55ac4baf1	ROOKERY MINION death DEBUG
 gossip	453313f0c474ea31	text	453313f0c474ea31	Hmm...
 gossip	473bc6b3c4692b41	text	473bc6b3c4692b41	A noth nandige Waldir Vohl Falhedring.
+gossip	4878e6cab0a05c56	text	4878e6cab0a05c56	Vandar ruftos hir wos lordaere ru wos Aldonoth Ergin?
 gossip	60941e4970c33522	text	60941e4970c33522	ROOKERY MINION SPAWN DEBUG
 gossip	62e46b272668e5b6	text	62e46b272668e5b6	capture point Progress1
 gossip	62e46b282668e5b7	text	62e46b282668e5b7	capture point Progress2
@@ -98,6 +102,7 @@ gossip	a04353e9f5f8e0d0	text	a04353e9f5f8e0d0	GOSSIP_OPTION_ARMORER
 gossip	a0ccd09de8a53fb3	text	a0ccd09de8a53fb3	Tormil, Gamlor, Shefferd, Cowry...
 gossip	a14497cc383df7e9	text	a14497cc383df7e9	Vorfalk
 gossip	a2fbd4aa2eafa908	text	a2fbd4aa2eafa908	saved world state is: $2285W
+gossip	a8321ee6fe19cc26	text	a8321ee6fe19cc26	A noth i aldonoth koshvel.
 gossip	a91e6b342b89fe53	text	a91e6b342b89fe53	<PH> Incoming Mages <PH>
 gossip	aa8418f61dd23ed2	text	aa8418f61dd23ed2	Lok-tar, Walton.
 gossip	ace8e2896509bdfa	text	ace8e2896509bdfa	Tauren.
@@ -107,11 +112,13 @@ gossip	b3811fffbe9beed9	text	b3811fffbe9beed9	DING!
 gossip	b929c7a4f762a927	text	b929c7a4f762a927	Testing 1
 gossip	b929c7a5f762a928	text	b929c7a5f762a928	Testing 2
 gossip	b929c7a6f762a929	text	b929c7a6f762a929	Testing 3
+gossip	c044f117d8db72d3	text	c044f117d8db72d3	Vandar ruftos hir wos lordaere ru Danagarde Eloderung?
 gossip	c06fcdac0a597da0	text	c06fcdac0a597da0	Ok-hoga Ganrokh - Rugosh we mok Gimil
 gossip	c27966bc5ad8e8e4	text	c27966bc5ad8e8e4	Jungle Fever
 gossip	c2c60260e03140da	text	c2c60260e03140da	Arrrgh!
 gossip	c67a46777861c2ab	text	c67a46777861c2ab	Me, o ealdor Veldbarad. Bor nud faergas me thor se o daegil aldonoth? Majis Y gol nuff nud o algos se ash?
 gossip	c8d82dd6cfc01e9b	text	c8d82dd6cfc01e9b	Ahhh... Ironfoe.
+gossip	d3089b656506ca06	text	d3089b656506ca06	Vandar ruftos hir wos lordaere ru Aldonoth Tiras?
 gossip	d4ab074ca804d19c	text	d4ab074ca804d19c	Bethek
 gossip	d5719c85343a1d5c	text	d5719c85343a1d5c	Malfurion!
 gossip	d5772dc9fff3715c	text	d5772dc9fff3715c	RAAAAAAAR!
@@ -119,6 +126,7 @@ gossip	d637159a1c205aac	text	d637159a1c205aac	Anathera!
 gossip	da53abe0fcc8d922	text	da53abe0fcc8d922	Renault...
 gossip	dace0c6dd6e3bfd4	text	dace0c6dd6e3bfd4	ZZzzzz....
 gossip	dc59394d90d36472	text	dc59394d90d36472	Generic Text2
+gossip	de561bde9dcf7847	text	de561bde9dcf7847	Vandar ruftos hir wos lordaere ru Lordaere Wirsh?
 gossip	e1f5ef15819f5967	text	e1f5ef15819f5967	Uggel
 gossip	e6013d42cce7163b	text	e6013d42cce7163b	Whiplash
 gossip	e84464a6c5a8d828	text	e84464a6c5a8d828	Staffron...
@@ -3119,9 +3127,13 @@ unit	215643	name	d17bafb41dd509b9	Tokal
 unit	220984	name	4da3068346bcc079	Fizbuz Mithril
 unit	227853	name	9d8ac1b7e7ea0b92	Pix Xizzix
 unit	230317	name	51b254611d03bbe6	Mokvar
+unit	235903	name	c9a4ca84d877c177	Ekkal
+unit	236770	name	338225456362a685	Korsa
+unit	240482	name	47f269e36049bb7f	Berdun Cliffbrew
 unit	246152	name	10edc36291f857b8	Shari Stilwell
 unit	247226	name	5daf5231c274b308	Kelsey Fargo
 unit	247229	name	84af36b082f6b36e	Daniel
+unit	247473	name	b1515197a156ddbb	Izvi Gildfizz
 unit	248198	name	6a7137251d9de9d8	Aza'bek
 unit	248200	name	5e9265ee91752a63	Fizzlefuse
 unit	248202	name	e39506cd28c2d6c7	Jim'bek
@@ -3150,6 +3162,7 @@ unit	256658	name	e77594955cf953c3	Gur'dok
 unit	256710	name	862c90247538988d	Tran'gul
 unit	257059	name	4120018245c1fe63	Chub'chob
 unit	257292	name	4c20878d9a3ee200	Brakkit
+unit	257648	name	9d6095f2e0e41c19	Tanis Alderwood
 unit	258048	name	c97ebb97822fe832	Jom-jom
 unit	258935	name	a7e240ddbc7d83dc	Curly
 unit	258963	name	d25ca31d74f7ec97	Hurley
@@ -3202,6 +3215,8 @@ unit	271929	name	7d00d1521eb9998f	Shen'dorei Windwell
 unit	272328	name	ec56d1b70891da62	Mini Diablo
 unit	272329	name	67eb028653b866a3	Zergling
 unit	272526	name	bc8276422b05df72	Glix Xizzix
+unit	272957	name	6df7b891a37b0277	Adelbert Edmunds
+unit	272958	name	649698ab36274fff	Rickard Hardee
 unit	274833	name	ae5309aabb51f22e	An'drak
 unit	274834	name	96fc0901766ab2ca	Evermore
 unit	274845	name	e1cd062a7d6298f0	Pallwick Boneset

@@ -19,6 +19,7 @@ WFJ.Data.add("gossip", {
   ["334589cebe5d8b96"] = { "Cosa piace mangiare a Dadanga?", "." },
   ["3346d37f9cc660ea"] = { "I lingotti sono solo in esposizione!", "." },
   ["3347503aacf34dff"] = { "Benvenuti, tutti quanti, alla ⟦Darkmoon Faire=Fiera di Lunacupa⟧, il più grande evento del mondo intero! Abbiamo di tutto... cibo delizioso, bevande forti, manufatti esotici, letture del futuro, premi straordinari ed emozioni senza fine! Non dimenticate di consegnare i vostri Darkmoon Faire Prize Ticket a ⟦Gelvas Grimegate=Gelvas Strappafizz⟧! Ne bastano cinque o più e siete sulla strada per i premi più meravigliosi di tutta Azeroth. Tutti vincono!", "." },
+  ["334a4926628435c8"] = { "Che cosa... vuoi, {class}?", "." },
   ["334adcef17724e42"] = { "Parlami dei cimiteri.", "." },
   ["33559eb0c56f68ad"] = { "Uscire di qui senza una lama nella schiena o il veleno nelle vene sarebbe già un'impresa.", "." },
   ["33581f36d40ee504"] = { "Presto conoscerete il prezzo della vostra intromissione, mortali... Il padrone è quasi integro... E quando si leverà, il vostro mondo cesserà di esistere.", "." },

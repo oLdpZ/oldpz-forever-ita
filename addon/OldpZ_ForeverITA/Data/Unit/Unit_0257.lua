@@ -11,6 +11,7 @@ WFJ.Data.add("unit", {
   [257429] = { "⟦Shadowforge Digger=Scavatore di Forgiascura⟧ Furioso", nil, 0xe55f767a, nil, ".m" },
   [257551] = { "Valreaa Valvento", nil, 0x3a1c51c8, nil, ".m" },
   [257554] = { "Halaan Occhio di Falco", nil, 0xb61ebf1d, nil, ".m" },
+  [257648] = { nil, nil, 0x9d6095f2, nil, "em" },
   [257861] = { "Ammiraglia Lamora", nil, 0x7f2fde5c, nil, ".m" },
   [257901] = { "Bucaniere del Mare d'Oriente", nil, 0x0d44c347, nil, ".m" },
   [257910] = { "Moschettiere del Mare d'Oriente", nil, 0xd187fab3, nil, ".m" },

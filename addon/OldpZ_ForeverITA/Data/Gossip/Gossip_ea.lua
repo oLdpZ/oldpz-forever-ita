@@ -59,7 +59,6 @@ WFJ.Data.add("gossip", {
   ["eadc8682795d6390"] = { "Certo, certo. Abbiamo un istruttore di Estrazione proprio qui in città. Cerca Krunn nell'angolo nord-occidentale, accanto alla locanda.", "." },
   ["eadd51340effa30c"] = { "Non merito tanto, signore.", "." },
   ["eadde088653f7dc7"] = { "Udite, abitanti di Tanaris! Sia noto a tutti che {name} è un membro osannato del Mithril Order. Un fabbro d'onore, dedizione e pazienza infinita. Tre urrà per {name}!", "." },
-  ["eae5b0529361e224"] = { "Mostramele!", "." },
   ["eae671f6e987f267"] = { "È troppo tardi, sciamano. La tempesta cresce e non c'è niente che tu possa fare per fermarla!", "." },
   ["eaf5d7b612a775cb"] = { "Sfrontatezza. Al maestro ⟦Ravenholdt=Corvolesto⟧ la sfrontatezza non piace.", "." },
   ["eaff521f0eb86ea1"] = { "%s ulula di gioia alla vista del suo pranzo!", "." },

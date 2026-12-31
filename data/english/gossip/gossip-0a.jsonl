@@ -35,6 +35,7 @@
 {"id": "0acd72085f3c8394", "field": "text", "en": "I sense a great power among us, Commander. Is the spell ready?", "hash": "0acd72085f3c8394", "src": "vmangos@13b49dc"}
 {"id": "0ad086a7537604a7", "field": "text", "en": "The Iceblood Graveyard is under attack!  If left unchecked, the Horde will capture it!", "hash": "0ad086a7537604a7", "src": "vmangos@13b49dc"}
 {"id": "0ad5fd37e94f3d21", "field": "text", "en": "Be gone, infidel!  May the power of the Abyss smite you down!", "hash": "0ad5fd37e94f3d21", "src": "vmangos@13b49dc"}
+{"id": "0adb0b90cfe0642c", "field": "text", "en": "Wos ash me melka va wos nevren ve kaelsig wos danagarde?", "hash": "0adb0b90cfe0642c", "src": "collector@1.60.1.71427", "npcs": [11055]}
 {"id": "0ae6485afc32f60f", "field": "text", "en": "You're going to pay for this outrage! Guards!", "hash": "0ae6485afc32f60f", "src": "vmangos@13b49dc"}
 {"id": "0aedf87816222460", "field": "text", "en": "But... Malfurion, Cenarius, Ysera... they still fight. They need me. I must return to the Dream at once.", "hash": "0aedf87816222460", "src": "vmangos@13b49dc"}
 {"id": "0afa20dd4e085251", "field": "text", "en": "Hello once again, $n.  I sense that the flow of time remains threatened by forces that are quite powerful indeed.  Your continued assistance is always welcomed by the bronze dragonflight.$B$BWhile the past is set in its ways, the future is always changing.  The decisions you make in the here and now help guide that change.", "hash": "0afa20dd4e085251", "src": "vmangos@13b49dc"}

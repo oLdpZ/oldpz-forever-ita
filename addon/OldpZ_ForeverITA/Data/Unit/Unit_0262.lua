@@ -8,5 +8,6 @@ WFJ.Data.add("unit", {
   [262492] = { "Rimblat Spacca Terra", nil, 0x4713e6bb, nil, ".m" },
   [262502] = { nil, nil, 0x0b1d7389, nil, "em" },
   [262504] = { "Sciamano del Circolo della Terra", nil, 0x717df848, nil, ".m" },
+  [262523] = { "Calcaventi", nil, 0xf61a12b9, nil, ".m" },
   [262560] = { "Hana Zoccolo Leggero", nil, 0x376e2f50, nil, ".m" },
 })

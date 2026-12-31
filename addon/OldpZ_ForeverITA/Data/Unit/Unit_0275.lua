@@ -2,5 +2,6 @@
 local _, WFJ = ...
 WFJ.Data.add("unit", {
   [275080] = { "Grunt di Rog'mar Infuriato", nil, 0xeb6c2bdf, nil, ".m" },
+  [275437] = { "Scagnozzo Oscuro", nil, 0x3532859c, nil, ".m" },
   [275657] = { nil, nil, 0xf4b8e2fd, nil, "em" },
 })

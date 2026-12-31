@@ -54,5 +54,6 @@ WFJ.Data.add("gossip", {
   ["b2ede4467fcf0668"] = { "Dovete continuare! La loro determinazione vacilla. Bevete dal mio potere e rinnovatevi ancora una volta!", "." },
   ["b2f1c47cdfa5d54a"] = { "Con il culto che spadroneggia impunito su gran parte dell'isola, Lorthuna pensa senza dubbio che siamo con le spalle al muro. Possiamo usare questa sicurezza eccessiva contro di lei.", "." },
   ["b2f4edeed99afd0b"] = { "Sai abbastanza da essere <pericoloso/pericolosa>, ma secondo me hai ancora bisogno di addestramento, {name}.", "." },
+  ["b2fd2fc8e67e7247"] = { "Che cosa ti serve da me, sergente?", "." },
   ["b2fd9df242a87e34"] = { "Faresti meglio ad andartene, <ragazzo/ragazza>. Il mio animale qui ha fame, e gli piace il tuo odore.", "." },
 })
