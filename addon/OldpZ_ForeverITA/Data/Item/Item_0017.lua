@@ -136,6 +136,7 @@ WFJ.Data.add("item", {
   [17706] = { "Ti insegna a creare un ⟦Edge of Winter=Incisore dell'Inverno⟧.", 0x34d0c728, "u" },
   [17708] = { "Aumenta fino a $N1 i danni degli incantesimi di gelo per $D1.", 0xdb82fde4, "u" },
   [17709] = { "Ti insegna a creare un ⟦Elixir of Frost Power=Elisir del Potere del Freddo⟧.", 0x5ac7ed64, "u" },
+  [17712] = { "Trasformati in qualcosa di più consono alla stagione invernale. Richiede una Palla di Neve per l'uso.\nPer quando fuori il tempo è da lupi...", 0xd993690c, "u" },
   [17716] = { "Consente a un ingegnere esperto di trasformare l'acqua in una palla di neve. Il Creaneve impiega un giorno ad accumulare abbastanza freddo da congelare un'altra palla di neve.", 0x355240a4, "u" },
   [17720] = { "Ti insegna a creare un ⟦Snowmaster 9000=Creaneve 9000⟧.", 0xf75cea24, "u" },
   [17721] = { "Aumenta le cure prodotte da incantesimi ed effetti fino a un massimo di $N1.\nAumenta i danni inflitti da incantesimi ed effetti di natura fino a un massimo di $N2.", 0x060db67a, "u" },

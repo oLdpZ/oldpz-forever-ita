@@ -8,7 +8,7 @@ WFJ.Data.add("spell", {
   [437054] = { "Onora gli archivisti.", nil, 0xa62056ef, nil, "um" },
   [437055] = { "Onora gli archivisti.", nil, 0xa62056ef, nil, "um" },
   [437059] = { "Riduce di $N1 il costo in mana dei tuoi incantesimi Sigillo.", nil, 0x0a483d61, nil, "um" },
-  [437063] = { "Riduce di $D1 il tempo di lancio del tuo prossimo incantesimo ⟦Holy Light=Luce Sacra⟧.", "Riduce di $D1 il tempo di lancio del tuo prossimo incantesimo ⟦Holy Light=Luce Sacra⟧.", 0x0f48fc95, 0x4370de11, "uu" },
+  [437063] = { "Riduce il tempo di lancio del tuo incantesimo ⟦Holy Light=Luce Sacra⟧.", "Riduce di $D1 il tempo di lancio del tuo incantesimo ⟦Holy Light=Luce Sacra⟧.", 0xb3ce50a3, 0x793eb1b8, "uu" },
   [437123] = { "Un tiro preciso che infligge il $N1% dei danni dell'arma a distanza.", nil, 0x47f3a308, nil, "um" },
   [437132] = { nil, "Aumenta del $N1% i danni da arcano e da natura subiti.", nil, 0x14d4e0e7, "mu" },
   [437138] = { "Riporta in vita un personaggio morto con $N1 salute e $N2 mana. Non utilizzabile in combattimento.", nil, 0xf0621701, nil, "um" },

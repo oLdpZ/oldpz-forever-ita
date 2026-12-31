@@ -20,8 +20,8 @@ Funziona solo con **World of Warcraft: Forever**. Non è per WoW Classic né per
 | Righe di dialogo dei PNG | 12.163 |
 | Pagine di libri | 928 |
 | Pagine di lettere | 208 |
-| Tooltip degli oggetti | 10.679 |
-| Tooltip delle abilità | 20.087 |
+| Tooltip degli oggetti | 10.694 |
+| Tooltip delle abilità | 20.096 |
 | Testi dell'interfaccia | 15.466 |
 
 - **Missioni** dei livelli 1–20: titolo, obiettivi, descrizione, testo di avanzamento e di completamento, nella

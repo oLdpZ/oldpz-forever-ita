@@ -164,6 +164,10 @@ LAYOUTS = (
         _FOREVER_69913, build=71427, flag_bits=64,
         evidence="Forever 1.60.1.71427, 896 of 896 records (4 with flag bit 64)",
     ),
+    replace(
+        _FOREVER_69913, build=71619, flag_bits=64,
+        evidence="Forever 1.60.1.71619, 1098 of 1098 records (5 with flag bit 64)",
+    ),
 )
 
 

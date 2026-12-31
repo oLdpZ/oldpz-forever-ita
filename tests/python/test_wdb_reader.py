@@ -115,7 +115,7 @@ def test_an_unpinned_build_is_refused(tmp_path, real):
     """ADR-020: a build with no verified layout stops the import rather than guessing one."""
     path = tmp_path / "questcache.wdb"
     path.write_bytes(real[:4] + struct.pack("<I", 99999) + real[8:])
-    with pytest.raises(wdb.WdbError, match=r"build 99999 has no pinned payload layout \(pinned: 69722, 69913, 70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427\)"):
+    with pytest.raises(wdb.WdbError, match=r"build 99999 has no pinned payload layout \(pinned: 69722, 69913, 70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427, 71619\)"):
         wdb.read_quests(path)
     assert "wdb_layout" in str(pytest.raises(wdb.WdbError, wdb.read_quests, path).value)
     # the framing still reads, which is what a rescan list needs
@@ -160,9 +160,9 @@ def test_reads_the_forever_records():
     assert cache.layout.level_at == 8 and cache.layout.min_level_at == 16
 
 
-@pytest.mark.parametrize("build", [70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427])
+@pytest.mark.parametrize("build", [70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427, 71619])
 def test_the_later_forever_layouts_are_the_69913_offsets(tmp_path, build):
-    """Forever 1.60.1.70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346 and 71427 kept 69913's payload layout (dev/wdb_layout over each build's full scan; 71427 adds
+    """Forever 1.60.1.70009, 70124, 70170, 70245, 70291, 70338, 70425, 70450, 70862, 70888, 70938, 70959, 71037, 71139, 71309, 71346, 71427 and 71619 kept 69913's payload layout (dev/wdb_layout over each build's full scan; 71427 and 71619 add
     a per-record flag bit, test_a_flag_bit_after_the_lengths_is_read_only_where_pinned).
     Each pin is its own entry with its own evidence, and the 69913 fixture, restamped, reads the same quests."""
     from dataclasses import replace

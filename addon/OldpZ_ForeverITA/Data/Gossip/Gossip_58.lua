@@ -56,7 +56,6 @@ WFJ.Data.add("gossip", {
   ["58e4fb8bcb1c29ef"] = { "Mi piacerebbe tanto avere uno di quei biglietti della fortuna di cui parlavi! Ho spazio nell'inventario.", "." },
   ["58e5d795eafd567b"] = { "Faccio parte dei Sette, ed è nostro destino montare la guardia. Per sempre.", "." },
   ["58e6a056dc9d1378"] = { "Warg, sei quasi pronto a mangiare? Comincio a preparare.", "." },
-  ["58e8749b8aae967f"] = { "Congratulazioni, {name}: ho il piacere di consegnarti un emblema del valore dell'⟦Argent Dawn=Alba d'Argento⟧!\n\nGli emblemi hanno due scopi. Primo: possono essere usati per migliorare la tua reputazione presso l'⟦Argent Dawn=Alba d'Argento⟧, e questo può darti accesso a opzioni e ricompense riservate ai nostri alleati onorati e riveriti. Secondo: possono essere dati ai nostri intendenti, insieme a del denaro, come pagamento per alcuni degli oggetti più pregiati dell'Alba.\n\nQualunque cosa tu decida, sappi che ti stai guadagnando il tuo distintivo. Ben fatto!", "." },
   ["58ec0561b419e1dc"] = { "Vedo che imparerai in fretta. Per me è un bene, perché di questi tempi ho sempre da fare. Anzi, mi hai fatto venire in mente una cosa: potresti sbrigare una piccola commissione per me?", "." },
   ["58f7b826e1f2b772"] = { "Pane fresco! Pane appena sfornato, qui!", "." },
   ["58f98e3f8174ac5b"] = { "Porto con me entrambe le parti dello scettro.", "." },

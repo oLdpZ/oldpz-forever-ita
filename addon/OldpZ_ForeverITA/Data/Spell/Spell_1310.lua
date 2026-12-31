@@ -24,7 +24,7 @@ WFJ.Data.add("spell", {
   [1310198] = { "Colpisce l'avversario, infliggendo i danni dell'arma e $N1 danni aggiuntivi.", nil, 0x27b9eb8b, nil, "um" },
   [1310199] = { "Colpisce l'avversario, infliggendo i danni dell'arma e $N1 danni aggiuntivi.", nil, 0x27b9eb8b, nil, "um" },
   [1310200] = { "Colpisce l'avversario, infliggendo i danni dell'arma e $N1 danni aggiuntivi.", nil, 0x27b9eb8b, nil, "um" },
-  [1310222] = { "Un attacco brutale che infligge il $N1% dei danni dell'arma. Infligge un ulteriore $N2% dei danni dell'arma contro Giganti, Dragoidi e bersagli in sella. I bersagli in sella vengono disarcionati.", nil, 0x6bba7af9, nil, "um" },
+  [1310222] = { "Un attacco brutale che genera $N1 rabbia e infligge il $N2% dei danni dell'arma. Infligge un ulteriore $N3% dei danni dell'arma contro Giganti, Dragoidi, bersagli in sella e bersagli con un effetto di assorbimento dei danni fisici attivo. I bersagli in sella vengono disarcionati.", nil, 0x605a4586, nil, "um" },
   [1310236] = { "Aumenta la tua rabbia massima di $N1.", nil, 0xc6ddd0b5, nil, "um" },
   [1310243] = { "Infligge danni fisici a un nemico ogni $D1 per $D2.", "Danni fisici inflitti ogni $D1.", 0x922b6035, 0xc8fd5ef3, "uu" },
   [1310285] = { "Trasforma un nemico casuale entro $N1 m in un satiro per $D1. È costretto a parlare in demoniaco e la sua velocità di lancio è ridotta del $N3%.", "Trasformato in un satiro. Parli il demoniaco e la tua velocità di lancio è ridotta del $N1%.", 0xdbe76720, 0x25694a58, "uu" },

@@ -2,7 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("spell", {
   [426019] = { "Mangia (a tuo rischio e pericolo).", "Hai ottenuto un nuovo tipo di vista.", 0xe672e39d, 0x39c94c25, "uu" },
-  [426065] = { "I critici di ⟦Holy Shock=Folgore Sacra⟧ e ⟦Flash of Light=Lampo di Luce⟧ riducono di $D2 il tempo di lancio del tuo prossimo ⟦Holy Light=Luce Sacra⟧ entro $D1.", nil, 0x649bcbed, nil, "um" },
+  [426065] = { "I critici di ⟦Holy Shock=Folgore Sacra⟧ e ⟦Flash of Light=Lampo di Luce⟧ riducono di $D1 il tempo di lancio del tuo ⟦Holy Light=Luce Sacra⟧ per $D2.", nil, 0x75d54f70, nil, "um" },
   [426072] = { nil, "Pieno d'ispirazione.", nil, 0x12978998, "mu" },
   [426080] = { nil, "Assorbe energia per creare barriere neutralizzanti.", nil, 0xeefe44e4, "mu" },
   [426084] = { nil, "Avvolto da uno strato raffazzonato e malfermo di trama di ferro protettiva: l'armatura potrebbe staccarsi da un momento all'altro.", nil, 0x19e2e2b3, "mu" },
@@ -14,8 +14,8 @@ WFJ.Data.add("spell", {
   [426173] = { "Aumenta di $N1 m la portata del tuo Giudizio e del $N2% la tua probabilità di colpire con tutti gli incantesimi.", nil, 0xe1aed3a5, nil, "um" },
   [426174] = { "Ottieni l'abilità Malleable Protection:\n\n$I1\nOra puoi agire durante Protezione Divina e la sua durata aumenta del $N1%, ma invece di renderti immune riduce solo del $N2% i danni che subisci. Inoltre, attivare Scudo Benedetto ti fornisce anche $N3 potenza d'attacco per ogni punto della tua abilità in difesa oltre $N4, per $D1.", nil, 0x00244963, nil, "um" },
   [426175] = { "Incidi sulla tua cintura la runa Malleable Protection:\n\n$I1\nOra puoi agire durante Protezione Divina e la sua durata aumenta del $N1%, ma invece di renderti immune riduce solo del $N2% i danni che subisci. Inoltre, attivare Scudo Benedetto ti fornisce anche $N3 potenza d'attacco per ogni punto della tua abilità in difesa oltre $N4, per $D1.", nil, 0x523ac40a, nil, "um" },
-  [426179] = { "Ottieni l'abilità Infusione di Luce:\n\n$I1\nI critici di Folgore Sacra e Lampo di Luce riducono di $D2 il tempo di lancio del tuo prossimo Luce Sacra entro $D1.", nil, 0x58b745f4, nil, "um" },
-  [426180] = { "Incidi sulla tua cintura la runa Infusione di Luce:\n\n$I1\nI critici di Folgore Sacra e Lampo di Luce riducono di $D2 il tempo di lancio del tuo prossimo Luce Sacra entro $D1.", nil, 0x4905da9b, nil, "um" },
+  [426179] = { "Ottieni l'abilità Infusione di Luce:\n\n$I1\nI critici di ⟦Holy Shock=Folgore Sacra⟧ e ⟦Flash of Light=Lampo di Luce⟧ riducono di $D1 il tempo di lancio del tuo ⟦Holy Light=Luce Sacra⟧ per $D2.", nil, 0x58b745f4, nil, "um" },
+  [426180] = { "Incidi sulla tua cintura la runa Infusione di Luce:\n\n$I1\nI critici di ⟦Holy Shock=Folgore Sacra⟧ e ⟦Flash of Light=Lampo di Luce⟧ riducono di $D1 il tempo di lancio del tuo ⟦Holy Light=Luce Sacra⟧ per $D2.", nil, 0x4905da9b, nil, "um" },
   [426192] = { nil, "Ma ai murloc serve davvero respirare sott'acqua?", nil, 0x90149cf9, "mu" },
   [426195] = { "Quando viene attivata, questa abilità aumenta temporaneamente del $N1% la tua salute massima per $D1. Quando l'effetto termina, la salute aggiuntiva va perduta. Inoltre, durante Metamorfosi, Vendetta fa sì che le tue ali rallentino la tua caduta.", "Salute aumentata del $N1% del massimo e velocità di caduta rallentata durante Metamorfosi.", 0x56419bc8, 0x7d0d7712, "uu" },
   [426199] = { "Infligge $N1 danni da ombra ogni $D1.", "Infligge $N1 danni da ombra ogni $D1.", 0x89116fee, 0x89116fee, "uu" },

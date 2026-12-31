@@ -133,7 +133,7 @@ WFJ.Data.add("spell", {
   [24353] = { "Riduce il costo in mana del tuo prossimo ⟦Revive Pet=Rianima Famiglio⟧ entro $D1 del $N2%.", "Costo in mana di ⟦Revive Pet=Rianima Famiglio⟧ ridotto del $N1%.", 0x3af67b64, 0xc292e046, "uu" },
   [24354] = { "Cura il bersaglio di $N1. Utilizzabile anche sotto silenzio.", "Rigenera $N1 salute.", 0x350c8950, 0x435edd54, "uu" },
   [24355] = { "Rigenera il $N1% del mana al secondo per $D1. Devi sederti per bere.", "$N1% del mana rigenerato ogni secondo.", 0x0f5f34b8, 0x408e795a, "uu" },
-  [24360] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. In quel periodo rigenera $N2 salute e $N3 mana.", "Sonno senza sogni.", 0x34e223e7, 0xdc16b705, "uu" },
+  [24360] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. In quel lasso di tempo, chi la beve recupera $N2 salute e $N3 mana.", "Sonno senza sogni.", 0x07ab97f5, 0xdc16b705, "uu" },
   [24361] = { "Rigenera $N1 salute ogni $D1 per $D2.", "$N1 salute rigenerata ogni $D1.", 0xc7f103fb, 0x65af5ffa, "uu" },
   [24362] = { "Competenza nei tirapugni aumentata di $N1.", nil, 0xcffc0304, nil, "um" },
   [24363] = { "Rigenera $N1 mana ogni $D1 per $D2.", "$N1 mana rigenerato ogni $D1.", 0xa58964ae, 0xdc8a840b, "uu" },

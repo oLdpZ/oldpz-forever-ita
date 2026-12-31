@@ -334,7 +334,7 @@ WFJ.Data.add("spell", {
   [15819] = { "+$N1 potenza d'attacco.", nil, 0xff5c97b2, nil, "um" },
   [15820] = { "+$N1 potenza d'attacco.", nil, 0xff5c97b2, nil, "um" },
   [15821] = { "+$N1 potenza d'attacco.", nil, 0xff5c97b2, nil, "um" },
-  [15822] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. In quel lasso di tempo, chi la beve recupera $N2 salute e $N3 mana.", "Sonno senza sogni.", 0x6caebbed, 0xdc16b705, "uu" },
+  [15822] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. In quel lasso di tempo, chi la beve recupera $N2 salute e $N3 mana.", "Sonno senza sogni.", 0x07ab97f5, 0xdc16b705, "uu" },
   [15823] = { "+$N1 potenza d'attacco.", nil, 0xff5c97b2, nil, "um" },
   [15824] = { "+$N1 potenza d'attacco.", nil, 0xff5c97b2, nil, "um" },
   [15825] = { "+$N1 potenza d'attacco.", nil, 0xff5c97b2, nil, "um" },

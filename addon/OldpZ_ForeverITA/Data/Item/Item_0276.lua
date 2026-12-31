@@ -34,6 +34,7 @@ WFJ.Data.add("item", {
   [276782] = { "Accendi l'aggeggio e invia il segnale a Jurgens.", 0x1a89811d, "u" },
   [276784] = { "Recupera l'anima perduta del destriero del cavaliere della morte, trasformandola in uno spirito del castigo.", 0x775bfb52, "u" },
   [276785] = { "Nella bisaccia ci sono il ⟦Divination Scryer=Veggente della Divinazione⟧ e la ⟦Blessed Arcanite Barding=Bardatura d'Arcanite Benedetta⟧ che hai completato.", 0xf58f943b, "u" },
+  [276786] = { "Aumenta la potenza d'attacco di $N1 per $D1. L'effetto raddoppia contro i Demoni.", 0xd468566f, "u" },
   [276877] = { "Aumenta il livello effettivo di individuazione della furtività di $N1.", 0x56868fcb, "u" },
   [276890] = { "Il testo di questo diario è scritto in spigolosi caratteri draconici.", 0x85f2a860, "u" },
   [276895] = { "Assorbe fino a un massimo di $N1 danni e ti stordisce per $D1. Al termine dello stordimento, la tua velocità di movimento aumenta del $N3% per $D2.", 0x584acd6f, "u" },

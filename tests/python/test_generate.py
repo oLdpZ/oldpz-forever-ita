@@ -222,9 +222,9 @@ def test_the_committed_area_english_is_the_former_quest_area(root):
 
     english = Store(root / "data", english=True)
     area = english.load("area")
-    assert len(area) == 226 and len({ln["hash"] for ln in area}) == 211
+    assert len(area) == 227 and len({ln["hash"] for ln in area}) == 212
     assert {ln["field"] for ln in area} == {"text"}
-    assert {ln["src"] for ln in area} == {"wdb@1.15.9.69722", "wdb@1.60.1.70450", "wdb@1.60.1.70959", "wdb@1.60.1.71037", "wdb@1.60.1.71139", "wdb@1.60.1.71309", "wdb@1.60.1.71346", "wdb@1.60.1.71427"}
+    assert {ln["src"] for ln in area} == {"wdb@1.15.9.69722", "wdb@1.60.1.70450", "wdb@1.60.1.70959", "wdb@1.60.1.71037", "wdb@1.60.1.71139", "wdb@1.60.1.71309", "wdb@1.60.1.71346", "wdb@1.60.1.71427", "wdb@1.60.1.71619"}
     assert all(ln["hash"] == key(normalize_v1(ln["en"])) for ln in area)
     assert not [ln for ln in english.load("quest") if ln["field"] == "area"]
     titles = {ln["id"] for ln in english.load("quest") if ln["field"] == "title"}

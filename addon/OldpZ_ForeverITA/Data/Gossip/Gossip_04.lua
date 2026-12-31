@@ -10,7 +10,6 @@ WFJ.Data.add("gossip", {
   ["040fe4e10482bdcd"] = { "Vediamo quanto sei capace, d'accordo? Se svolgerai questo compito come piace a me, mi prenderò il tempo per insegnarti!", "." },
   ["04114865d44e004e"] = { "Oh, ciao, {class}. A quanto pare l'⟦Alliance=Alleanza⟧ mi ha chiesto di venire qui a tenere il conto di tutta questa carne cotta che la gente sta raccogliendo per via del destino incombente ad ⟦Ahn'Qiraj=Ahn'qiraj⟧. Non sembra divertente?\n\nComunque, immagino che tu voglia sapere quanta ne abbiamo. L'ultima volta che l'ho contata eravamo a $2098w su un totale di $2099w raptor arrosto necessari.", "." },
   ["041596f9266a2929"] = { "Donne...", "." },
-  ["041a8edab0e3b62a"] = { "Una Pietra del Flagello del Corruttore è l'insegna dei signori del Flagello. Un essere potente che detiene una posizione di autorità sul Flagello ne possiede sempre una. Uccidere una creatura tanto malvagia gioverebbe di certo alla causa dell'⟦Argent Dawn=Alba d'Argento⟧, e a tutte le buone cause!\n\nA nome dell'⟦Argent Dawn=Alba d'Argento⟧, ti darò un emblema del valore in cambio di una sola di queste insegne. Sii prudente nel procurartene una, {name}: esseri tanto potenti non vanno presi alla leggera.", "." },
   ["0422e0f2dd854305"] = { "Patetico.", "." },
   ["04230e75e7bea10b"] = { "Di sicuro a Darnassus c'è un sarto che può darti l'addestramento. Quando arrivi, chiedi a una delle ⟦Sentinels=Sentinelle⟧ di Darnassus di indicarti un sarto.", "." },
   ["04272abb5d01f7f6"] = { "Quando un fulmine colpisce l'oceano, perché non muoiono tutti i pesci?", "." },

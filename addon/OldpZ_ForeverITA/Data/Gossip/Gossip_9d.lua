@@ -32,7 +32,6 @@ WFJ.Data.add("gossip", {
   ["9d83db4e0ac26a41"] = { "Un applauso per {name}!", "." },
   ["9d849b0f30a299ea"] = { "Non temere! Ogni destino può essere svelato da chi conosce la via.", "." },
   ["9d8bc9d4aec93208"] = { "Insegnarti le arti dell'ingegneria gnomesca? Non se ne parla! Non da questo gnomo, almeno. Hai un fetore addosso, {name}. Forse parla la pietà, ma ti darò un consiglio.\n\nNel deserto di Tanaris troverai una capanna che appartiene a ⟦Narain Soothfancy=Narain Veravite⟧. In quella capanna c'è un libro magico noto per compiere prodigi. Trova quel libro e potresti ancora imparare la via degli gnomi.", "." },
-  ["9d8cd8e2142c4f5a"] = { "Una Pietra del Flagello del Servitore è l'insegna della truppa del Flagello. A volte si trovano addosso alle più deboli tra le truppe schierate nelle ⟦Plaguelands=Terre Infette⟧, anche se il termine \"più deboli\" va certamente considerato nel suo contesto. Il Flagello, ovunque si trovi, non va mai sottovalutato.\n\nAl momento l'⟦Argent Dawn=Alba d'Argento⟧ offre un emblema del valore in cambio di venti di queste insegne: uno scambio che faccio volentieri, purché tu abbia guadagnato abbastanza Pietre del Flagello!", "." },
   ["9d9ab5db1b0ed918"] = { "Il tuo spirito è debole, e i tuoi colpi lo sono ancora di più!", "." },
   ["9d9d3506eb9f39dd"] = { "Gli aggressori sono fuggiti! Forza e onore all'⟦Horde=Orda⟧!", "." },
   ["9da4aa503064c765"] = { "Dove sono i rinforzi da ⟦Stormwind=Roccavento⟧? Ci segnalano una forte attività dei ⟦Blackrock=Roccianera⟧ a est.", "." },

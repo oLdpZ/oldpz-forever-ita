@@ -13,7 +13,7 @@ WFJ.Data.add("item", {
   [12185] = { "Clicca col pulsante destro per evocare e congedare il tuo ⟦Blood Parrot=Pappagallo di Sangue⟧.", 0x679c4a2a, "u" },
   [12187] = { "Difesa aumentata di $N1.", 0xc1caea0e, "u" },
   [12188] = { "+$N1 Armatura.", 0x5e762e76, "u" },
-  [12190] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. Nel frattempo recupera $N2 salute e $N3 mana.", 0x6caebbed, "u" },
+  [12190] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. Nel frattempo recupera $N2 salute e $N3 mana.", 0x07ab97f5, "u" },
   [12209] = { { "Rigenera $N1 salute in $D1. Devi sederti per mangiare. Se mangi per almeno $D2 diventi Ben Nutrito e guadagni $N4 Agilità per $D3. Inoltre, l'esperienza ottenuta dalle uccisioni aumenta del $N6%.", "Rigenera $N1 salute in $D1. Devi sederti per mangiare. Se mangi per almeno $D2 diventi Ben Nutrito e guadagni $N4 Agilità per $D3. ", shape = { "6/3", "5/3" } }, 0x692181c7, "u" },
   [12210] = { { "Rigenera $N1 salute in $D1. Devi sederti per mangiare. Se mangi per almeno $D2 diventi Ben Nutrito e guadagni $N4 Intelletto per $D3. Inoltre, l'esperienza ottenuta dalle uccisioni aumenta del $N6%.", "Rigenera $N1 salute in $D1. Devi sederti per mangiare. Se mangi per almeno $D2 diventi Ben Nutrito e guadagni $N4 Intelletto per $D3. ", shape = { "6/3", "5/3" } }, 0xde1528ce, "u" },
   [12212] = { { "Rigenera $N1 salute in $D1. Devi sederti per mangiare. Se mangi per almeno $D2 diventi Ben Nutrito e guadagni $N4 Agilità per $D3. Inoltre, l'esperienza ottenuta dalle uccisioni aumenta del $N6%.", "Rigenera $N1 salute in $D1. Devi sederti per mangiare. Se mangi per almeno $D2 diventi Ben Nutrito e guadagni $N4 Agilità per $D3. ", shape = { "6/3", "5/3" } }, 0x0a4ae27d, "u" },

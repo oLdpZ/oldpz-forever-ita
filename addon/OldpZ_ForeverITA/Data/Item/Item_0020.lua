@@ -3,7 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("item", {
   [20000] = { "Ti insegna a creare degli ⟦Bloodvine Goggles=Occhiali della Vite del Sangue⟧.", 0x972b4b92, "u" },
   [20001] = { "Ti insegna a creare una ⟦Bloodvine Lens=Lente della Vite del Sangue⟧.", 0x22d5de94, "u" },
-  [20002] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. In quel periodo rigenera $N2 salute e $N3 mana.", 0x34e223e7, "u" },
+  [20002] = { "Fa cadere chi la beve in un sonno senza sogni per $D1. Nel frattempo recupera $N2 salute e $N3 mana.", 0x07ab97f5, "u" },
   [20003] = { "Gli artigli vibrano di energia primordiale.", 0xe6abd42b, "u" },
   [20004] = { "Rigenera $N1 salute ogni $D1 per $D2.", 0xc7f103fb, "u" },
   [20005] = { "Competenza nei tirapugni aumentata di $N1.\nGli artigli vibrano di energia primordiale.", 0xd10f38d8, "u" },

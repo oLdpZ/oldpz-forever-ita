@@ -10,7 +10,7 @@ WFJ.Data.add("spell", {
   [10057] = { "Rigenera $N1 mana.", nil, 0x09fdd6de, nil, "um" },
   [10058] = { "Rigenera $N1 mana.", nil, 0x09fdd6de, nil, "um" },
   [10059] = { "Crea un portale che teletrasporta a ⟦Stormwind=Roccavento⟧ i membri del gruppo che lo utilizzano.", nil, 0x69006ae2, nil, "um" },
-  [10060] = { "Infonde potere nel bersaglio, aumentando i danni e le cure dei suoi incantesimi del $N1% per $D1.", "Danni e cure degli incantesimi aumentati del $N1%.", 0x52617d77, 0xea117ac8, "uu" },
+  [10060] = { "Infonde potere nel Sacerdote e nel suo bersaglio, aumentando i danni e le cure dei loro incantesimi del $N1% per $D1.", "Danni e cure degli incantesimi aumentati del $N1%.", 0xd743a8e0, 0xea117ac8, "uu" },
   [10072] = { nil, "Danni fisici inflitti ridotti di $N1.", nil, 0x7e5a09cd, "mu" },
   [10093] = { nil, "Impossibile lanciare incantesimi.\nVelocità di movimento ridotta del $N1%.", nil, 0xe40976b1, "mu" },
   [10094] = { "Evoca $N1 ⟦Sand Storms=Tempeste delle Sabbie⟧ per aiutare l'incantatore in battaglia per $D1.", nil, 0xd2b142d7, nil, "um" },

@@ -2,4 +2,5 @@
 local _, WFJ = ...
 WFJ.Data.add("spell", {
   [1336299] = { "Carica un nemico e infligge danni da veleno a tutti i nemici entro $N1 m dal bersaglio.", "$N1 danni da natura inflitti ogni $D1.", 0x92628d27, 0xd8c7b0a1, "uu" },
+  [1336382] = { "Danni ridotti del $N1%", nil, 0xb4172b03, nil, "um" },
 })
