@@ -53,6 +53,7 @@ WFJ.Data.add("gossip", {
   ["f4e0a50c9161178b"] = { "Anche tu sei qui per dimostrare il tuo valore?", "." },
   ["f4eb71c5b6bb2692"] = { "So pochissimo degli ⟦Highborne=Alti Nobili⟧ e niente degli Shen'dralar.", "." },
   ["f4ecbaead1ca8662"] = { "Dicono che qui viva Cairne in persona. Quando avrò finito di realizzare un dono degno di lui, andrò a cercarlo. Forse avrà parole di saggezza per me.", "." },
+  ["f4f23c42ae892ac4"] = { "Benvenut<o/a> nella mia bottega; è bello vedere un altro incantatore qui a Valanaar. Sei qui per una lezione, forse?", "." },
   ["f4f30325de1c73b7"] = { "Stoltamente hai cercato la tua stessa rovina. Sfacciatamente hai ignorato poteri che vanno oltre la tua comprensione. Hai lottato duramente per invadere il regno del mietitore. Ora c'è una sola via d'uscita: percorrere il sentiero solitario dei dannati.", "." },
   ["f4fa9a88b9406c19"] = { "Hai fatto bene a venire. La mia saggezza sarà tua.", "." },
 })

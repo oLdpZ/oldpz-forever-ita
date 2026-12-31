@@ -46,6 +46,7 @@ WFJ.Data.add("gossip", {
   ["9fc242d19c398193"] = { "A quanto pare siamo fuori pericolo, eh? Chissà a cosa serve questo...", "." },
   ["9fdae5938fade4a8"] = { "Sei <uno/una> <sciocco/sciocca> che dovrebbe dare ascolto ai miei avvertimenti. Nessuno è invulnerabile. Faresti bene a ricordare questo consiglio.", "." },
   ["9fdbb5ca83798302"] = { "Dobbiamo concentrare i nostri pensieri sul Circolo del Richiamo, se vogliamo che il Signore della Foresta giunga! Dobbiamo sbrigarci! Concentrate le vostre energie!", "." },
+  ["9fdec6e963bb35fc"] = { "Riportami in superficie, per favore.", "." },
   ["9fe92bd6844ceb9b"] = { "Buonanotte, amici miei. A domani.", "." },
   ["9fea2c59428b6b90"] = { "Complimenti!", "." },
   ["9ffe6b0e66225cae"] = { "Io me ne vado!", "." },

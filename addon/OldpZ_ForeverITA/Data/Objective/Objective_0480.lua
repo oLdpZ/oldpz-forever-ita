@@ -16,4 +16,6 @@ WFJ.Data.add("objective", {
   [480572] = { "Eventi osservati", 0x669061c9, "." },
   [480575] = { "Uccidi i membri del Patto Spinanera", 0x03f4a4b0, "." },
   [480576] = { "Metti alla prova il Bastone della Montagna", 0x04972f0f, "." },
+  [480578] = { "Esplora il Rootspire", 0xf2deb131, "." },
+  [480579] = { "Uccidi il Re Selvatico", 0xaebcd1d7, "." },
 })

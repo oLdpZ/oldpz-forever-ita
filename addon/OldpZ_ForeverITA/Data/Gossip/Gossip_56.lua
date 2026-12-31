@@ -12,6 +12,7 @@ WFJ.Data.add("gossip", {
   ["5656a434ddeb4101"] = { "Sguinzagliate i segugi!", "." },
   ["5658abdbd1194ab2"] = { "Non è un'impresa da poco quella in cui ti imbarchi, {name}. Per raggiungere la ⟦Warsong Gulch=Forra dei Cantaguerra⟧ dovrai parlare con Aethalas, la maestra dei campi di battaglia delle ⟦Silverwing Sentinels=Sentinelle Alargentea⟧. Ti guiderà lei. Che le benedizioni della Dea siano con te!", "." },
   ["5664d54d3969d3c1"] = { "Chiedimi come avere da bere gratis al Blue Recluse!", "." },
+  ["56653666c98a5a87"] = { "Questo non si può cancellare. Non si può rimediare. Non senza un altro sacrificio.", "." },
   ["566ac653097863b9"] = { "Scusa il ritardo.", "." },
   ["5678b8f6b3cb017e"] = { "Brzzzzt!\n\n<Benvenuto/Benvenuta> nel Matrix Punchograph 3005 barra C, un terminale con livello di sicurezza chi.\n\nScheda perforata blu rilevata. Accesso consentito.\n\n01000111 01101110 01101111 01101101 01100101 01110010 01100101 01100111 01100001 01101110 00100000 01100110 01101111 01110010 01100101 01110110 01100101 01110010 00100001", "." },
   ["567a1faa9cf117cb"] = { "%s sogna una visione orrenda. Qualcosa si agita sotto le acque torbide.", "." },

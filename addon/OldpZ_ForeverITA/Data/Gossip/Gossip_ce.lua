@@ -4,6 +4,7 @@ WFJ.Data.add("gossip", {
   ["ce0175ef8a8c68b8"] = { "Il portale si sposterà leggermente; a quel punto, se lanci un incantesimo di vincolo, lo fisserai sul posto.", "." },
   ["ce0408d8326f63ad"] = { "Mmm, roba buona. Di nuovo al lavoro.", "." },
   ["ce0432dd7a56f544"] = { "Grazie! Grazie, <sacerdote/sacerdotessa>. Ora posso affrontare quegli umani con il tuo potere alle spalle!", "." },
+  ["ce0995b4d68aa00c"] = { "Venendo da me avrai notato che la grotta è insolitamente buia, rischiarata ormai solo da rade torce anziché dal bagliore delle benedizioni di Theradras.\n\nUno straniero che combatteva sotto lo stendardo dei Magram ha distrutto molti dei nostri cristalli. Il nostro clan è debole, e le sue lacrime sono ora più rare e sacre che mai. Quelle che vedi sparse su questa parete sono tutto ciò che resta, almeno finché lei non tornerà a sorriderci.\n\nDobbiamo tenere alcune lacrime nella grotta se vogliamo farne crescere altre, ma confido che Uthek conosca la nostra situazione; quindi, se ritiene che sia meglio donare le lacrime a te, mi fido del suo giudizio.\n\nE mi fido di te, {name}.\n\nPuoi portarne alcune con te nel tuo viaggio.", "." },
   ["ce1925729b4aa50f"] = { "Salve, amico.", "." },
   ["ce1cc74520aeab0d"] = { "Devi avere almeno reputazione Amichevole presso gli gnomi dei Gnomeregan Exiles prima che ti insegni a pilotare un Tecnostruzzo, {class}.", "." },
   ["ce1d6c229e4ee268"] = { "Salute, <cittadino/cittadina>. Ti servono indicazioni?", "." },

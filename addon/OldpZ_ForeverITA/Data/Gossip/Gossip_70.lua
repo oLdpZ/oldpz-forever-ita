@@ -39,6 +39,7 @@ WFJ.Data.add("gossip", {
   ["70b58576c90202be"] = { "Ne ho qualcuno in più con me: se mi ridai quello che li ho pagati, puoi prenderne uno. Ho anche un po' di esca.", "." },
   ["70b58c7bf440bdd2"] = { "Dov'è l'istruttore di Scuoiatura?", "." },
   ["70bd2790ce58c87e"] = { "Klaven non mi paga abbastanza per avere a che fare con zombi, droni o come diavolo li chiama.", "." },
+  ["70bd6aaaf1b6bad8"] = { "Vuoi che ti insegni le tecniche dell'alchimia? Ti sembro un uomo che ha tempo da perdere?", "." },
   ["70c0efcaefe9c4fa"] = { "Trovare Reethe.", "." },
   ["70c2cbdf7fa9a81f"] = { "Il Kirin Tor non ha dato ascolto ai miei avvertimenti! L'⟦Alliance=Alleanza⟧ è una farsa. Arugal è un folle sconsiderato.", "." },
   ["70c352390813eef1"] = { "Il comandante è stato ucciso! Caricate le loro linee! Morite con onore!", "." },

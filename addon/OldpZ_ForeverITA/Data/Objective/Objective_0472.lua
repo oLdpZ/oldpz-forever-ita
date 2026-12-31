@@ -21,6 +21,7 @@ WFJ.Data.add("objective", {
   [472859] = { "Parla con il sergente Ulka", 0x0de2765f, "." },
   [472860] = { "Trova il Comandante Folkar", 0x02abc2a2, "." },
   [472910] = { "Trova il tesoro di Mason Connery", 0x81f8c971, "." },
+  [472966] = { "Spazio d'armatura scelto per lo studio", 0x7647768e, "." },
   [472986] = { "Trova Varian Wrynn", 0xd68a9c06, "." },
   [472989] = { "Ghansurok attirato con carne di Fiera della Notte", 0x1115aeec, "." },
   [472990] = { "Leggi il biglietto sul terreno", 0xce08dc30, "." },

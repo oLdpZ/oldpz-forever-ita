@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["6f61b2ff6d504160"] = { "Come si usa il cannone?", "." },
   ["6f63eaffce97424f"] = { "Con tutti i combattimenti che facciamo, è ovvio che a ⟦Razor Hill=Tranciacolle⟧ c'è un istruttore di ⟦First Aid=Primo Soccorso⟧. Cerca Rawrk dentro la caserma, sul lato est del villaggio.", "." },
   ["6f666d665bc06fae"] = { "Salute, {name}. Che la saggezza di Elune guidi la tua mano e il tuo cuore. Come posso aiutarti oggi?", "." },
+  ["6f686efbd2aecaa3"] = { "Sono Mulara del Clan Gelkis.\n\nQuando i nostri predoni cercano la benedizione di Theradras, dono loro il potere racchiuso nelle sue lacrime.\n\nQuando i nostri cercavento non sentono la brezza sulla schiena, soffio una raffica che guidi il loro cammino.\n\nQuando i nostri invocatori della terra non sentono più il suolo tremare sotto gli zoccoli, batto i miei per risvegliare gli elementi.\n\nE quando uno straniero si avvicina con intenti nobili ma ignoti, sono io a farmi umile. Ti do il benvenuto, <amico/amica> dei Gelkis.", "." },
   ["6f6bea187a4e868e"] = { "Salute, <cittadino/cittadina>. Se non hai nulla da chiedermi, ti prego di circolare.", "." },
   ["6f707e5907db17ec"] = { "Goditi il resto del soggiorno a Menethil. Non durerà ancora a lungo.", "." },
   ["6f7cac0a7b0875fb"] = { "Come è potuto succedere?", "." },

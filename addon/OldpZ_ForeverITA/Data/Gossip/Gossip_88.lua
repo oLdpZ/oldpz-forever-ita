@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["8803591ac52acfac"] = { "Nel corso dei millenni, ⟦Ilyenia Moonfire=Ilyenia Lunardente⟧ ha padroneggiato numerose armi e ora si offre di addestrare altri al loro uso. Se desideri addestrarti, la trovi alla ⟦Warrior's Terrace=Terrazza dei Guerrieri⟧.", "." },
   ["8807e3472e9cbbbf"] = { "Il sangue di mille soldati dell'⟦Alliance=Alleanza⟧ verserò... Nessuno potrà resistere alla potenza del Signore del Ghiaccio!", "." },
+  ["880f15bb3c79ae66"] = { "La naga... la strega. Puzzava di salmastro e di marciume... mi ha fatto... soffrire tanto. Oh, mio signore... sei caduto da così in alto... le rocce là sotto...\n\nAspetta... no, sono io che sono caduto da così in alto. Io... sono fuggito... Io...\n\n<L'uomo si volta dall'altra parte e torna ai suoi vaneggiamenti sconnessi.>", "." },
   ["8819a603dca34569"] = { "Là! Laggiù!", "." },
   ["882d57c56c75f582"] = { "Quando le energie allineate positivamente si scontrano con quelle a carica negativa, non si annullano a vicenda.", "." },
   ["8835346a6316d9ce"] = { "Portami con te, <signore/signora>.", "." },

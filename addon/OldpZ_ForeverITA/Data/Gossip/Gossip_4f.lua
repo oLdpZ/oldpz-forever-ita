@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["4f02874e1918def7"] = { "Dov'è l'anziano Corrivento?", "." },
   ["4f04aa74a646fd68"] = { "...nervi di torio.", "." },
+  ["4f1833d2d593d3da"] = { "Fiutagrugno è stato sconfitto! Non è cosa che si veda tutti i giorni.", "." },
   ["4f18677c9b783eba"] = { "Lok'tar, {race}. Sono il generale Zog, ambasciatore dell'⟦Horde=Orda⟧. Sono qui per informarti sui progressi che la possente ⟦Horde=Orda⟧ sta compiendo nei suoi sforzi per la Guerra di ⟦Ahn'Qiraj=Ahn'qiraj⟧. Cosa vuoi sapere?", "." },
   ["4f1bc461163ff1f7"] = { "Il tempo è denaro, {name}, e io non ho molto né dell'uno né dell'altro.", "." },
   ["4f37a64ab6915f7c"] = { "Hai bisogno di una guida fino alla tua destinazione?", "." },
@@ -16,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["4f49dc5c7ce5ee6a"] = { "Cosa ti porta al mio villaggio, {class}?", "." },
   ["4f59dfa4d4992c4c"] = { "Mogg, entra in casa. Là fuori non è sicuro, finché tuo padre non c'è.", "." },
   ["4f5c84d507f53f93"] = { "Le ⟦Blasted Lands=Terre Devastate⟧ sono sotto attacco in questo momento?", "." },
+  ["4f6d98b3083a4a77"] = { "Non sto nella pelle all'idea delle possibilità alchemiche che questo offre!", "." },
   ["4f71376c5ee51c1d"] = { "Hai barato!", "." },
   ["4f717e35e6780119"] = { "Faremmo meglio a sbrigarci, prima che ne arrivino altri.", "." },
   ["4f770c9a355e7429"] = { "Osannato", "." },

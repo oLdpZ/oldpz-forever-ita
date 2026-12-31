@@ -88,11 +88,13 @@ gossip	898460ace604834e	text	898460ace604834e	Natalia?
 gossip	8d1594325e6e7307	text	8d1594325e6e7307	Upperdeck Promotion - Landro Default
 gossip	8d7f4d80e9a2dcf9	text	8d7f4d80e9a2dcf9	Mograine?
 gossip	8dd77733cb65dd4c	text	8dd77733cb65dd4c	DUMMY SPELL TEST MESSAGE
+gossip	90f71fe77e2100a4	text	90f71fe77e2100a4	Nandige Firalaine, mod. A melka agol gloin va se regen se ru bor ko vassild A bur algos nud va i vil skilde vastrungen.
 gossip	93377ca80c06042a	text	93377ca80c06042a	TIMMY!
 gossip	945e4fd904670e93	text	945e4fd904670e93	ARRRRRGGGHHH!
 gossip	94d867b9e9e032e1	text	94d867b9e9e032e1	Pelver
 gossip	959548c0b13c5600	text	959548c0b13c5600	HnnhhnNNHHnnggg!
 gossip	96b0a112a8e9f4d9	text	96b0a112a8e9f4d9	Gnomeregan
+gossip	985192b1e9efcb0b	text	985192b1e9efcb0b	UM... BRI...NOTH...
 gossip	99e51b0049a9a4c1	text	99e51b0049a9a4c1	Uni-brow
 gossip	9a1c3d4765a03e97	text	9a1c3d4765a03e97	$n!
 gossip	9e299bb6ae69fd99	text	9e299bb6ae69fd99	Holiday - Scourge Invasion, mystic - how long, Tier 0
@@ -103,7 +105,9 @@ gossip	a0ccd09de8a53fb3	text	a0ccd09de8a53fb3	Tormil, Gamlor, Shefferd, Cowry...
 gossip	a14497cc383df7e9	text	a14497cc383df7e9	Vorfalk
 gossip	a2fbd4aa2eafa908	text	a2fbd4aa2eafa908	saved world state is: $2285W
 gossip	a8321ee6fe19cc26	text	a8321ee6fe19cc26	A noth i aldonoth koshvel.
+gossip	a86a9b16e09f9b15	text	a86a9b16e09f9b15	Amir asj az ashjraka, revola.
 gossip	a91e6b342b89fe53	text	a91e6b342b89fe53	<PH> Incoming Mages <PH>
+gossip	a9cba3c5d5f6f6a2	text	a9cba3c5d5f6f6a2	...UMBRINOTH!
 gossip	aa8418f61dd23ed2	text	aa8418f61dd23ed2	Lok-tar, Walton.
 gossip	ace8e2896509bdfa	text	ace8e2896509bdfa	Tauren.
 gossip	ae1cd67702bfbc3a	text	ae1cd67702bfbc3a	Scholomance
@@ -236,7 +240,21 @@ quest	6843	title	7a326c5ce25a543a	Da Foo
 quest	7564	title	b9b269a325899f9a	Wildeyes
 quest	7630	title	c51a3c6d4f5d1879	Arcanite
 quest	8306	progress	898460ace604834e	Natalia?
+quest	66281	title	9d6cfe289f428023	Book of Deathstones
+quest	66286	title	9d6cfe289f428023	Book of Deathstones
+quest	66287	title	9d6cfe289f428023	Book of Deathstones
+quest	66288	title	9d6cfe289f428023	Book of Deathstones
+quest	66289	title	9d6cfe289f428023	Book of Deathstones
+quest	66290	title	9d6cfe289f428023	Book of Deathstones
+quest	66291	title	9d6cfe289f428023	Book of Deathstones
+quest	66292	title	9d6cfe289f428023	Book of Deathstones
+quest	66293	title	9d6cfe289f428023	Book of Deathstones
+quest	66294	title	9d6cfe289f428023	Book of Deathstones
+quest	66295	title	9d6cfe289f428023	Book of Deathstones
+quest	66317	title	9d6cfe289f428023	Book of Deathstones
+quest	66318	title	9d6cfe289f428023	Book of Deathstones
 quest	79952	title	6bc7959f37aeabcb	RwlRwlRwlRwl!
+quest	79953	title	1ca3a62bf6a5b806	A Luddite's Guide to Caring for Your Demonic Pet
 quest	87760	title	be7697173a0898d6	Holy Diver
 quest	91548	title	4acf1b9b871dc65b	Vek'zol
 quest	91862	title	8615ca23f53ffb0a	Lumina Windsinger
@@ -247,9 +265,12 @@ quest	93128	title	67d27edabd2d5d44	Khan Jehn
 quest	93196	title	67d27edabd2d5d44	Khan Jehn
 quest	94559	title	e7944cd23b32e4ee	UNUSED
 quest	95331	title	33acc140a20dbd02	REUSE ME
+quest	95333	title	61c45aaddccaf269	Smoldering Hide of the Beast
+quest	95374	title	cac0a787ec4d27b3	Hexxed Cloth
 quest	95820	title	1d925e2f398fe0a8	Karolek
 quest	96130	title	5e7713ac11bc8203	Chakuyak
 quest	96222	title	a9d55f09bf36ff26	Khan Hratha
+quest	96654	title	e75864cc75e82c68	Forever (E)
 quest	97029	title	81e4c1c3848252ba	Eluvi'ana
 quest	97267	title	0cb66942f80bc6d3	Unsullied Owl Statuette
 quest	98326	title	08b6e05feae7de2c	Frosthowl

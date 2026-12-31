@@ -44,6 +44,7 @@ WFJ.Data.add("gossip", {
   ["1be279ed40c1f550"] = { "Che succede se faccio questo?!", "." },
   ["1be4545c159ed8a6"] = { "Salve, {name}! Io sono ⟦Scooty=Scotty⟧, maestro ingegnere.", "." },
   ["1be7c357cb0c01e4"] = { "Finalmente fuori da Northwatch Hold! Ho bisogno di un momento per riprendere fiato....", "." },
+  ["1bebc4b880effeda"] = { "La rovina... ci reclama tutti.", "." },
   ["1bec2b7812418866"] = { "Inginocchiati davanti a me, mortale! Inginocchiati davanti a Zod!", "." },
   ["1bef9508c8a891a4"] = { "La Stormpike Aid Station è stata presa dall'⟦Horde=Orda⟧!", "." },
   ["1bf6801c092f362e"] = { "Il coperchio del barile si svita lentamente.", "." },

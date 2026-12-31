@@ -5,6 +5,7 @@ WFJ.Data.add("objective", {
   [468023] = { "Parla con il locandiere", 0xb77d53d4, "." },
   [468024] = { "Parla con il locandiere", 0xb77d53d4, "." },
   [468449] = { "Parla con Talaanis Shadowsong", 0x86fdd1d2, "." },
+  [468507] = { "⟦Stegodon=Stegodonte⟧ ucciso", 0x43375541, "." },
   [468519] = { "High Order Apprentice sconfitto", 0x4a0b9854, "." },
   [468521] = { "Windshaper Novice Seer sconfitto", 0xa29a5781, "." },
   [468541] = { "Osserva l'Anchor Pylon", 0xc9fec2d6, "." },

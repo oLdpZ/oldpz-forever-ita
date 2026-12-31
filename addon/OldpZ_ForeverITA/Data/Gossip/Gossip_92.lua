@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["9202e58eb0b05c97"] = { "Saluti e omaggi, <eroe/eroina>! Ho le ultime notizie da entrambi i continenti e da terre ancora più lontane, per te.", "." },
+  ["92053b65361eff06"] = { "Prova il mio dolore!", "." },
   ["920f80f4ad83df0d"] = { "Che i venti ti portino buone nuove. Come posso aiutarti?", "." },
   ["921387bee7ff7d92"] = { "Parla con Pephredo alla Darkbriar Lodge, nella ⟦Valley of Spirits=Valle degli Spiriti⟧, più in alto e a ovest della ⟦Valley of Strength=Valle della Forza⟧.", "." },
   ["9221093d2a013bb3"] = { "Mostrami i tuoi grimori.", "." },

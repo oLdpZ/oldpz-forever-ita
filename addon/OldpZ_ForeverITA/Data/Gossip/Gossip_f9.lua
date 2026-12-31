@@ -56,6 +56,7 @@ WFJ.Data.add("gossip", {
   ["f9e41e017c1ae5e2"] = { "Gli ippogrifi di Vesprystus ti porteranno rapidamente a destinazione. Cercalo a ⟦Rut'theran Village=Rut'theran⟧, oltre il portale che si trova nella parte occidentale di Darnassus.", "." },
   ["f9e611b0d01e695e"] = { "{name}, i miei doveri sono compiuti e ora prenderò congedo. Buona fortuna, <amico/amica> <mio/mia>, e ricorda di mantenere in funzione la Campana, la Ruota e la Candela!", "." },
   ["f9ed25172b894337"] = { "Calma, {race}. Quello che devi uccidere è già morto. Ucciderlo di nuovo non servirà a niente. Ci sono pochissimi modi per distruggere davvero un lich, e nessuno di questi è alla portata tua o mia. Ecco perché ho un piano. Un piano che avrà un impatto molto evidente e reale sul Culto.", "." },
+  ["f9f3ddcb34435d05"] = { "Capisco.", "." },
   ["f9f53221afb85029"] = { "%s sospira.", "." },
   ["f9facd6e7442e0fb"] = { "Nel caso non fosse ovvio, non sono qui per curare i rapporti con la clientela.", "." },
   ["f9ff5bd1f2542a21"] = { "%s comincia a frugare tra i distintivi dei difensori caduti di Stromgarde...", "." },

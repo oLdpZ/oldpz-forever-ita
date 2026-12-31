@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["bd055657c1f5a96c"] = { "Cerchi Hogral? Beh, hai controllato la taverna? Och! Se cerchi un ladro, e per giunta nano, dovresti cominciare dalla locanda! Va' a dare un'occhiata, su.", "." },
+  ["bd0e2cd363e9ebd6"] = { "Doveva essere un'amica meravigliosa. Mi dispiace tanto che abbia fatto una fine così crudele.", "." },
   ["bd12467dfdf865c3"] = { "Ci hai sfidati e siamo qui. Dov'è questo padrone di cui parli?", "." },
   ["bd139f642d3d2a6e"] = { "L'ombra del Vuoto è una creatura potente. Ricordo quando ero io al tuo posto, {name}. Con gli anni, la mia ombra del Vuoto ha imparato a combattermi meno, anche se sospetto che sia solo perché spera che io abbassi la guardia.\n\nRicordatelo, {name}.", "." },
   ["bd17eceb0c785bc2"] = { "Voi due siete di certo amanti dal destino avverso che si sono trovati. C'è molta felicità nel vostro futuro.", "." },

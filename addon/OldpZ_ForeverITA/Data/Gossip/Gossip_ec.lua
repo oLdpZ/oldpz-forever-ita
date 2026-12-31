@@ -45,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["ecd045df8a2fd869"] = { "Mai mettersi contro un Nano!", "." },
   ["ecda2a459aa04733"] = { "%s sembra preso in contropiede. Si concede qualche istante per riprendersi dalle ferite.", "." },
   ["ecda2d9128888aaa"] = { "I mezzorsi Mordilegno.", "." },
+  ["ecdefa380d6cf6d5"] = { "<Allunga la mano verso la fibbia che tiene chiuso lo zaino.>", "." },
   ["ece56bfcd5437302"] = { "Certo, Capoguerra!", "." },
   ["ece653c6a9f4b26e"] = { "Di cosa hai bisogno?", "." },
   ["ecea746010c6e6ad"] = { "Chol'aruk banchetterà!", "." },

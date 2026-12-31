@@ -16,6 +16,7 @@ WFJ.Data.add("gossip", {
   ["b43c1330ec1b61d0"] = { "Guarda quante increspature. C'è molta attività nell'acqua, quindi oggi dovrei pescare un bel po' di pesci.", "." },
   ["b43f6f8b734cc5f4"] = { "Ah ah, <ragazzo/ragazza>! L'⟦Alliance=Alleanza⟧ ha raccolto tutto quello che ci serve per far cominciare 'sta guerra! Magari l'⟦Horde=Orda⟧ ci raggiungerà presto?", "." },
   ["b441be4fc4ac985a"] = { "Cosa posso fare in una locanda?", "." },
+  ["b44203b0406ca7e9"] = { "Gli Dei Selvatici della Sommità di Hyjal sono in grave, gravissimo pericolo.", "." },
   ["b44bab32e744813d"] = { "Miranda, puoi dirmi il costo in insegne degli oggetti che offri agli avventurieri con altre reputazioni?", "." },
   ["b44c1751136e43f8"] = { "Salve, amico. Cosa posso fare per te?", "." },
   ["b44ef09b0f0b6755"] = { "FATTO!", "." },

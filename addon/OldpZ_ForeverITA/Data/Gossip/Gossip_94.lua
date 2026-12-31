@@ -23,6 +23,7 @@ WFJ.Data.add("gossip", {
   ["94682c7cd9887b4f"] = { "Non merito questa conversazione, <padrone/padrona>.", "." },
   ["946fae27ca5aca7c"] = { "Chi controlla il ⟦Icewing Bunker=Fortilizio di Algidala⟧?", "." },
   ["9471734e720da414"] = { "Io... non l'avevo vista in questo modo, Capoguerra.", "." },
+  ["9476e4a26a38cc1b"] = { "Grazie per il tuo servizio al Kirin Tor. Continua pure a portarmi ogni altro frammento di magia del genere che trovi nei tuoi viaggi.\n\nIl tuo servizio al Kirin Tor non passerà inosservato.", "." },
   ["948067e0aa6413f1"] = { "Chi mangio per primo? È così difficile scegliere. Hanno tutti un odore delizioso...", "." },
   ["9482b0a4d42e8f26"] = { "%s contrattacca con una rappresaglia.", "." },
   ["9482efc663971eb4"] = { "%s inizia a strofinare la ⟦Tear of the Moons=Lacrima delle Lune⟧.", "." },

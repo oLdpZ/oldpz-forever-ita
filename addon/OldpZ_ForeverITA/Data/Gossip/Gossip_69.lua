@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["6994ab7ce211cf9a"] = { "Oh, ciao! Mi chiamo Sarah. Cosa posso fare per te?", "." },
   ["69961a7e952607a6"] = { "Parlami delle miniere.", "." },
   ["69992b88f3bbc042"] = { "Ho tutte le provviste da cucina che ti potranno mai servire, <amico/amica>!", "." },
+  ["699a6dd6b9d471db"] = { "Salve di nuovo, {name}! Il nostro bisogno di telarunica è costante, e risorse in più ci fanno sempre comodo, se sei dispost<o/a> a cederle. Per un'altra pila di venti pezze di telarunica, farò in modo che i tuoi continui sforzi a favore di Darnassus vengano riconosciuti.\n\nQuando sei pront<o/a> a consegnare la pila di telarunica, la accetterò.", "." },
   ["699de0ad9f92a993"] = { "Hai preso la decisione giusta, {class}. Troverai il nostro maestro di battaglia, ⟦Glordrum Steelbeard=Glordrum Barbacciaio⟧, nel Salone delle Armi. Buona fortuna, {name}!", "." },
   ["69a2a3705aad5dd5"] = { "La ⟦Light of Elune=Luce di Elune⟧ risplenda su di te, {name}! Troverai Aethalas, la nostra maestra di battaglia, sulla ⟦Warrior's Terrace=Terrazza dei Guerrieri⟧. Ti aiuterà a raggiungere la ⟦Warsong Gulch=Forra dei Cantaguerra⟧.", "." },
   ["69a5668e2272f902"] = { "Pare che i venti ti abbiano portato da me! Ti insegno volentieri l'arte della cucina, se hai voglia di imparare.", "." },

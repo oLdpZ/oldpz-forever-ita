@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["8b7637dab55827b6"] = { "Evviva! La mia bambola!", "." },
   ["8b7d127f3ee11bb1"] = { "Dobbiamo sbrigarci.", "." },
   ["8b7f2078fedca5fb"] = { "Ce l'abbiamo fatta! Raggiungimi da Jer'kai, sopra l'accampamento dei Totem Truce.", "." },
+  ["8b8291ee6b098de5"] = { "Manchi incredibilmente di rispetto.", "." },
   ["8b884d15f2365b9b"] = { "Fratello mio, no!", "." },
   ["8b8e352e7ce27002"] = { "Noi elfi abbiamo una lunga storia. Speriamo che questa storia non torni a perseguitarci.", "." },
   ["8b922b6cf401e29c"] = { "Ciao, terricolo!", "." },

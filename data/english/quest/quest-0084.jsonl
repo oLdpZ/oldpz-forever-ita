@@ -1,3 +1,21 @@
+{"id": 84011, "field": "title", "en": "More Star Lotus", "hash": "46a1764bd2cedff4", "src": "wdb@1.60.1.71619"}
+{"id": 84011, "field": "objectives", "en": "Gather 10 Star Lotus in the Hinterlands Nightmare Incursions and return to Field Captain Korlian.", "hash": "00dcafb8b9589758", "src": "wdb@1.60.1.71619"}
+{"id": 84011, "field": "description", "en": "We still need more Star Lotus to reverse the Nightmare Incursions. Travel through the Emerald Portal in Seradane and bring me back some.", "hash": "c4ee9b5c129209b6", "src": "wdb@1.60.1.71619"}
+{"id": 84012, "field": "title", "en": "More Starsilver Ore", "hash": "6a60866fb7f6e894", "src": "wdb@1.60.1.71619"}
+{"id": 84012, "field": "objectives", "en": "Gather 10 Starsilver Ore in the Hinterlands Nightmare Incursions and return to Field Captain Korlian.", "hash": "9d5ff9d476ed778a", "src": "wdb@1.60.1.71619"}
+{"id": 84012, "field": "description", "en": "We still need more Starsilver Ore to reverse the Nightmare Incursions. Travel through the Emerald Portal in Seradane and bring me back some.", "hash": "e1d60cc724fae06e", "src": "wdb@1.60.1.71619"}
+{"id": 84013, "field": "title", "en": "More Starshells", "hash": "bcacc716fe442f86", "src": "wdb@1.60.1.71619"}
+{"id": 84013, "field": "objectives", "en": "Gather 10 Starshells in the Hinterlands Nightmare Incursions and return to Field Captain Korlian.", "hash": "41a6c167cbc15943", "src": "wdb@1.60.1.71619"}
+{"id": 84013, "field": "description", "en": "We still need more Starshells to reverse the Nightmare Incursions. Travel through the Emerald Portal in Seradane and bring me back some.", "hash": "2a75a2dfeba931d7", "src": "wdb@1.60.1.71619"}
+{"id": 84014, "field": "title", "en": "More Moonroot", "hash": "cffe6b8e89e404aa", "src": "wdb@1.60.1.71619"}
+{"id": 84014, "field": "objectives", "en": "Gather 10 Moonroot in the Feralas Nightmare Incursions and return to Field Captain Arunnel.", "hash": "f2a3107625009f8b", "src": "wdb@1.60.1.71619"}
+{"id": 84014, "field": "description", "en": "We still need more Moonroot to reverse the Nightmare Incursions. Travel through the Emerald Portal in Dream Bough and bring me back some.", "hash": "5b760116348e5b3b", "src": "wdb@1.60.1.71619"}
+{"id": 84015, "field": "title", "en": "More Greater Moonstones", "hash": "fd6fc2e3ea6fddcd", "src": "wdb@1.60.1.71619"}
+{"id": 84015, "field": "objectives", "en": "Gather 10 Greater Moonstones in the Feralas Nightmare Incursions and return to Field Captain Arunnel.", "hash": "cb954e2e71d1c0c9", "src": "wdb@1.60.1.71619"}
+{"id": 84015, "field": "description", "en": "We still need more Greater Moonstones to reverse the Nightmare Incursions. Travel through the Emerald Portal in Dream Bough and bring me back some.", "hash": "a0de4a0596a8e828", "src": "wdb@1.60.1.71619"}
+{"id": 84016, "field": "title", "en": "More Moondragon Scales", "hash": "88c6d68a9e692bc7", "src": "wdb@1.60.1.71619"}
+{"id": 84016, "field": "objectives", "en": "Gather 10 Moondragon Scales in the Feralas Nightmare Incursions and return to Field Captain Arunnel.", "hash": "aa53cef7b53c5beb", "src": "wdb@1.60.1.71619"}
+{"id": 84016, "field": "description", "en": "We still need more Moondragon Scales to reverse the Nightmare Incursions. Travel through the Emerald Portal in Dream Bough and bring me back some.", "hash": "5bd95cc3455161b9", "src": "wdb@1.60.1.71619"}
 {"id": 84124, "field": "title", "en": "Legacy of Valor", "hash": "f7a271bc510feaec", "src": "wdb@1.60.1.71037"}
 {"id": 84124, "field": "objectives", "en": "Return to the Altar of Reverence", "hash": "b3674d459b82123f", "src": "wdb@1.60.1.71037"}
 {"id": 84124, "field": "description", "en": "The spectral champion yields and motions toward the altar.", "hash": "a4b523059dcb5784", "src": "wdb@1.60.1.71037"}
@@ -22,6 +40,8 @@
 {"id": 84149, "field": "title", "en": "An Earnest Proposition", "hash": "5744ae45ee77e6f7", "src": "wdb@1.60.1.71037"}
 {"id": 84149, "field": "objectives", "en": "Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.", "hash": "cd8de600f18631d5", "src": "wdb@1.60.1.71037"}
 {"id": 84149, "field": "description", "en": "Well met, $c.  I've something that might interest you.$B$BI have in my possession a set of armor much like the one worn by those of your profession, but of much higher quality.  I'd be willing to trade the bracers for ordinary ones in exchange for a small favor.$B$BThe blood of the frostsabers and bears that inhabit Winterspring has properties I'm in need of at the moment.  Bring me a sizeable sample of it along with the bracers and a small amount of gold.  You shall find the effort worth your while.", "hash": "9df430b97a8119e0", "src": "wdb@1.60.1.71037"}
+{"id": 84149, "field": "progress", "en": "Have you brought me what I requested of you, $N?", "hash": "bb2381b8567feef6", "src": "collector@1.60.1.71542"}
+{"id": 84149, "field": "completion", "en": "Excellent! Let's perform the trade then. It's hard to part with this excellent armor, but I'm afraid I won't be needing it any time soon.$B$BIf you're interested in performing more work for me, I might be willing to give up the rest of the pieces.", "hash": "36250d2f60423ea9", "src": "collector@1.60.1.71542"}
 {"id": 84150, "field": "title", "en": "An Earnest Proposition", "hash": "5744ae45ee77e6f7", "src": "wdb@1.60.1.71037"}
 {"id": 84150, "field": "objectives", "en": "Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Lightforge Bracers to Deliana in Ironforge.", "hash": "6b9021b20566c40d", "src": "wdb@1.60.1.71037"}
 {"id": 84150, "field": "description", "en": "Well met, $c.  I've something that might interest you.$B$BI have in my possession a set of armor much like the one worn by those of your profession, but of much higher quality.  I'd be willing to trade the bracers for ordinary ones in exchange for a small favor.$B$BThe blood of the frostsabers and bears that inhabit Winterspring has properties I'm in need of at the moment.  Bring me a sizeable sample of it along with the bracers and a small amount of gold.  You shall find the effort worth your while.", "hash": "9df430b97a8119e0", "src": "wdb@1.60.1.71037"}
@@ -70,6 +90,8 @@
 {"id": 84165, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71037"}
 {"id": 84165, "field": "objectives", "en": "Bring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.\r\n", "hash": "6d622b41b1f66d4c", "src": "wdb@1.60.1.71037"}
 {"id": 84165, "field": "description", "en": "You kept your word and brought the device built by Mux.  I believe a reward is in order if I'm to keep you interested in saving my skin.  Bring me an ordinary belt and a set of gloves that you wish to upgrade.", "hash": "6a914bc9309ec29a", "src": "wdb@1.60.1.71037"}
+{"id": 84165, "field": "progress", "en": "You're ready to perform the trade?", "hash": "6608fbe7a3784aee", "src": "collector@1.60.1.71542"}
+{"id": 84165, "field": "completion", "en": "You've kept your end of the bargain, I shall keep mine.$B$BJust remember that I'm holding on to the best pieces until your work is finished.", "hash": "86434e096ae72f30", "src": "collector@1.60.1.71542"}
 {"id": 84166, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71037"}
 {"id": 84166, "field": "objectives", "en": "Bring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge.\r\n", "hash": "7329ffd8751a4ce5", "src": "wdb@1.60.1.71037"}
 {"id": 84166, "field": "description", "en": "You kept your word and brought the device built by Mux.  I believe a reward is in order if I'm to keep you interested in saving my skin.  Bring me the belt and set of gauntlets that you wish to upgrade.  I promise the ones I give you in return will be far superior.", "hash": "35c57e0be1d20782", "src": "wdb@1.60.1.71037"}
@@ -85,6 +107,8 @@
 {"id": 84170, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71037"}
 {"id": 84170, "field": "objectives", "en": "Bring a Belt of Valor and a set of Gauntlets of Valor to Deliana in Ironforge.", "hash": "b902f02bbd1be297", "src": "wdb@1.60.1.71037"}
 {"id": 84170, "field": "description", "en": "You kept your word and brought the device built by Mux.  I believe a reward is in order if I'm to keep you interested in saving my skin.  Bring me the belt and set of gauntlets that you wish to upgrade.  I promise the ones I give you in return will be far superior.", "hash": "35c57e0be1d20782", "src": "wdb@1.60.1.71037"}
+{"id": 84170, "field": "progress", "en": "You're ready to perform the trade?", "hash": "6608fbe7a3784aee", "src": "collector@1.60.1.71619"}
+{"id": 84170, "field": "completion", "en": "You've kept your end of the bargain, I shall keep mine.$B$BJust remember that I'm holding on to the best pieces until your work is finished.", "hash": "86434e096ae72f30", "src": "collector@1.60.1.71619"}
 {"id": 84171, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71037"}
 {"id": 84171, "field": "objectives", "en": "Bring a Wildheart Belt and a set of Wildheart Gloves to Mokvar in Orgrimmar.", "hash": "2338cd92afbed11f", "src": "wdb@1.60.1.71037"}
 {"id": 84171, "field": "description", "en": "You've proven to be a very reliable individual, $n.  As much as I trust that you'll help me through this predicament, it would be wise of me to reward you according to your performance.$B$BFor now I will exchange your belt and gloves.  If we both see this through I shall make the rest of the pieces available to you.", "hash": "d0d704630b514d4c", "src": "wdb@1.60.1.71037"}
@@ -118,6 +142,8 @@
 {"id": 84181, "field": "title", "en": "Anthion's Parting Words", "hash": "4e493fc809f8bed1", "src": "wdb@1.60.1.71037"}
 {"id": 84181, "field": "objectives", "en": "Return to Deliana in Ironforge with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.", "hash": "7709557d38496b5b", "src": "wdb@1.60.1.71037"}
 {"id": 84181, "field": "description", "en": "Valthalak's soul was stored in this amulet.  In our greed we foolishly split it into three parts, not knowing the curse that would await us.$B$BThe only way to stop Valthalak's spell is to put the medallion back together.  Return to Deliana and tell her that Bodley is her only hope for finding the remaining pieces.  Speak to her about any rewards you've arranged for.$B$BI, for once, shall rest in peace.  I wish you the best of luck; you shall need every bit of it!", "hash": "84b4d2d217ddef6c", "src": "wdb@1.60.1.71037"}
+{"id": 84181, "field": "progress", "en": "You're back, $N. You must tell me all about what you've found out. But first let us arrange for your reward.", "hash": "323bc67b3f3c98d7", "src": "collector@1.60.1.71619"}
+{"id": 84181, "field": "completion", "en": "I can't believe our lives are all but forfeit all because of a stupid medallion! And you're sure Anthion mentioned Bodley?$B$BWell, you've done your job so let's get your reward out of the way.", "hash": "fbf11a330733f673", "src": "collector@1.60.1.71619"}
 {"id": 84182, "field": "title", "en": "Anthion's Parting Words", "hash": "4e493fc809f8bed1", "src": "wdb@1.60.1.71037"}
 {"id": 84182, "field": "objectives", "en": "Return to Deliana in Ironforge with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders.", "hash": "a2b23468dd4e04f4", "src": "wdb@1.60.1.71037"}
 {"id": 84182, "field": "description", "en": "Valthalak's soul was stored in this amulet.  In our greed we foolishly split it into three parts, not knowing the curse that would await us.$B$BThe only way to stop Valthalak's spell is to put the medallion back together.  Return to Deliana and tell her that Bodley is her only hope for finding the remaining pieces.  Speak to her about any rewards you've arranged for.$B$BI, for once, shall rest in peace.  I wish you the best of luck; you shall need every bit of it!", "hash": "84b4d2d217ddef6c", "src": "wdb@1.60.1.71037"}
@@ -231,16 +257,28 @@
 {"id": 84377, "field": "title", "en": "End of the Dark Horde", "hash": "3409b38ac5b74cea", "src": "wdb@1.60.1.71037"}
 {"id": 84377, "field": "objectives", "en": "Take the Head of Rend Blackhand to Master Mathias Shaw in Stormwind.", "hash": "b41d6d2bb281c462", "src": "wdb@1.60.1.71037"}
 {"id": 84377, "field": "description", "en": "The deed is done. Dal'rend Blackhand, Warchief of the Dark Horde, lies dead at your feet.\r\n\r\nTake his head and present it to Master Shaw.", "hash": "6335af8eae39d161", "src": "wdb@1.60.1.71037"}
+{"id": 84377, "field": "progress", "en": "I'm well aware of your recent whereabouts, $N.$B$BDo you have something to show me?", "hash": "175c624f5685598f", "src": "collector@1.60.1.71619"}
+{"id": 84377, "field": "completion", "en": "The Warchief of the Dark Horde is dead at last...$B$BThis is the end of an era of terror in our lands. And, perhaps, a boon in our efforts against the Horde as well.$B$BWe must let all of Stormwind know of your victory!", "hash": "3027864d301968bf", "src": "collector@1.60.1.71619"}
 {"id": 84394, "field": "title", "en": "Greater Friend of the Library", "hash": "f10ee12c19358efe", "src": "wdb@1.60.1.71037"}
 {"id": 84395, "field": "title", "en": "Undead Potatoes", "hash": "e94bc43757269bf6", "src": "wdb@1.60.1.70450"}
 {"id": 84396, "field": "title", "en": "Magma or Lava?", "hash": "ddd086e3d25b0c63", "src": "wdb@1.60.1.70450"}
 {"id": 84396, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71309"}
 {"id": 84396, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71309"}
 {"id": 84397, "field": "title", "en": "Northern Kalimdor - A Comprehensive Guide", "hash": "1b1a6b97146fe621", "src": "wdb@1.60.1.70450"}
+{"id": 84397, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71346"}
+{"id": 84397, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71346"}
 {"id": 84398, "field": "title", "en": "A Study of the Light", "hash": "ddb1ac8377b3c3f5", "src": "wdb@1.60.1.70450"}
+{"id": 84398, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71542"}
+{"id": 84398, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71542"}
 {"id": 84399, "field": "title", "en": "Ka-Boom!", "hash": "41be4c43aa40c813", "src": "wdb@1.60.1.70450"}
+{"id": 84399, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71346"}
+{"id": 84399, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71346"}
 {"id": 84400, "field": "title", "en": "The Knight and the Lady", "hash": "ec2c7ac866b88b9c", "src": "wdb@1.60.1.70450"}
+{"id": 84400, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71619"}
+{"id": 84400, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71619"}
 {"id": 84401, "field": "title", "en": "Scourge: Undead Menace or Misunderstood?", "hash": "d1d7a21a1478ee64", "src": "wdb@1.60.1.70450"}
+{"id": 84401, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71542"}
+{"id": 84401, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71542"}
 {"id": 84402, "field": "title", "en": "Necromancy 101", "hash": "aebf1ec4897e8522", "src": "wdb@1.60.1.70450"}
 {"id": 84414, "field": "title", "en": "Send Me On Me Way", "hash": "415fa18dec8365c1", "src": "wdb@1.60.1.71037"}
 {"id": 84414, "field": "objectives", "en": "Observe Orthas as he moves on from this world.", "hash": "9da87f0531c75eca", "src": "wdb@1.60.1.71037"}
@@ -248,9 +286,30 @@
 {"id": 84495, "field": "title", "en": "Fiery Plate Gauntlets", "hash": "4cbb6a5ef8fc141c", "src": "wdb@1.15.9.69722"}
 {"id": 84495, "field": "objectives", "en": "Bring Malyfous Darkhammer 6 Enchanted Thorium Bars, 2 Essence of Fire, and 4 Star Rubies. You will also need to turn in your Unfired Plate Gauntlets.", "hash": "87725cc616f713d5", "src": "wdb@1.15.9.69722"}
 {"id": 84495, "field": "description", "en": "By Thaurissan's beard!$B$BWhere did you find them?$B$BMore importantly, are you willing to part with them? Naturally, I would pay you for such a noble gesture.$B$BI'll tell you what, $N. If you give me those unfired gauntlets, I will teach you how to make a set all your own. All you need to do is collect the parts for me so that I may narrow down the exact recipe.$B$BDo we have a deal??$B$BHere's the list of what I need, I'll front the non-enchanted thorium myself since you're supplying the gauntlets.\r\n", "hash": "ccc5a0a00b68b900", "src": "wdb@1.15.9.69722"}
+{"id": 84548, "field": "title", "en": "Garona: A Study on Stealth and Treachery", "hash": "56d361aec45a16be", "src": "wdb@1.60.1.71619"}
+{"id": 84548, "field": "objectives", "en": "Return the book to its rightful owners.", "hash": "deb955203f6b5dcb", "src": "wdb@1.60.1.71619"}
+{"id": 84548, "field": "description", "en": "The tome carries the mark of the Athenaeum.", "hash": "10e08c8ed9e7bfa2", "src": "wdb@1.60.1.71619"}
+{"id": 84549, "field": "title", "en": "The Arcanist's Cookbook", "hash": "a3796ce91c6ea62a", "src": "wdb@1.60.1.71619"}
+{"id": 84549, "field": "objectives", "en": "Return the book to its rightful owners.", "hash": "deb955203f6b5dcb", "src": "wdb@1.60.1.71619"}
+{"id": 84549, "field": "description", "en": "The tome carries the mark of the Athenaeum.", "hash": "10e08c8ed9e7bfa2", "src": "wdb@1.60.1.71619"}
 {"id": 84550, "field": "title", "en": "Codex of Defense", "hash": "1bbcdca91e820719", "src": "wdb@1.60.1.71037"}
 {"id": 84550, "field": "objectives", "en": "Return the book to its rightful owners.", "hash": "deb955203f6b5dcb", "src": "wdb@1.60.1.71037"}
 {"id": 84550, "field": "description", "en": "The tome carries the mark of the Athenaeum.", "hash": "10e08c8ed9e7bfa2", "src": "wdb@1.60.1.71037"}
+{"id": 84551, "field": "title", "en": "The Light and How To Swing It", "hash": "62c494c9d290d5e6", "src": "wdb@1.60.1.71619"}
+{"id": 84551, "field": "objectives", "en": "Return the book to its rightful owners.", "hash": "deb955203f6b5dcb", "src": "wdb@1.60.1.71619"}
+{"id": 84551, "field": "description", "en": "The tome carries the mark of the Athenaeum.", "hash": "10e08c8ed9e7bfa2", "src": "wdb@1.60.1.71619"}
 {"id": 84555, "field": "title", "en": "Nostro's Compendium", "hash": "d019ffa4e4e3b359", "src": "wdb@1.60.1.71037"}
 {"id": 84555, "field": "objectives", "en": "Return Nostro's Compendium of Dragon Slaying to the Athenaeum.", "hash": "30367b5aa4f5b3e7", "src": "wdb@1.60.1.71037"}
 {"id": 84555, "field": "description", "en": "You have uncovered something of great importance. This book is unlike any that you have seen.$B$BIt would appear as if someone or something has managed to shatter the seal of Athenaeum. The text within is garbled and barely legible.", "hash": "9a80f073e960c2cd", "src": "wdb@1.60.1.71037"}
+{"id": 84556, "field": "title", "en": "The Forging of Quel'Serrar", "hash": "700c7e24d3136377", "src": "wdb@1.60.1.71542"}
+{"id": 84556, "field": "objectives", "en": "Give the Dull and Flat Elven Blade to Lorekeeper Lydros.", "hash": "d02c38a3f2139f64", "src": "wdb@1.60.1.71542"}
+{"id": 84556, "field": "description", "en": "If you wish to take on this task, present Lydros with the dull blade.", "hash": "d42b2fc9edb2b157", "src": "wdb@1.60.1.71542"}
+{"id": 84557, "field": "title", "en": "The Forging of Quel'Serrar", "hash": "700c7e24d3136377", "src": "wdb@1.60.1.71542"}
+{"id": 84557, "field": "objectives", "en": "You must get Onyxia to breathe fire on the Unfired Ancient Blade. Once this is done, pick up the now Heated Ancient Blade. Be warned, a Heated Ancient Blade will not remain heated forever - time is of the essence.$B$BThe last step before returning to me is to slay the beast and drive the Heated Ancient Blade into her corpse.$B$BDo this and Quel'Serrar will be yours.", "hash": "4b267fc98ff7ce2c", "src": "wdb@1.60.1.71542"}
+{"id": 84557, "field": "description", "en": "Take the unfired ancient blade to the lair of Onyxia and engage her in battle.$B$BSome trickery must be utilized for the heating of the blade. While in combat, she will surely try to incinerate you with her fiery breath. You must plant the unfired ancient blade nearby and hope that the fiery breath heats the blade. If you live beyond this, pick up the now heated ancient blade and finish off the dragon.$B$BPlunge the heated ancient blade into her smoldering corpse to fashion the treated ancient blade.", "hash": "b2e66075e44d3c29", "src": "wdb@1.60.1.71542"}
+{"id": 84560, "field": "title", "en": "Celebrating Good Times", "hash": "3703d072b360ba16", "src": "wdb@1.60.1.71619"}
+{"id": 84560, "field": "objectives", "en": "Seek out Major Mattingly in the Valley of Heroes.", "hash": "dc35ec0bf2ac4701", "src": "wdb@1.60.1.71619"}
+{"id": 84560, "field": "description", "en": "Seek out Major Mattingly in the Valley of Heroes, $n. He will be expecting you...", "hash": "4f451a8c8bf3aae8", "src": "wdb@1.60.1.71619"}
+{"id": 84561, "field": "title", "en": "For All To See", "hash": "0f8c7c56d24c302b", "src": "wdb@1.60.1.71619"}
+{"id": 84561, "field": "objectives", "en": "Seek out Overlord Runthak in the Valley of Strength.", "hash": "54df7e16dfa8c871", "src": "wdb@1.60.1.71619"}
+{"id": 84561, "field": "description", "en": "Overlord Runthak awaits your arrival in the Valley of Strength.$B$B<Thrall salutes you.>$B$BDo not keep your public waiting, hero.", "hash": "46902d317ea941c6", "src": "wdb@1.60.1.71619"}

@@ -38,6 +38,7 @@ WFJ.Data.add("gossip", {
   ["68ba633d66b9fbfc"] = { "Merce in vendita! Merce in vendita! Venite a vedere la merce di Antonio prima che debba andarmene, cittadini di ⟦Goldshire=Borgodoro⟧!", "." },
   ["68c14849f62f93d3"] = { "Sono fuoco eterno. Rinasco per sempre e sarò la luce che ti guiderà quando il freddo sarà più intenso.", "." },
   ["68c331fdae09355e"] = { "Come sarebbe a dire cosa intendo? È andata fuori di testa! La ragazza è impazzita del tutto. Di solito non picchio le ragazze, ma una volta tornati i sensi mi è salita una rabbia tremenda. Brann, Rutgar, io e la scimmia ci siamo scagliati su di lei come orchi! È un miracolo che siamo riusciti a respingerla. Sembrava quasi posseduta!", "." },
+  ["68c7b82ef6af3ddf"] = { "Portami ogni altro granello di magia instabile in cui ti imbatti nei tuoi viaggi. Qualsiasi dato che riusciremo a ricavare da simili frammenti sarà prezioso per il Kirin Tor.", "." },
   ["68cad18d52b40a00"] = { "Salve, {class}. Scusami, ma sto conversando con Rimblat. Crede che persino questa terra si possa ancora salvare.", "." },
   ["68cf2a504189f7c1"] = { "Pagherai il prezzo più alto per questa insolenza, piccolo verme. La tua anima è mia!", "." },
   ["68d40a299d86fc1a"] = { "Sei qui per combattere per noi nella ⟦Warsong Gulch=Forra dei Cantaguerra⟧? Lok'tar Ogar, {class}!", "." },

@@ -19,6 +19,7 @@ WFJ.Data.add("gossip", {
   ["8c5cd5132919ae58"] = { "Desidero disimparare i miei talenti di classe o i talenti ereditari.", "." },
   ["8c6358aa2b427784"] = { "Dov'è l'anziana Predastelle?", "." },
   ["8c6681bf373fae0b"] = { "Tu grande capo adesso! Tu <re/regina>! Gloria a <re/regina> {name}, <Re/Regina> dei Gordok!\n\nOra che tu capo, tutti scagnozzi ti danno tributo! Tu lasciato qualcuno vivo, vero capo?", "." },
+  ["8c6a1b67b48aaf01"] = { "L'ippogrifo è impaziente di spiegare le ali", "." },
   ["8c6d1fcfa8f9cb06"] = { "Il ⟦Stonehearth Bunker=Fortilizio di Cordipietra⟧ è stato distrutto dall'⟦Horde=Orda⟧!", "." },
   ["8c6ff777f99fce69"] = { "Siamo salvi! I contadini sono sfuggiti al Flagello!", "." },
   ["8c789c548e810071"] = { "Quando la ⟦Darkmoon Faire=Fiera di Lunacupa⟧ aprirà, si troverà a Mulgore. Pianteremo le tende appena a sud-ovest di ⟦Thunder Bluff=Picco del Tuono⟧!", "." },

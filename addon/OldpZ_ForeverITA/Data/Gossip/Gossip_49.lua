@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["49ad68a926009f2f"] = { "%s si lascia sfuggire una risata sinistra.", "." },
   ["49af4aa89722ad27"] = { "Molti non sono d'accordo su questo punto. Io credo che la chiave sia la semplice comunicazione. I canti del vento ci arrivavano così chiari quando gli spiriti erano ancora qui. Da quando se ne sono andati è calato il silenzio, e il nostro potere di plasmavento si è indebolito.\n\nEppure alcuni di noi sentono ancora qualcosa. Un tono sommesso. Frammenti di una melodia. Chi riesce ancora a sentire e a vedere nei piani elementali deve diventare più forte. Credo che questa sia la chiave della nostra salvezza.", "." },
   ["49b024a7c8b28308"] = { "Sai cucinare? Anch'io! C'è una ricetta che puoi insegnarmi?", "." },
+  ["49b246e7eef1bc1b"] = { "Di' all'agente di Shaw che cercare di origliarmi con un travestimento così scadente è un insulto alla mia intelligenza. E ora, vattene.", "." },
   ["49b437f13d0aa6e4"] = { "Bevute gratis al Blue Recluse!", "." },
   ["49b53774826c51ce"] = { "Porta la Tattered Note a ⟦Rau Cliffrunner=Rau Scalarupi⟧, a ⟦Thousand Needles=Millepicchi⟧.", "." },
   ["49b72426ab41b58e"] = { "Raaarrrrggghhh! Veniamo a prenderti!", "." },

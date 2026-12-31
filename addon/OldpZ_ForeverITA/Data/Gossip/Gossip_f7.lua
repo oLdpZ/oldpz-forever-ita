@@ -63,6 +63,7 @@ WFJ.Data.add("gossip", {
   ["f7f13fb867905157"] = { "L'anziano Guardialuna sta osservando il ⟦Crossroads=Crocevia⟧ nelle ⟦Barrens=Savane⟧.", "." },
   ["f7f23579348fb3d1"] = { "Eh, bombe, noi piacere bombe. Graham Van Talen fare vedere te come fare. Lui in anello esterno di ⟦Rogues' Quarter=Quartiere dei Ladri⟧.", "." },
   ["f7f50691cb6facbf"] = { "Qui rispetterai le nostre regole, canaglia!", "." },
+  ["f7f67be074f3da15"] = { "Cosa? Non può essere! Come diavolo ha fatto Chub'chob a perdere?", "." },
   ["f7f82bf278ac8c1b"] = { "Concedimi la saggezza degli Asciafredda!", "." },
   ["f7fc6db848444ef2"] = { "Lo giustizio come ordinato dal mio signore, ma nel modo meno doloroso possibile. Giustizia va fatta, ma posso mostrare un po' di compassione.", "." },
   ["f7fef512e8e1510e"] = { "Dov'è l'istruttore di Forgiatura?", "." },

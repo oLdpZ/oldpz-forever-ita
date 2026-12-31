@@ -39,7 +39,6 @@ WFJ.Data.add("gossip", {
   ["f5abb388b78855b0"] = { "Oh, cielo, che sorpresa! Un altro fallimento!? Ma come, o grande??", "." },
   ["f5b2ee6b6f6bae14"] = { "Hai l'aria sicura di te. Di certo non ti dispiacerà mettere alla prova le tue abilità?", "." },
   ["f5b978bdbbc4521e"] = { "{name}, i miei doveri sono compiuti e ora prenderò congedo. Buona fortuna, <amico/amica> <mio/mia>, e ricorda di mantenere in funzione la Campana, la Ruota e la Candela!", "." },
-  ["f5be96ca8cdebdb3"] = { "Khan Hratha è morto! Ora i Magram sono i più forti tra i centauri! Schiacceremo gli altri e domineremo ⟦Desolace=Desolanda⟧!\n\nCi ricorderemo di te, {name}, e i nostri zoccoli ti risparmieranno quando tutti gli altri saranno calpestati.", "." },
   ["f5bec52007ff9685"] = { "%s sospira...", "." },
   ["f5c9c938fb01a63a"] = { "Preparati alla disciplina!", "." },
   ["f5cf13e5ef7bcd29"] = { "Furono l'alto generale Abbendis, il sommo inquisitore Isillien e il gran signore Mograine a fondare la Crociata. Agli inizi, la Crociata era un ordine nobile. La follia e il fanatismo insensato che vedi ora non esistevano. Fu solo con la comparsa di colui che è noto come il Gran Crociato che gli ingranaggi della corruzione si misero in moto.", "." },

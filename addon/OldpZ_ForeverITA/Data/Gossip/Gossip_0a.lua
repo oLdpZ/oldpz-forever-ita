@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["0a990ce52140834e"] = { "Padroni, vi offro questo esemplare di {race}!", "." },
   ["0aa002db1ea90525"] = { "Sì, Torta. Tutto ciò che il tuo cuore desidera...", "." },
   ["0aa60e6689ee983d"] = { "Comunque, dovrei tornare al lavoro. A proposito, hai del cibo o qualche oggetto di valore che potrei sgraffignarti? Magari qualche pietra del vento? Di pietre del vento non se ne hanno mai abbastanza?", "." },
+  ["0aa7727554d5e76c"] = { "Trasmuta Cristalli Energetici Gialli.", "." },
   ["0aadf78c98110ff6"] = { "Progenie di Aegwynn, colui che sarebbe stato l'ultimo Guardiano di Tirisfal... Medivh.", "." },
   ["0ab28d67ff930cef"] = { "Va', mio servitore. Porta notizie di ⟦Stonetalon=Petrartiglio⟧ allo speziale Zamah.", "." },
   ["0ab47a722e45cc8b"] = { "Mi escono le budella! AIUTO!", "." },

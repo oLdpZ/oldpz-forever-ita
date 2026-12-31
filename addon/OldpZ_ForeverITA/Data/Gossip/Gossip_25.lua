@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["250008c5e959183f"] = { "Cosa sai dirmi dell'ippogrifo ⟦Sharptalon=Grinfiafina⟧?", "." },
   ["2505aee721f2c6b5"] = { "Be', sembra che abbiamo raccolto tutto ciò che servirà all'⟦Alliance=Alleanza⟧; ora aspettiamo solo l'⟦Horde=Orda⟧. Credo che tra poco andrò a vedere se c'è un gelato di Tigule & Foror nei paraggi.", "." },
+  ["2507c767405336da"] = { "<Quando ti avvicini a questo kodo, lo trovi ritto e fiero accanto ai suoi simili. Le zampe robuste fanno tremare leggermente la terra quando le pesta al suolo. Il kodo grugnisce contento al tuo avvicinarsi.\n\nSembra che questo kodo, un tempo timido, abbia trovato fiducia in sé e vada fiero tanto della propria forza quanto del proprio coraggio.\n\nÈ chiaro che la tua presenza qui lo entusiasma, e sarebbe fiero di portarti nel vasto mondo come suo cavaliere e campione.>", "." },
   ["250e945976156355"] = { "Per gli spiriti, che pesca! Giù il cappello, {class}. Sei davvero <un/una> maestr<o/a> del mare.", "." },
   ["2513e3218b19ea37"] = { "Questo era il Brandicenere, folle! Mentre il Flagello cominciava a materializzarsi intorno a noi, la lama di Mograine prese a brillare... a vibrare... il giovane Mograine lo avrebbe preso come il segnale per fuggire. Si gettarono su di noi con una fame come non ne avevo mai vista. Eppure...", "." },
   ["251d6343c74c3b5c"] = { "So che stavolta funzionerà... I miei ultimi 13 tentativi erano solo prove!", "." },

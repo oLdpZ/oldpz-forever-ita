@@ -38,6 +38,7 @@ WFJ.Data.add("gossip", {
   ["b5af214d71756a51"] = { "Dev'essere sommerso di lavoro al Monastero. Ma dovrebbe comunque essere già tornato.", "." },
   ["b5b169c245193fa0"] = { "Ti manca il tatto, comandante. Non mi sorprende. Però hai ragione: l'⟦Horde=Orda⟧ sarà costretta ad agire. Ma non solo l'⟦Horde=Orda⟧. Stanno già arrivando: eroi da tutto il mondo.", "." },
   ["b5b33c9992d1fe0b"] = { "Oh, accidenti...", "." },
+  ["b5b38070adcb2d29"] = { "Mi servirebbero delle riparazioni.", "." },
   ["b5bde38c28ccefcb"] = { "Stavolta ti finisco una volta per tutte!", "." },
   ["b5cc0825ce0a4622"] = { "Questa pianta di fiorcanto spicca come uno scoglio nel mare di corruzione che è ⟦Felwood=Vilbosco⟧. I suoi petali hanno un profumo intenso che ti risolleva lo spirito e rafforza la tua determinazione.", "." },
   ["b5cf805bfdedd91a"] = { "Il barbiere", "." },

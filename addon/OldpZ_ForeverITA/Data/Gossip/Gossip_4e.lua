@@ -10,6 +10,7 @@ WFJ.Data.add("gossip", {
   ["4e1ceceb91630f2d"] = { "È passato troppo tempo. Dobbiamo riprovare più tardi.", "." },
   ["4e21dce54520ce4a"] = { "Salute, {name}. Ci siamo già incontrati? Hai un'aria vagamente familiare.", "." },
   ["4e2afc6b23754081"] = { "Posso mostrarti ciò che desideri sapere, ma devi avere pazienza. Prenditi il tempo di lavorare l'acciaio e di sentire come prende forma sotto il tuo martello. Quando diventerai tutt'uno con l'acciaio, allora capirai.", "." },
+  ["4e2bf23a41550c66"] = { "Ishnu-alah. Benvenut<o/a> alla caccia, {name}. È un bene avere con noi <un/una> {class} abile come te.", "." },
   ["4e327bef67a4cbbc"] = { "Cerco addestramento da druido.", "." },
   ["4e34684cde53714f"] = { "Sia lodato Egan!", "." },
   ["4e3bb93a6c74f863"] = { "Ci servono avventurieri che ci aiutino, {name}. Ci aiuterai?", "." },

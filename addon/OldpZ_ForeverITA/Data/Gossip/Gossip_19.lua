@@ -46,6 +46,7 @@ WFJ.Data.add("gossip", {
   ["19dfd8c542c80089"] = { "Un'altra gara? Due su tre!", "." },
   ["19e0823c43d0081f"] = { "Ti lucido l'armatura per un rame.", "." },
   ["19e4092173ba79b2"] = { "Come sarebbe a dire che non sai usare un'ascia?", "." },
+  ["19e6294999b6609f"] = { "Ah, quindi sei in contatto con Jes'rimon, eh? Bene, allora veniamo subito agli affari.", "." },
   ["19f0c23c9f8c0f0a"] = { "Beh, i pesci non abboccano più, tanto vale che cominci a pulire ed eviscerare quello che ho pescato oggi.", "." },
   ["19f20e46c4901c4d"] = { "Impari in fretta, e non è un male. Assicurati solo di fare il lavoro come si deve, per tutto il tempo che serve. Ora temo di doverti mandare da Snarl per imparare altro. Impara ciò che può insegnarti, ma non dare ascolto alle sue parole rabbiose. Diventa così quando le figlie di Saru ridono di lui.", "." },
   ["19f36be12c3c557e"] = { "Sosteniamo gli artigiani mistici offrendo una scelta limitata di materiali arcani per mestieri. Cerchi qualcosa in particolare?", "." },

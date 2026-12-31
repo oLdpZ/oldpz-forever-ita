@@ -4,6 +4,7 @@ WFJ.Data.add("gossip", {
   ["be068f8431497950"] = { "Ne sai più di me, questo è certo. Però, senti qua: va' a parlare con mio padre. Vorrà che tu dimostri il tuo valore, ma è davvero un ottimo maestro. Si chiama Rotgath, e lo trovi vicino alle incudini, a lavorare l'acciaio per il vecchio Bengus.", "." },
   ["be06fdb66bc69788"] = { "Ora sì che facciamo progressi!", "." },
   ["be0e3f33c0d431ec"] = { "Rifletterò su ciò che mi hai detto.", "." },
+  ["be186834ea9e2f63"] = { "<Il grande felino ti fissa con sguardo fermo mentre ti avvicini.\n\nI suoi occhi penetranti danno l'impressione che ti stia valutando, sia come persona sia come possibile compagno.\n\nGli artigli si flettono appena, affondando nella terra soffice in attesa. Le orecchie guizzano da un lato all'altro, poi china il capo verso di te.\n\nSembra aver trovato in te un compagno e un cavaliere all'altezza, se lo sceglierai.>", "." },
   ["be2ed5b2511f4cb1"] = { "Solo il sangue di un innocente può placare la fame di Aku'mai.", "." },
   ["be30a918742c3fc1"] = { "Gli spiriti guidano i nostri passi mentre seguiamo i nostri sentieri nella vita: come posso guidare i tuoi?", "." },
   ["be32e5a1a2cf3710"] = { "Hm... hai fatto bene a portarmelo, {name}.", "." },

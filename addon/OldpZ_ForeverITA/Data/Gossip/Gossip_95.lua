@@ -48,6 +48,7 @@ WFJ.Data.add("gossip", {
   ["95aa4c0080fc1c83"] = { "Hai l'aria di <un/una> {class} a cui servirebbero un drink e un orecchio.", "." },
   ["95aeb2482dc5ecfd"] = { "I nostri veterani lasciano il campo. Ci servono altre provviste!", "." },
   ["95b56775d3fb3bde"] = { "Cosa chiederesti alla morte?", "." },
+  ["95bbcaf5fe9a9d69"] = { "Continua...", "." },
   ["95bccce13c608720"] = { "Il tempo della guerra è quasi giunto, {class}! Sia l'⟦Horde=Orda⟧ sia l'⟦Alliance=Alleanza⟧ hanno completato i preparativi. Tutto il nostro materiale bellico viene spedito a ⟦Silithus=Silitus⟧ proprio ora. Mi aspetto che arrivi tutto entro $2113w giorni. Quando tutto sarà radunato là, chi avrà portato a termine l'arduo compito di ricomporre lo Scettro delle Sabbie Mutevoli lo batterà contro lo Scarab Gong e aprirà i cancelli di ⟦Ahn'Qiraj=Ahn'qiraj⟧. Allora si combatterà una battaglia come non se ne vedevano da secoli!\n\nLok'tar Ogar!", "." },
   ["95c42a96ddd37f7a"] = { "Che devastazione... che disastro orribile...", "." },
   ["95cdc6898d910068"] = { "Attraverso la gemma, Elune incanalò la sua infinita saggezza...", "." },

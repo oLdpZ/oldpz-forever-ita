@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["6194b17a05733da3"] = { "Ehi, {name}. Qui, voglio parlarti.", "." },
   ["61955939760ceb0e"] = { "Saluti. La mia funzione è offrire accesso e, quando consentito, chiarimenti sulle informazioni riguardanti la sintesi dei Terrigeni a opera dei Creatori sul mondo designato come Azeroth. Posso condividere queste informazioni con te ora, quando preferisci.", "." },
   ["6195631e5db75799"] = { "Devi capire che poter indicizzare 10.000 anni di esistenza mi ha dato una prospettiva piuttosto unica sulla vita. Le tue prove e tribolazioni di oggi non hanno alcun significato.", "." },
+  ["6196ff1a2e8b2576"] = { "È ora di versare un po' di sangue!", "." },
   ["6198903834732a24"] = { "D'accordo, allora... Conosco la strada per andare e tornare da ⟦Gadgetzan=Meccania⟧. Quello che ti chiedo è di tenere lontane le bestie. Ho addestrato Dadanga a difendersi piuttosto bene, ma non possiamo reggere a lungo contro quella follia rigogliosa là fuori. Fammi sapere quando sei <pronto/pronta> a partire, {name}.", "." },
   ["61a43cc6c437a5f8"] = { "Raggiungiamo gli altri, e occhio a quei lupi là fuori...", "." },
   ["61b2a38a06a0f52a"] = { "Questo è ⟦Dalin Forgewright=Dalin Forgiabruna⟧. Fuggì da Lordaeron quando colpì la peste, portando con sé la sua amata.", "." },

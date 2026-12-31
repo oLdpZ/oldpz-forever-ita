@@ -34,6 +34,7 @@ WFJ.Data.add("gossip", {
   ["639b7cec4bd16ffb"] = { "Finalmente la mia anima è libera!", "." },
   ["639d63717491bf0b"] = { "L'⟦Horde=Orda⟧ ha preso la miniera!", "." },
   ["63a2eed0217e73f1"] = { "È stato raccolto tutto e lo stiamo spedendo a ⟦Silithus=Silitus⟧, {class}. Dovrebbe arrivare entro $2113w giorni. Posso solo sperare che, quando il gong sarà suonato e i cancelli aperti, i nostri sforzi qui facciano la differenza e salvino molte vite.", "." },
+  ["63a303363a2481a4"] = { "Guarda sull'altura inferiore, di fronte ai banditori d'asta, se vuoi farti spuntare la criniera.", "." },
   ["63a40695969f59fa"] = { "Quando vuoi tu, {name}, si parte. Fai strada!", "." },
   ["63a6917701c38b69"] = { "Mi stai facendo perdere tempo.", "." },
   ["63aed17fed8b0ec8"] = { "<Profanatore/Profanatrice>... sarai <punito/punita> per questa incursione. <Un simbolo di fiamma si irradia dalla reliquia prima che si sbricioli a terra.>", "." },

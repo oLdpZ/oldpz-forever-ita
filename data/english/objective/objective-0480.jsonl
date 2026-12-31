@@ -13,3 +13,5 @@
 {"id": 480572, "field": "text", "en": "Events Observed", "hash": "669061c96b8f8677", "src": "wdb@1.60.1.71037"}
 {"id": 480575, "field": "text", "en": "Slay Blackthorne Pact Members", "hash": "03f4a4b07ee4bded", "src": "wdb@1.60.1.71037"}
 {"id": 480576, "field": "text", "en": "Test the Staff of the Mountain", "hash": "04972f0fd83f93f1", "src": "wdb@1.60.1.71037"}
+{"id": 480578, "field": "text", "en": "Explore the Rootspire", "hash": "f2deb1310b81511c", "src": "wdb@1.60.1.71619"}
+{"id": 480579, "field": "text", "en": "Kill the Wild King", "hash": "aebcd1d787fbef79", "src": "wdb@1.60.1.71619"}

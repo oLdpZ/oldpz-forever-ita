@@ -58,6 +58,7 @@ WFJ.Data.add("gossip", {
   ["e0dea739929d8d5d"] = { "Riposo, {race}. Non è il momento per le formalità. Con le forze dell'⟦Alliance=Alleanza⟧ sotto attacco, la protezione dei territori dei nani diventa ancora più critica. La recente rivolta dei Trogg rappresenta una minaccia terribile per le terre del Re.", "." },
   ["e0e528fb821d09a9"] = { "Certo, Paige. Ma fai piano.", "." },
   ["e0ee4195f9e25ebe"] = { "Piacere di conoscerti. Posso aiutarti?", "." },
+  ["e0f69fe67df91041"] = { "Inserisci i cristalli gialli.", "." },
   ["e0f784d50a83186d"] = { "Il Brandi-cosa? Ah, il BRANDICENERE? Mai sentito... Cosa? Smettila di seccarmi!", "." },
   ["e0f88a1ce02eed08"] = { "A quanto pare hai già trovato l'amore. Puoi darmi un pegno d'amore, ma non ti darò niente di bello. Aspetto qualcuno di speciale.", "." },
   ["e0fc3c79cdb42f03"] = { "Addestro e guido i giovani cacciatori nelle tradizioni tramandate da molte generazioni.", "." },

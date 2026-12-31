@@ -16,6 +16,7 @@ WFJ.Data.add("gossip", {
   ["e73acaf106325915"] = { "Stiamo avendo la meglio sul Flagello: gli effetti della peste alterata lo colpiranno ancora per almeno un giorno intero! Però dobbiamo restare all'erta, quindi sabota un calderone appena puoi.", "." },
   ["e745146f4a8fd844"] = { "Ramstein ha fame di carne!", "." },
   ["e7481573cf34ec28"] = { "Aiuto! Aiuto! Non lasciate che mi mangino!", "." },
+  ["e74a60dd1c87be7e"] = { "Oh, sì, sono i miei fratelli, Gnaz e Knaz! Hanno avuto la brillante idea di aprire una bottega in mezzo al territorio degli ogre, dove non va nessuno. Te lo immagini, restare bloccati nelle giungle di Rovotorto a mandare avanti una bottega in un accampamento?\n\nCINQUE ANNI! SONO QUI DA CINQUE ANNI!", "." },
   ["e74b11eb1a01a8c6"] = { "Ecco il tuo pane, signore.", "." },
   ["e74b5ea2b6c1854d"] = { "Ma cosa vuol dire allergico? E che c'entra con i miei due gattini?", "." },
   ["e754e5e573dbf608"] = { "Attaccami pure, se vuoi, ma non mi impedirai di tornare da Quae.", "." },

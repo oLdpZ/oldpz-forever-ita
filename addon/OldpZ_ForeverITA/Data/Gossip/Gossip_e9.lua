@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["e90e2a237b13c141"] = { "Non badare a me, né al mio odore... perché io di certo non ci bado!", "." },
+  ["e9106f6af528947d"] = { "Era qui già prima della battaglia, e lavorava sodo nella sua officina per tenere girocotteri e macchine volanti al passo con i tempi della nostra difesa crescente. L'esperienza maturata con la gilda degli ingegneri del Tram degli Abissi le aveva dato una competenza vastissima in fatto di macchinari.\n\nQuando espresse la sua preoccupazione per il disboscamento eccessivo e per la trasformazione di tutti gli alberi della montagna in legname, ci alleammo subito. Ripagò dieci volte l'appoggio che potevo dare ai suoi sforzi di conservazione, volti a garantire legname a lungo termine per le nostre costruzioni, insegnandomi l'Ingegneria quando le circostanze lo permettevano.\n\nMi manca quel vecchio genio. Senza di lei non saprei saldare insieme due piastre!", "." },
   ["e914eb01c30d4c39"] = { "Carica!!! Infilzateli!", "." },
   ["e917dccb91629a40"] = { "Ma non è proprio questo che ha causato i primi problemi con le formule magiche dell'adepta Syleria?", "." },
   ["e91e6e1bd2587f11"] = { "C'è qualcosa là fuori. Sparate un colpo d'avvertimento!", "." },

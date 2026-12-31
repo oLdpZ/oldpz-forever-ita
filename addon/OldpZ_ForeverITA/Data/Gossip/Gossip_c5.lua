@@ -45,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["c5a3a864057a792e"] = { "Devi essere <Osannato/Osannata> presso i Reietti di ⟦Undercity=Sepulcra⟧ prima che io ti insegni un'abilità di equitazione, {class}.", "." },
   ["c5a3c1e66ae64f1d"] = { "NO! Che cosa ti hanno fatto!?", "." },
   ["c5a5afddf7fe1f11"] = { "Dov'è l'anziana Filastelle?", "." },
+  ["c5b1a1ba8dcda588"] = { "I tuoi spettri giaceranno in silenzio.", "." },
   ["c5c661231bc708e2"] = { "MUORI, INSETTO!", "." },
   ["c5c9a73406adb311"] = { "Hai sentito qualcosa?", "." },
   ["c5d27138026afba5"] = { "Mmh... be', non posso ancora aiutarti! Prima devi imparare le basi. Perché non vai da ⟦Sprite Jumpsprocket=Sprite Giramolla⟧ a ⟦Stormwind=Roccavento⟧?", "." },

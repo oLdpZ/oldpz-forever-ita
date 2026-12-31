@@ -47,7 +47,6 @@ WFJ.Data.add("gossip", {
   ["adb7d7d82343f5cc"] = { "Ysida è viva grazie al tuo coraggio, {name}. Ho un grande debito con te e ti aiuterò per quanto è in mio potere.", "." },
   ["adc143944a3d178e"] = { "Ho... fallito...", "." },
   ["adc334ce030b1853"] = { "Oh, <un/una> <sacerdote/sacerdotessa>, eh? Be', il buon vecchio Maxan lo trovi di sicuro a farsi un goccio alla ⟦Thunderbrew Distillery=Distilleria Birratuono⟧, se ti serve un po' d'addestramento.", "." },
-  ["add5101a48e83ba3"] = { "Fa' ciò che ti chiedo. Dimostrami di essere alleat<o/a> dei Magram!", "." },
   ["add97a61b674ea83"] = { "Ora me ne vado da qui. Sarò all'ingresso della prigione, se hai bisogno di parlarmi ancora.", "." },
   ["addc214cf7e9734d"] = { "Il mondo è in debito con te e con i tuoi alleati, {name}.", "." },
   ["addf19af9e685dd9"] = { "<Mio/Mia> <signore/signora>, ti prego, lasciami vivere abbastanza da vederti purificare questo mondo dagli infedeli.", "." },

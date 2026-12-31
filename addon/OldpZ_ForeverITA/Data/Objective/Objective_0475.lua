@@ -6,6 +6,8 @@ WFJ.Data.add("objective", {
   [475013] = { "Completa 3 campi di battaglia nel ⟦Arathi Basin=Bacino d'Arathi⟧", 0xa98e93bc, "." },
   [475014] = { "Uccidi 25 giocatori nel ⟦Arathi Basin=Bacino d'Arathi⟧", 0xa5edc350, "." },
   [475015] = { "Completa 3 campi di battaglia nelle Isole dei ⟦Darkspear=Lanciascura⟧", 0x983a6bff, "." },
+  [475016] = { "Uccidi 25 giocatori nelle Isole dei ⟦Darkspear=Lanciascura⟧", 0xdefeba82, "." },
+  [475017] = { "Uccidi 25 giocatori nel ⟦Battle Ring=Terreno di Scontro⟧", 0x5d50de6a, "." },
   [475024] = { "Impara: ⟦Apprentice Riding=Apprendista in Equitazione⟧", 0x90bd4f18, "." },
   [475063] = { "Ingranaggi sinistro e destro regolati", 0xcd70dfd6, "." },
   [475072] = { "Seme di spina piantato vicino alla torre di deposito", 0xb5563293, "." },

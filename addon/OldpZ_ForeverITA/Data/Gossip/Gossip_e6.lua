@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["e600d32c88bbea26"] = { "L'anziano Bloodhoof si trova al ⟦Bloodhoof Village=Villaggio di Zoccolo Sanguinario⟧, a Mulgore.", "." },
   ["e60a96bc671f7dbb"] = { "Puoi aiutarmi a scendere?", "." },
+  ["e60c4252b7b0eaa2"] = { "<Questo meccatrotto ruota la testa per osservarti. Una piccola luce sul tubo di scarico si accende e lampeggia mentre ti avvicini, poi le prese d'aria sul collo e sulle zampe si aprono ed emettono una lieve nebbiolina. L'etichetta del meccatrotto riporta:\n\nH4z4rd Flashdasher 3X 4000. Ora con nuovi sensori di radiazioni e nebulizzatori di decontaminazione!>", "." },
   ["e60e9b9999bb49b0"] = { "Ci sono molti locali dove bere qualcosa a ⟦Stormwind=Roccavento⟧, ma solo uno ti permette di passare la notte. Va' al Gilded Rose nel ⟦Trade District=Quartiere del Commercio⟧. Ho sentito che il prezzo di una stanza è ragionevole e le lenzuola sono pulite.", "." },
   ["e61bfef12c52f424"] = { "Hamhock nei guai! Hamhock serve aiuto!", "." },
   ["e61c65437310ea10"] = { "Bale può insegnarti le vie della sopravvivenza. Cercalo sull'⟦Hunter Rise=Altura dei Cacciatori⟧.", "." },

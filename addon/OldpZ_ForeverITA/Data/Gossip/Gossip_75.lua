@@ -51,6 +51,7 @@ WFJ.Data.add("gossip", {
   ["75df5f169953e95d"] = { "Non mi aspettavo che foste capaci di tanta organizzazione. L'⟦Alliance=Alleanza⟧ e l'⟦Horde=Orda⟧ hanno entrambe completato i preparativi per la guerra di ⟦Ahn'Qiraj=Ahn'qiraj⟧. Proprio mentre parliamo, il materiale viene spedito a ⟦Silithus=Silitus⟧ e dovrebbe arrivare tutto entro un giorno. Poi spetterà a chi riassemblerà lo Scettro delle Sabbie Mutevoli battere il gong all'Altare dello Scarabeo e aprire le porte di ⟦Ahn'Qiraj=Ahn'qiraj⟧. Allora la guerra comincerà davvero!", "." },
   ["75e117f8de9abd44"] = { "Dai un'occhiata alle mie carni, <amico/amica>. Non vorrai certo addentrarti nelle ⟦Barrens=Savane⟧ senza una buona scorta di provviste.", "." },
   ["75e5c34b1261fdf2"] = { "Sopravvivenza", "." },
+  ["75e9f22c905c305d"] = { "Sei qui anche tu per il luppolo, eh?", "." },
   ["75e9fec066d5954b"] = { "Ti prego, teletrasportami a Darnassus.", "." },
   ["75ed5780f471121b"] = { "L'aura di energia arcana che ti circonda è forte, persino per <un/una> <mago/maga> come te. \r\n\nVieni, sediamoci a parlare un po' della natura dell'arcano e della sorte della nostra patria.", "." },
   ["75edbaf9722c2dbd"] = { "Questo raggio di luna conduce a ⟦Stormwind=Roccavento⟧. Usa il tuo invito quando sei <pronto/pronta>.", "." },

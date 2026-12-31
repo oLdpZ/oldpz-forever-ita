@@ -23,6 +23,7 @@ WFJ.Data.add("gossip", {
   ["9b5f74b6d19420c4"] = { "%s inizia un rito di creazione...", "." },
   ["9b638fcc2fbf421f"] = { "Siamo stati tutti testimoni di tragedie terribili, ma non dobbiamo lasciare che ci trascinino nella disperazione.\n\nTieni invece stretti quei ricordi, perché un giorno potremmo arrivare alla resa dei conti.", "." },
   ["9b71f8162f391658"] = { "Ti conosco come ⟦Artorius the Doombringer=Artorius l'Araldo della Rovina⟧. Mostrati, demone! Affrontami!", "." },
+  ["9b7a9ef2aadc56eb"] = { "Salute, {name}. Ti do il benvenuto nel regno di Dalaran.\n\nFinché la città resta in costruzione sono in vigore alcune restrizioni. Se hai questioni importanti da sottoporre al Kirin Tor, puoi parlare con l'arcanista Ginsberg al belvedere a est.", "." },
   ["9b85adf017f285af"] = { "Salute, Celeste.", "." },
   ["9b868dd05d5fa6a6"] = { "Che posso fare per te, amico?", "." },
   ["9b8721dbe9ea2238"] = { "Zarrin sembra conoscere bene l'arte della cucina. Perché non vai a vedere se ti mostra qualche ricetta? Di solito cucina vicino alla locanda di Dolanaar.", "." },

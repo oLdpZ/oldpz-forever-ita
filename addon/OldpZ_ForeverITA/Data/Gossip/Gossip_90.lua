@@ -42,6 +42,7 @@ WFJ.Data.add("gossip", {
   ["90c6ecf997d7ea59"] = { "Al mio fianco, fratelli! Per i Creatori!", "." },
   ["90c855db862e2c03"] = { "Preparatevi. Silverwing è subito dopo la curva.", "." },
   ["90c858e3b4a0a737"] = { "Non ho alcuna prova, Cyrus.", "." },
+  ["90d8fc2b92a9a4e5"] = { "Forse un giorno un altro brandirà la lama prismatica.", "." },
   ["90e09488e98ffa8d"] = { "Le luci della console sono smorzate e gli indicatori e i quadranti segnano tutti zero: ogni cosa è ferma.", "." },
   ["90e3e7dcbf2d90f0"] = { "Che state facendo? Intrusi!!", "." },
   ["90ec970e3374b90f"] = { "Signora, di' a Plugger che voglio altra della sua birra. Non ne ho mai abbastanza!", "." },

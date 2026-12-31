@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["5197f79654486d36"] = { "Beh, non vedevo lame così belle da quando ho lasciato Lordaeron con Proudmoore e la sua gente. Pare che non possa insegnarti molto di più, ma se trovassi ⟦Borgus Steelhand=Borgus Mandacciaio⟧ scommetto che lui potrebbe mostrarti qualcosa. Il miglior Fabbro d'Armi che abbia mai conosciuto.", "." },
   ["519fd7700cf36199"] = { "Il vento ti saluti, amico. Ho l'autorizzazione a offrire a chi è {race} come me un rapido passaggio fino alla città di ⟦Stormwind=Roccavento⟧. Usa pure questo portale quando preferisci.", "." },
   ["51a1dbef0b134bbb"] = { "Non smetti mai di sorprendermi: è incredibile a cosa possa sopravvivere una persona.", "." },
+  ["51a30f1e31912aea"] = { "Qui va bene. Da qui posso proseguire per conto mio. Dopo una bella sgranchita ho il passo svelto. Ehi, di' al capitano del porto Malattracco che mi hai tratto in salvo. Di sicuro sarà entusiasta di sapere che sono ancora in vita!", "." },
   ["51a32ae824f9c865"] = { "Libera la tua furia!", "." },
   ["51a4315366faa2e4"] = { "Affascinante, custode del sapere. Continua, ti prego.", "." },
   ["51a6902c9903c685"] = { "%s continua a cercare e mette altri teschi nella sua cassa.", "." },

@@ -17,6 +17,7 @@ WFJ.Data.add("gossip", {
   ["2f31e22489c6f180"] = { "Con i materiali che trovo qui fuori posso realizzare cose straordinarie. Per la barba di Muradin, su queste colline ci sono creature fantastiche! Va' a dargli qualche botta, {name}, e riportami qualche bella storia.", "." },
   ["2f349dbc5dc94a08"] = { "Il vascello della rinascita deve essere rinforzato con l'elementio. Conosco una sola fonte di questo minerale: i piani elementali, nel cuore del nostro mondo.\n\nC'è qualcuno, un Earthshaper, che potrebbe saperne più di me su come procurarsi cose del genere. Devi trovare questo Earthshaper!", "." },
   ["2f3b7a3810dfb218"] = { "Questo kodo non somiglia per niente alla bestia che avevo attirato all'inizio! Chissà se il Kodoambulatore si può usare su di me.", "." },
+  ["2f3cc697e28bac51"] = { "<Questa fiera si rianima mentre ti avvicini.\n\nLe orecchie guizzano avanti e indietro e sembra raddrizzare il portamento, quasi sperasse di fare colpo su di te.\n\nAnnusa piano l'aria, chiaramente curiosa di te e degli odori di tutti i luoghi e le cose che hai visto.\n\nSembra che l'idea di un nuovo cavaliere e di avventure senza confini alletti questa fiera avventurosa, se la sceglierai come compagna.>", "." },
   ["2f3f907fbb253fd9"] = { "Sembra che l'amore aleggi nel vento. Spero che non mi passi accanto senza fermarsi.", "." },
   ["2f424216b0e45106"] = { "Grazie, amico. Ti devo la vita.", "." },
   ["2f43aa16ded6c892"] = { "Dev'essere nell'ultima cella. A meno che... non l'abbiano ucciso.", "." },

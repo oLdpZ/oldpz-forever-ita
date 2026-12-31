@@ -28,6 +28,7 @@ WFJ.Data.add("gossip", {
   ["1772f49f70900e3c"] = { "Solo uno stolto resterebbe in questa battaglia. Addio, <codardo/codarda>.", "." },
   ["177de68bda8d97f3"] = { "Certo che parlo da solo. È l'unico modo per fare una conversazione decente in questa città.", "." },
   ["177e44d6e5ff41b5"] = { "Di cosa ha bisogno adesso fratello Paxton?", "." },
+  ["1781fa2800c69419"] = { "Visti gli eventi che si sono svolti qui, mi sorprende piacevolmente che una qualche parte della città sia ancora in piedi.", "." },
   ["178c492ebd8d6d2d"] = { "Sul'thraze... la prima volta che ho sentito pronunciare questa parola avevo più o meno la tua età. Allora non significava nulla per me, così come non significa nulla per te adesso. Solo quando una banda di guerra di troll venuti da ⟦Zul'Farrak=Zul'farrak⟧ devastò queste terre capii... e ne ebbi paura.\n\nIn molti ti diranno che la Splitblade of Suffering non esiste. Che è un mito, una diceria messa in giro per far rigare dritto i bambini. Ma credimi, {race}, esiste.\n\n<Trenton si distrae mentre si passa la mano sulla cicatrice frastagliata che ha sul volto.>", "." },
   ["1793313e43d31bc3"] = { "Lunga vita al re, baby!", "." },
   ["179359d48b23d360"] = { "A quanto pare vi serve un'altra lezione, mortali!", "." },
@@ -51,6 +52,7 @@ WFJ.Data.add("gossip", {
   ["17dec6d041e6f2d6"] = { "Un ⟦Ash'ari Crystal=Cristallo Ash'ari⟧ è stato abbattuto! Ripristinate lo ziggurat prima che la Necropoli diventi vulnerabile!", "." },
   ["17edb854d59e6e4a"] = { "Guarda questo campo devastato e comprendi il potere che gli elementi custodiscono, {race}.", "." },
   ["17f1fe9f73a623df"] = { "Ora cerchiamo l'erba.", "." },
+  ["17fa1a1134efa634"] = { "Mulgore appartiene ai Galak!", "." },
   ["17fbaa9cce97c9e3"] = { "Plucky? Ho sentito che il maestro di corsa Kronkrider, su in cima alla torre, sa dove si trova.", "." },
   ["17fe947a12981858"] = { "La Madre Terra chiama e tu rispondi. Troverai la Hall of Spirits sull'⟦Spirit Rise=Altura degli Spiriti⟧.", "." },
 })

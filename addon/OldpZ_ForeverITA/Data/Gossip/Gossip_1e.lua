@@ -37,7 +37,6 @@ WFJ.Data.add("gossip", {
   ["1ea910a1213c2f6f"] = { "Ti attende la prossima scelta.\n\nHai giurato di servire come boia il tuo signore. Un uomo ti viene consegnato perché sia giustiziato come traditore del tuo signore e del tuo popolo. Conosci quest'uomo: un amico intimo e virtuoso, sparito misteriosamente un giorno. Sai anche che i crimini per cui è stato condannato avrebbero causato la morte di molti civili innocenti. Quando ti vede, implora pietà, sostenendo di essere stato incastrato da un'autorità superiore.\n\nFai la tua scelta.", "." },
   ["1eac6ed903b236ca"] = { "Tenevo da parte questo posto per qualcosa di speciale. Non credo che ci sia niente di più speciale di questo, {name}.", "." },
   ["1eacc8c1c8a261c2"] = { "Ah, sì, ho sentito parlare dei Plasmatori di Venti. È bello conoscerti adesso.\n\nSai, il mio popolo combatte gli elfi da migliaia di anni. Se sei feroce anche solo la metà dei tuoi cugini di Darnassus o di Quel'Thalas, i ⟦Darkspear=Lanciascura⟧ saranno lieti di chiamarti amico.\n\nTi auguro buon viaggio, {class}. Noi ⟦Darkspear=Lanciascura⟧ sappiamo fin troppo bene cosa significa non avere una casa, perciò spero che tu trovi ciò che serve al tuo popolo per salvare la sua.", "." },
-  ["1ead6aeb9c66b45d"] = { "Una galleria sotto Nordrassil, dici? Hai tutta la mia attenzione.", "." },
   ["1eadef20d0d8908e"] = { "Che cos'è?", "." },
   ["1eb67700b64b967d"] = { "La tua vittoria qui non fa che affrettare la tua rovina!", "." },
   ["1ec104d55c91550a"] = { "Trok, hai fame? Sto preparando qualcosa da mangiare per noi!", "." },

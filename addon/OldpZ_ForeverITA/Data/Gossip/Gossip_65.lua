@@ -37,6 +37,7 @@ WFJ.Data.add("gossip", {
   ["65b4fedac1ceced2"] = { "Ho sentito che il nuovo Henweigh 6000 uscirà presto dalla catena di montaggio. Riesco a stento a contenere l'emozione!", "." },
   ["65bff5afef8d1e53"] = { "Maraudon è uno dei luoghi più sacri di ⟦Desolace=Desolanda⟧. Il grande tempio-caverna è il luogo di sepoltura di Zaetar, uno dei due figli immortali del semidio Cenarius. La leggenda narra che da Zaetar e dalla principessa degli elementali della terra, Theradras, nacque la sciagurata razza dei centauri. Si dice che, appena comparsi, i barbari centauri si rivoltarono contro il padre e lo uccisero. Alcuni credono che Theradras, nel suo dolore, abbia imprigionato lo spirito di Zaetar nella caverna tortuosa, usandone le energie per qualche scopo maligno.", "." },
   ["65c226e15a309d55"] = { "Gri'lek, del Sangue di Ferro\n\nIl viandante. Che la sua forza e la sua sete di battaglia attraversino le ere.\n\nGri'lek ora dimora lontano da qui. Un giorno, forse, tornerà...", "." },
+  ["65c4cd124be27c2b"] = { "Ehi, quello non è Ruzzgot!", "." },
   ["65c7f43374bbce7d"] = { "Ed ecco {name} che esce dalla prima curva!", "." },
   ["65d0fc419e382601"] = { "Potenziamento a unità campione!", "." },
   ["65d6d5c1f91a11e7"] = { "Ma salve, {name}, cosa posso darti oggi?", "." },

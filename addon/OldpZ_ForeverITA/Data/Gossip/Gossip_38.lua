@@ -25,6 +25,7 @@ WFJ.Data.add("gossip", {
   ["388924e3cbc6d3e4"] = { "Il maestro Woo Ping padroneggia quasi tutte le armi conosciute dall'uomo. È particolarmente letale con le tecniche di spada. Passa molto tempo al Weller's Arsenal, in attesa che arrivino nuove spedizioni di armi, se ti serve un po' di addestramento.", "." },
   ["388cd8e6703eda19"] = { "Venite tutti! Avvicinatevi! Gli elisir di Perelli vi abbaglieranno!", "." },
   ["388dcb1b1ac4a380"] = { "Quindi vorresti imparare qualcosa? Sarà un piacere farti cominciare!", "." },
+  ["3890125402daf6fd"] = { "Gli alberi scricchiolano e i cespugli si spezzano mentre un antico corrotto avanza pesantemente fuori dai boschi contaminati!", "." },
   ["3897cdaa9b643769"] = { "Dopo la seconda curva ecco {name}!", "." },
   ["3898d8d19e2f7f84"] = { "Osate interrompere la nostra preghiera? Giustiziateli!", "." },
   ["3898ffd1e47efc4b"] = { "Che le ⟦Deadmines=Miniere della Morte⟧ siano la tua tomba, {name}!", "." },

@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["aa0454ef9a7146e3"] = { "La tua abilità di fabbro è eccezionale, {name}. È giunto il momento di prendere una decisione. Puoi scegliere tra due strade: la via del fabbro d'armi o l'arte del fabbro d'armature.\n\nTi avverto: una volta scelto di dedicarti a una strada, non si torna indietro. La disciplina che ogni strada richiede non lascia spazio a vie di mezzo.", "." },
   ["aa0a17cc818d2d26"] = { "Uaheheh! Ti porto giù con me!", "." },
+  ["aa0ce8aa47ac48fb"] = { "<La donna sulla riva del fiume è senza vita, zuppa del sangue di molte ferite visibili.>", "." },
   ["aa11a93a4933a558"] = { "Pamela? Ci sei, tesoro?", "." },
   ["aa1a14fc6ccbf822"] = { "Salve, sono qui per l'addestramento.", "." },
   ["aa1aa213dab5d8ce"] = { "Questo male che ho scatenato... In quale mano si trova ora il potere che la mia dea mi ha concesso... Da quale mano è diretto?", "." },
@@ -45,6 +46,7 @@ WFJ.Data.add("gossip", {
   ["aab8743a2e1ea570"] = { "Non mi sento molto bene...", "." },
   ["aaba3d1f901064e8"] = { "Questo chiaro di luna ti porterà a ⟦Ironforge=Forgiardente⟧. Ma chi vorrebbe lasciare questa festa?", "." },
   ["aac0240547a347fe"] = { "Tutti noi, lavorando insieme, abbiamo compiuto una grande impresa. Ora ce ne attende una ancora più grande. Aspettiamo solo che l'Orda completi le sue raccolte e poi affronteremo insieme i Silitidi e i loro padroni.", "." },
+  ["aac63f514782c311"] = { "Ora di menare le mani?", "." },
   ["aacfb5cab16a76ce"] = { "Ma suo figlio è morto.", "." },
   ["aad2f789c68d7920"] = { "Il lavoro per ricostruire e guarire Hyjal comincia dentro di noi. Non possiamo percorrere questa vetta con il veleno nel cuore o la vendetta nella mente.\n\nSi spreca molta energia nel tentativo di eguagliare la furia di un nemico.\n\nCosa possiamo fare per sciogliere le vecchie ferite e aiutare a risanare questa terra?", "." },
   ["aad4769c0344732e"] = { "Ben fatto! Da qui in poi dovrei farcela senza aiuto. Ricordati di parlare con Delgren quando torni all'⟦Maestra's Post=Accampamento di Maestra⟧, a ⟦Ashenvale=Valtetra⟧.", "." },

@@ -3,7 +3,6 @@ local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["1200572c30f6818f"] = { "Attenzione! {name} attacca!", "." },
   ["12043cb4af2087c6"] = { "Niente di quello che puoi dire mi porterà mai nell'arena contro quella mostruosità di macchina che chiami carro a vapore!", "." },
-  ["12099df54a06cbf6"] = { "Come per la maggior parte degli altri tessuti, le nostre scorte di seta sono ai minimi storici. Le nostre riserve sono tali che da te ci servirebbero in tutto solo sessanta pezze di seta; dovremmo riuscire a raggiungere il nostro obiettivo con il sostegno degli altri.\n\nUn dono generoso come la seta, mi permetto di aggiungere, aumenterebbe di certo la tua reputazione nella comunità! Se hai con te le sessanta pezze di seta e sei <pronto/pronta> a donarle, posso prenderle subito.", "." },
   ["120f5180668de574"] = { "Nella mia goffa ricerca attraverso i piani in cerca di segni dei nostri benefattori elementali, li ho scoperti per caso...", "." },
   ["120fab1d77a0c4ad"] = { "Non posso aiutarti con l'addestramento. Dovresti cercarti un istruttore di {class}.", "." },
   ["1210412a5071952d"] = { "Ah sì? Forse dovresti dirmi cos'è che ti turba.", "." },

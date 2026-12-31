@@ -35,6 +35,9 @@ WFJ.Data.add("gossip", {
   ["279c8ecd4c8c7f6e"] = { "Nadyia è diventata una conciatrice notevole in anni di pratica. Va' a ovest lungo la strada per Darnassus a farle visita: forse potrà trasmetterti parte del suo sapere.", "." },
   ["27a8ccbb80ff88f9"] = { "Terrai lontani i cattivi, vero?", "." },
   ["27b0d52afadbad53"] = { "Il futuro è incerto, ma in questo c'è un'opportunità. Riscopriremo l'autosufficienza che ci guidava prima di arrivare in questo luogo.", "." },
+  ["27b138ad5f7179b9"] = { "NOOOOOOO! Tu paghi per questo!", "." },
+  ["27b77c848c44bdea"] = { "È giusto piangere chi è andato perduto nella tragedia, ma forse, cosa più importante, dovresti celebrare la vita di chi è sopravvissuto.", "." },
+  ["27b965b3eaae1978"] = { "E se invece facessimo il giro? Questo posto non è POI così grande.", "." },
   ["27ba0c7a6e45cf07"] = { "Abbiamo pochissimi rifornimenti. Se vogliamo lanciare un assalto via terra nel ⟦Field of Strife=Pian della Discordia⟧, ce ne serviranno molti di più!", "." },
   ["27c1d8ac637f2d42"] = { "Uaaah!", "." },
   ["27c52fdea46652dd"] = { "Quando sei pront<o/a> per la visita, usa /lay, sdraiati a terra e comincerò il salasso.", "." },
@@ -47,5 +50,6 @@ WFJ.Data.add("gossip", {
   ["27f46cda551c794d"] = { "Noi occupati con cose importanti!", "." },
   ["27f57043b5856aa3"] = { "Cosa sto facendo? Ti manca forse l'immaginazione? Io sogno, <buon/buona> <signore/signora>, e sogno un futuro migliore per tutti noi. È chiaro: la mia è una mente visionaria.\n\nCi sono però quelli che vogliono tenerci impantanati nella banalità. Gli ho detto che sognavo, e l'Arcidruido Staghelm mi ha risposto: «Beh, il mondo ha bisogno anche di chi scava i fossi».\n\nFinché non ci strapperemo di dosso le catene della banalità, aiuterò il ⟦Cenarion Circle=Circolo Cenariano⟧ spostando questi mucchi di terra.", "." },
   ["27fa866940e0216f"] = { "Ci penserò la prossima volta che mi imbatterò in una di queste cose.", "." },
+  ["27fae7f89ee23ebf"] = { "Anime così smarrite e sventurate...", "." },
   ["27fc745eac042bea"] = { "Fai dell'equipaggiamento davvero ottimo, davvero ottimo. Va' a Orgrimmar, la patria degli orchi, e cerca un fabbro di nome ⟦Saru Steelfury=Saru Furiaferro⟧. Bisogna riconoscerlo agli orchi: creano splendidi strumenti di morte.", "." },
 })

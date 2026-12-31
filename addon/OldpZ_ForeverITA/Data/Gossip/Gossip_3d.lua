@@ -20,6 +20,7 @@ WFJ.Data.add("gossip", {
   ["3d62c09685b9234e"] = { "%s sente il richiamo della battaglia e si alza per servire il suo padrone.", "." },
   ["3d6822aece9196a0"] = { "Allora è con Komin ⟦Winterhoof=Zoccolo Artico⟧ che devi parlare, a Holistic Herbalism. Lo trovi sull'altura di mezzo.", "." },
   ["3d6960ac71e41d3d"] = { "È uno scherzo, per caso?", "." },
+  ["3d6c5bbf56ea8024"] = { "Per Nazjatar!", "." },
   ["3d6f673466433aaf"] = { "Arrr... faresti meglio a non sprecare il mio tempo, compare!", "." },
   ["3d71039b0684cd62"] = { "Osate versare sangue su un terreno neutrale? FUORI! FUORI, HO DETTO!", "." },
   ["3d7867c1fb6be2f1"] = { "Per mantenere il collegamento con la terraferma, abbiamo ippogrifi che volano di continuo tra ⟦Rut'theran Village=Rut'theran⟧ e ⟦Darkshore=Rivafosca⟧.", "." },

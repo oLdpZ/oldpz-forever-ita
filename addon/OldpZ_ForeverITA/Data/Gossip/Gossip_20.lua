@@ -30,6 +30,7 @@ WFJ.Data.add("gossip", {
   ["2095904913e69839"] = { "Forse. Ora va', giovane. Cerca consiglio presso il Capoguerra. Di certo vorrà sapere della tua scoperta.", "." },
   ["20a08b1568cc989d"] = { "Ah, la dolce Seriadne. Tutti gli animali sono al sicuro quando sono affidati a lei. La trovi proprio fuori dalla locanda di Dolanaar.", "." },
   ["20a4cd1f248a7b54"] = { "Yip! Io ammazza!", "." },
+  ["20a702d0f0b7e2b2"] = { "Riportami alla Sommità di Hyjal, per favore", "." },
   ["20a76327a32406f5"] = { "Jin'rokh, mi mancano i miei ⟦Zandalar Freethinker's Armguards=Bracciali Foderati del Libero Pensatore degli Zandalari⟧. Puoi sostituirmeli?", "." },
   ["20acd543e9272915"] = { "Vedi se qualcosa ti parla. Dicono che sia la bacchetta a scegliere il mago!", "." },
   ["20b24ea6d81ca82e"] = { "Cos'hai lì? Non ci vedo. La mia vista è pessima. Mettimelo in mano.", "." },

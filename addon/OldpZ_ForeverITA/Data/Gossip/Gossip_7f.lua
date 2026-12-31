@@ -52,4 +52,5 @@ WFJ.Data.add("gossip", {
   ["7fdfc75ee6e59938"] = { "Ahh... cibo. Era ora.", "." },
   ["7fe14bc086538afb"] = { "Istruttore dei Sacerdoti? Tu va' all'anello esterno del ⟦War Quarter=Quartiere della Guerra⟧ e cercali là.", "." },
   ["7fe9dec311167360"] = { "Ho perso la mia ⟦Cape of Eternal Justice=Cappa dell'Eterna Giustizia⟧. Puoi sostituirmela?", "." },
+  ["7ffb885185063ace"] = { "Temo che non siamo ancora operativi. Ripassa più tardi, mi raccomando!", "." },
 })

@@ -54,6 +54,7 @@ WFJ.Data.add("gossip", {
   ["eac6575607d8e8ea"] = { "Grazie, ⟦Ragged John=John il Malconcio⟧. La tua storia è stata molto edificante e istruttiva.", "." },
   ["eac9370c77062388"] = { "Ah! Ben ti sta, lurido trogg!!", "." },
   ["ead0334f22c5c563"] = { "Non è proprio il risultato che mi aspettavo. Potresti recuperare le mie catene?", "." },
+  ["ead092497f42102d"] = { "Celebrare la mia vita mentre guardo verso la fossa comune di tanti miei simili mi sembra... egoista. Molti del mio ordine restano rinchiusi nel santuario interno del principe Tortheldrin, sospetto per nascondersi dal proprio senso di colpa. Vedere la città da questa prospettiva rende difficile sfuggire a verità dolorose.\n\nMi considero ancora parte degli Shen'dralar, ma ormai da molto tempo la biblioteca che un tempo chiamavo casa mi è estranea.", "." },
   ["ead471e3bcac2f5b"] = { "Non siamo gente maleducata, <straniero/straniera>, è solo che tutti vanno di fretta per assicurarsi che sia tutto perfetto per l'arrivo di Uther. Non capita spesso che l'Araldo della Luce venga in città.", "." },
   ["ead4a910cfc69c9e"] = { "Ho sentito che tutti i coboldi che stavano laggiù sono morti.", "." },
   ["eadc8682795d6390"] = { "Certo, certo. Abbiamo un istruttore di Estrazione proprio qui in città. Cerca Krunn nell'angolo nord-occidentale, accanto alla locanda.", "." },

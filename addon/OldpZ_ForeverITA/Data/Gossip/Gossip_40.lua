@@ -56,6 +56,7 @@ WFJ.Data.add("gossip", {
   ["40dabaa98ee8b9c5"] = { "La cultura va celebrata e condivisa.", "." },
   ["40db37fef6c5353d"] = { "I seguaci della Dama Oscura sono ciechi se credono di poter resistere alla nostra potenza.", "." },
   ["40e08812d761a445"] = { "Tutto qui? Pensavo che volessi sfidarmi.", "." },
+  ["40e111229d92e68c"] = { "Devo confessarlo: erano moltissime informazioni da assimilare in così poco tempo. Ed erano anche sorprendentemente vaghe, ma dopo averci riflettuto un po' credo di avere un piano.\n\nEcco i miei appunti. Dovrebbero bastare per cominciare, ma dovrai trovare artigiani capaci per portare a termine il lavoro. Ho sentito parlare di una coalizione di mercanti in crescita, nota come Durotar Supply & Logistics. A dispetto del nome, l'ultima volta che ne ho avuto notizia si erano accampati vicino al ⟦Crossroads=Crocevia⟧, nelle ⟦Barrens=Savane⟧.", "." },
   ["40e67aab67730207"] = { "Mamma! Possiamo andare a giocare, ti prego ti prego ti prego? Possiamo, eh? Possiamo?", "." },
   ["40e7c74070a7c3b8"] = { "Brzzzzt!\n\nBenvenuto nel Matrix Punchograph 3005 barra D, un terminale di livello di sicurezza delta.\n\nPer accedere alle funzioni del terminale devi possedere una scheda perforata rossa.\n\n01010011 01101000 01101111 01110010 01110100 00100000 01100001 01101110 01100100 00100000 01110011 01110111 01100101 01100101 01110100", "." },
   ["40e9d8dbf46811fa"] = { "Quanto durerà l'invasione?", "." },

@@ -27,6 +27,7 @@ WFJ.Data.add("gossip", {
   ["36746a27e59f0a48"] = { "Nessun fossile misterioso qui... Ah, ma la mia copia di ⟦Green Hills of Stranglethorn=Verdi Colline di Rovotorto⟧. Che bel libro!", "." },
   ["367b8d06f63ea774"] = { "Ma cosa... nessuno purifica un mezzorso nel MIO accampamento! Affronta l'ira di Xabraxxis!", "." },
   ["368a6e3fa4d5ac5a"] = { "Forse ce l'hai, forse no. Credo di avere un modo per scoprirlo...", "." },
+  ["369719ad8f676881"] = { "Apprezziamo molto ciò che hai fatto per i Mordilegno, {name}. Se continuerai così, ti guadagnerai di certo la fiducia e il rispetto della mia tribù.", "." },
   ["36a0217a632df83d"] = { "Tomas non sarà il miglior cuoco in circolazione, ma ha qualche piatto che fa proprio al caso tuo. Al momento lavora alla Locanda del Fiero Leone, se vuoi imparare la professione.", "." },
   ["36b5cbd557858ad8"] = { "Grazie per aver liberato me, mia sorella e tutti voi! Finalmente possiamo riposare in pace.", "." },
   ["36bed95a710c5740"] = { "Pace e pazienza siano con te, {name}. Resta sempre forte.", "." },

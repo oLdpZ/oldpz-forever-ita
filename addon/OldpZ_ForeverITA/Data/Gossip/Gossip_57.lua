@@ -26,6 +26,7 @@ WFJ.Data.add("gossip", {
   ["57519a901c6fb1ff"] = { "Un essere di grande potere si è risvegliato.", "." },
   ["57561b5ecb530a5f"] = { "Era destino, Windsor? Se sei venuto in cerca di morte, allora la profezia si è compiuta. Che la tua coscienza marcisca nella ⟦Twisting Nether=Distorsione Fatua⟧. Finite il resto di questi insetti impiccioni, figli miei. Bolvar, sei stato un burattino piacevole.", "." },
   ["575ce926b1a7e2a7"] = { "Ce l'abbiamo fatta, {name}!", "." },
+  ["576f1f74ae7ad654"] = { "Un regalo sfarzoso spicca fra tutti gli altri. Questo ha un biglietto speciale fatto apposta per te, {name}!", "." },
   ["57705db0a34cb5f5"] = { "Non riesco proprio a immaginare perché qualcuno voglia rubare questi componenti a questo costrutto. A parte il gyrozephyr, non hanno quasi nessuna utilità pratica. E perfino il gyro sarebbe pressoché inutile fuori dallo scopo per cui è stato creato.", "." },
   ["577a8e9b32ac9c26"] = { "Muovetevi! Ce ne servono altri!", "." },
   ["577c0fab8faed76f"] = { "Se lo chiedi a me, Grif passa un po' troppo tempo con gli animali. Eppure nessun altro conosce la via del cacciatore come lui. Cercalo fuori dalla fucina di Kharanos.", "." },
@@ -51,5 +52,6 @@ WFJ.Data.add("gossip", {
   ["57e3d2c02d95db15"] = { "Una volta ho sentito sussurrare che la storia dei satiri è in qualche modo legata a quella degli Elfi della Notte, ma i miei stimati ospiti si sono mostrati restii a parlarne.", "." },
   ["57e56f84369b40d6"] = { "Non c'è scampo per te. La Crociata distruggerà chiunque porti il marchio del Flagello.", "." },
   ["57e5a57291a8003b"] = { "<Bentornato/Bentornata>, {name}. Ti ho già detto quanto è bello avere qualcuno con cui parlare?\n\nBene allora, mettiamoci al lavoro. Qual è la prossima cosa da fare?", "." },
+  ["57e7694a26fa3d0f"] = { "<Ti viene in mente che il goblin braccio destro di Shaw potrebbe essere interessato a vedere i documenti che hai recuperato nelle ⟦Westfall=Marche Occidentali⟧. Chiedigli se qualcuno di questi documenti gli dice qualcosa.>", "." },
   ["57fda7a3bdf933a3"] = { "Il Dun Baldar South Bunker protegge i fianchi sud ed est di Dun Baldar.\n\nNon è controllato da nessuna delle due parti.", "." },
 })

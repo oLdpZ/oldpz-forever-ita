@@ -9,6 +9,7 @@ WFJ.Data.add("gossip", {
   ["d91ad167ea7af0ef"] = { "Vai a Orgrimmar, {name}. Saluta Thrall da parte mia!", "." },
   ["d91d539d5f66491d"] = { "Finalmente... fuori dalla sua presa maledetta!", "." },
   ["d924a1397fa96a9a"] = { "Salute, {name}. Sono il dottor Gregory Victor, primario di traumatologia del Centro Traumi dell'⟦Horde=Orda⟧.", "." },
+  ["d925590fb94355e3"] = { "Non puoi... sfuggire alla tua rovina...", "." },
   ["d93368049a05069d"] = { "Chiunque sia sospetto va abbattuto subito. Tutti ai vostri posti il prima possibile!", "." },
   ["d9355a6b551b77bc"] = { "Qui per l'addestramento, eh? Ho appena cominciato l'addestramento anch'io, ma ti insegnerò volentieri quel che posso.", "." },
   ["d938cb9642c19cf9"] = { "Sì, ti prego, richiamalo!", "." },

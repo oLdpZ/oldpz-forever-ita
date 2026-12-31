@@ -18,6 +18,7 @@ WFJ.Data.add("gossip", {
   ["0d5de14c895f42f5"] = { "Elementio? Non sentivo questa parola uscire dalla bocca di un mortale da decenni.", "." },
   ["0d6694e17b0422f2"] = { "Cerca Nogg's Machine Shop nella ⟦Valley of Honor=Valle dell'Onore⟧, a nord-est di Red Canyon Mining.", "." },
   ["0d6b86909f8267e7"] = { "Salve, giovane {class}. Sono Rathiril Lancia Solare, magistro anziano dell'Alto Ordine qui sull'Isola di Zephras. È sempre un piacere vedere giovani shen'dorei dagli occhi brillanti, pronti a fare il proprio dovere al servizio della patria.\n\nNon lasciarti trattenere da questo vecchio {class} polveroso, però. Di certo hai molte avventure che ti attendono. Passa pure più tardi, se vuoi parlare ancora.", "." },
+  ["0d6cb539f6fb94c9"] = { "Se riuscirai a entrare nell'antro del drago, a scaldare la lama sotto il suo soffio infuocato e infine a temprarla nel suo sangue, legherò la lama perché tu possa usarla.", "." },
   ["0d7118886b942e58"] = { "Tepa è rinomata per i suoi lavori in stoffa. La trovi dagli armaioli di ⟦Thunder Bluff=Picco del Tuono⟧, sull'altura di mezzo.", "." },
   ["0d72d913d43299cc"] = { "<Benvenuto/Benvenuta> nella mia locanda, <viaggiatore/viaggiatrice> <stanco/stanca>. Cosa posso fare per te?", "." },
   ["0d76b6599d12646d"] = { "Madre Terra, dammi il potere di cancellare questo spargimento di sangue!", "." },

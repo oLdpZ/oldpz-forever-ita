@@ -12,6 +12,7 @@ WFJ.Data.add("gossip", {
   ["6d2b7cbb9f142cf4"] = { "Colpisci!", "." },
   ["6d305e5741917b2e"] = { "Edward. Tyler. Preparatevi alla vostra prima prova.", "." },
   ["6d35d93d193a1935"] = { "Alanna passa gran parte della giornata alla Radura dell'Oracolo, dove esercita la sua professione. Se vuoi imparare la professione di incantatore, dovrai andare a cercarla là.", "." },
+  ["6d4d8e6abf994b62"] = { "Bene. Rettitudine e pace vanno di rado a braccetto. Se il sangue è il prezzo della giustizia, farò in modo che sia pagato fino in fondo!", "." },
   ["6d4f0bded25575a8"] = { "Non vedi che ho del lavoro da fare qui?", "." },
   ["6d529a58e771bbf4"] = { "Non credo che tu possieda l'acume mentale necessario per comprendere la natura della magia dei portali.", "." },
   ["6d55a421c2bb9e4f"] = { "Bah! Va bene. Vieni da me, allora. Ci sarà sangue.", "." },

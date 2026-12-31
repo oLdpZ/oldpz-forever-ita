@@ -43,6 +43,7 @@ WFJ.Data.add("gossip", {
   ["5ccdbd6c0b2c1ce5"] = { "%s guarda nervosamente verso Lotwil.", "." },
   ["5cd3c002cf9fd297"] = { "Bah! Qui comanda il mio potere!", "." },
   ["5ce4538819d8d86c"] = { "%s cerca di fuggire, in preda alla paura!", "." },
+  ["5ce68805dccc1e50"] = { "Non dovremmo parlare, {race}. Ma, eh. Credo che qui fuori due chiacchiere possiamo farle.", "." },
   ["5cf709170a13d657"] = { "So che lo farai, {name}.\n\nAnch'io sono una sacerdotessa, anche se, a differenza di te, ho lasciato questo mondo da molto tempo. Il mio spirito, però, è rimasto qui, come gli spiriti delle migliaia di persone massacrate brutalmente dal principe folle, Arthas Menethil, e dalla sua legione di non morti.", "." },
   ["5cfe76ffb1aa78ad"] = { "Alla fine ho scoperto che certe parti del cervello, se rimosse o stimolate, rendono un soggetto molto più docile.", "." },
 })

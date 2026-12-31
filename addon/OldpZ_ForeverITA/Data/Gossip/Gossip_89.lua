@@ -21,6 +21,7 @@ WFJ.Data.add("gossip", {
   ["894e010f6b140893"] = { "⟦Thorfin Stoneshield=Thorfin Scudosaldo⟧ è venuto fin qui da ⟦Ironforge=Forgiardente⟧ per offrirci la sua esperienza nella caccia. Se non ti dispiace respirare l'aria piena di fumo del Distretto dei Nani, lo troverai a casa sua, nella zona nord-est del distretto.", "." },
   ["89582086aa735f18"] = { "Ti do il benvenuto alla Locanda del Fiero Leone. Fai come se fossi a casa tua!", "." },
   ["895b3ac38362a4f3"] = { "Ma non ci arrivi? Anche gli «alleati» hanno segreti l'uno con l'altro. Se quest'uomo è davvero il re, o sa dov'è, Jaina vorrà essere sicura di cavargli ogni briciolo di informazione prima di mettere ⟦Stormwind=Roccavento⟧ al corrente di ciò che ha in mano.", "." },
+  ["895cbf0f630c83f7"] = { "Finché la barriera resta abbattuta, è un bene che ci siano in giro avventurieri come {name}. Ci serve tutto l'aiuto possibile!", "." },
   ["8961ca8934e85fba"] = { "Ce n'è uno a Orgrimmar. Va' a nord e parla con uno dei loro grunt.", "." },
   ["896333d916d247f3"] = { "È mio...", "." },
   ["8965394305f1b4af"] = { "Bene, io vado dai Gelkis. Non sono stupidi come i Maraudine, ma sono più ragionevoli.", "." },

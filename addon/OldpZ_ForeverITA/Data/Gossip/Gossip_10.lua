@@ -36,6 +36,7 @@ WFJ.Data.add("gossip", {
   ["10a3d085bc51a7a8"] = { "Luridi codardi dei Lupi Bianchi! Se volete combattere, dovrete venire da me!", "." },
   ["10acb4364f368b1f"] = { "Il corpo della sentinella dei Guardiani della Notte che giace davanti a te è coperto di squarci e tagli profondi. È evidente che l'uomo è stato sbranato da una grossa bestia.\n\nNoti che il cadavere stringe in mano una torcia spenta. Ti chini e la sfili dalle sue dita irrigidite. Potrebbe esserti utile nei tuoi viaggi per ⟦Duskwood=Boscovespro⟧ e oltre, per rivelare ciò che l'oscurità nasconde.", "." },
   ["10af33a9afbe5ed0"] = { "Dubito che la fortuna ti assisterà ancora la prossima volta che incontrerai i miei fratelli.", "." },
+  ["10b137cf32840309"] = { "Non sono qui per onore, {name}. Sono qui per l'orgoglio di un orco.\n\nSe non avessi respinto le avances di Belgrom, di certo sarei ancora a Orgrimmar a occuparmi di faccende serie.\n\nLa sua dissolutezza non è un segreto per le guerriere di Durotar, ma questo di certo non gli impedisce di fare il seduttore.\n\nPer sua fortuna non ha insistito ancora a lungo con me: gli sarebbe mancato ben più delle dita delle mani.", "." },
   ["10b3e9f1e3b53e1f"] = { "Kuramaa emette un eccitato rumore di scatti mentre appare. Vuole giocare!", "." },
   ["10b43f0a55c38a4b"] = { "Grim Batol sarà di nuovo nostra!", "." },
   ["10b4830aa41466a2"] = { "Temevo di morire qui. Un momento, mentre curo le mie ferite.", "." },

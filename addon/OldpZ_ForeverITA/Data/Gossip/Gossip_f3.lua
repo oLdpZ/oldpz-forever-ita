@@ -22,6 +22,7 @@ WFJ.Data.add("gossip", {
   ["f368e4e1b5a7a3df"] = { "Dazalar è famoso a Dolanaar per la sua abilità nella caccia. Perché non gli parli e vedi cosa può insegnarti?", "." },
   ["f370ee3391f58125"] = { "Sì, amico, io sono l'aiutante di Gadrin. Questo volontariato è il mio modo per arrivare in fondo alla scuola per santoni. Visto che tu hai aiutato lui, io aiuto te gratis. Cosa ti serve aggiustare?", "." },
   ["f3713dc093b71ec3"] = { "Dai la caccia a ⟦Deathclasp=Chelafunesta⟧, {name}? Mi hai colpito. Solo questa settimana mi ha ucciso due uomini. Speriamo che tu abbia più fortuna di loro.", "." },
+  ["f371a81590943c86"] = { "Capisco. Vorrei chiederti un'altra cosa.", "." },
   ["f375c096f3e33762"] = { "Myolor, un tempo forgiavo armature e voglio impugnare di nuovo il martello! Insegnami la via del fabbro d'armature.", "." },
   ["f37ee302e85b452b"] = { "Ho perso la mia ⟦Band of Veiled Shadows=Vera delle Ombre Velate⟧. Puoi sostituirmela?", "." },
   ["f3809052cab95974"] = { "OH NO! Il re essere morto! Ehm... lunga vita al nuovo re! Sì!", "." },

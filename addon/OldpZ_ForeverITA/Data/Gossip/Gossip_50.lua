@@ -11,6 +11,7 @@ WFJ.Data.add("gossip", {
   ["503bcf7df0c80a0c"] = { "Non arrendetevi! Versate il vostro sangue per ⟦Darrowshire=Borgo di Darrow⟧!", "." },
   ["503cf79ebc44e8b8"] = { "⟦Marshal Marris=Maresciallo Marris⟧, signore. ⟦Corporal Keeshan=Caporale Keeshan⟧ del 12° Reggimento Sciabola, di ritorno dalla battaglia e a rapporto per il servizio!", "." },
   ["5040d1f7f6cd9e81"] = { "Devi cercare un maestro più esperto, perché hai superato le mie capacità. Ti consiglio di parlare con ⟦Lilyssia Nightbreeze=Lilyssia Frescanotte⟧, qui: ha molto sapere da offrire.", "." },
+  ["504830df3dbbf945"] = { "Och, adesso so come dovevano sentirsi i nani di una volta, a lavorare solo con pietre e bastoni!", "." },
   ["5051dec33f2b5ed5"] = { "{name} ha difeso le stalle!", "." },
   ["5053dd7f9042d925"] = { "La corruzione del ⟦Felwood=Vilbosco⟧ ha intrappolato qui il mio spirito... Forse non troverò mai pace...", "." },
   ["50553c9b395ecea2"] = { "Cosa ti serve dal vecchio Tan'jani, mm?", "." },

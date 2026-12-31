@@ -22,6 +22,7 @@ WFJ.Data.add("gossip", {
   ["bc8628db343666b9"] = { "Ci siamo andati vicini, stavolta. Credo che ci siamo quasi.", "." },
   ["bc8d13aba02bbe19"] = { "Sì, va bene, capo. Nessun problema.", "." },
   ["bc8f925d92c25217"] = { "Oh, cielo! Guarda in che stato sono questi libri! Chi li ha rimessi a posto senza ordinarli alfabeticamente??", "." },
+  ["bc93f96bcfb20a1d"] = { "Nessuno entra a I'lalai!", "." },
   ["bc94fda6665a03da"] = { "%s risponde al richiamo di Shy-Rotam.", "." },
   ["bc950fc3d5f0707c"] = { "Ti ordino di far piovere fuoco su questi invasori!", "." },
   ["bc98cfe126579b4f"] = { "Morte a chi ha fatto torto ai Tagliapietre!", "." },

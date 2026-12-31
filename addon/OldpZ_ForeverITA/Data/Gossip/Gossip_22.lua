@@ -8,6 +8,7 @@ WFJ.Data.add("gossip", {
   ["2213664152c6b268"] = { "Okothos ti addestrerà, {name}.", "." },
   ["2213d6446a5f348a"] = { "Oh, sei tornat<o/a>, {name}! Hai il samophlange?", "." },
   ["221732b87fd9d720"] = { "Guse? Jeztor? Sono... in avvitamento?? Mari di ⟦Southshore=Riva del Sud⟧??", "." },
+  ["221fb770ff876dfd"] = { "Chiami questo luogo per nome! È un grado di rispetto, o di conoscenza, che di questi tempi non mi aspetterei. Dei pochi avventurieri che ho incontrato, la maggior parte chiama la città semplicemente «⟦Dire Maul=Maglio Infausto⟧».\n\nPer quanto trovi quel nome offensivo e riduttivo per la storia fiera e lunga del mio popolo, non posso negare che Eldre'Thalas non sia più all'altezza della sua grandezza storica. A volte mi chiedo se non faccia un torto alla nostra città conservandone il nome così a lungo dopo la sua caduta.\n\nSpero che vorrai scusare lo stato in cui versano il tempio e i suoi terreni. Tanto è cambiato negli ultimi millenni.", "." },
   ["22202e910ce155eb"] = { "Pover'uomo, questo spiega tante cose.", "." },
   ["2220363f7f4c4b87"] = { "%s strizza l'occhio a {name} con aria d'intesa.", "." },
   ["22225356bdac8333"] = { "Stai parlando con l'orco sbagliato. Io non addestro i novizi. Parla con il giovane Whuut, laggiù... e usa parole semplici.", "." },

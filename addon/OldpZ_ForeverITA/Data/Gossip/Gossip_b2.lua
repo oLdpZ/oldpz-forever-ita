@@ -42,6 +42,7 @@ WFJ.Data.add("gossip", {
   ["b297a32b0ddc1e40"] = { "Ben <trovato/trovata>, {class}. Se sei qui per affari, prenditi una birra e facciamo due chiacchiere.", "." },
   ["b2a61f0ef906f540"] = { "Cinque e cinque anni, e lui la cerca ancora, benché non fosse una bellezza, e molte dame avrebbero preso il suo posto.", "." },
   ["b2aea9ea853107fa"] = { "Puoi ringraziarmi quando vuoi per averti reso la vita più interessante.", "." },
+  ["b2bbe7ce83bdbef8"] = { "Mi hai fatto perdere abbastanza tempo.", "." },
   ["b2c0a1099df3a769"] = { "Hai il male tra le mani, <stolto/stolta>! PENTITI!", "." },
   ["b2c3d1286eca47bd"] = { "Posso insegnarti a creare armature di cuoio raffinate, se ne hai l'attitudine.", "." },
   ["b2c947b43400c3c8"] = { "Dubito molto che abbia qualcosa da dire, <straniero/straniera>...", "." },

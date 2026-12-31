@@ -39,6 +39,7 @@ WFJ.Data.add("gossip", {
   ["85be39641a49b9d5"] = { "Cosa... ti è successo?", "." },
   ["85be89d98dc58094"] = { "Ti voglio bene anch'io :).", "." },
   ["85c82867611e0e77"] = { "La culla del nostro popolo fa ora parte di un mondo ancora più grande noto come «Azeroth». Ci sono su Azeroth esseri dotati di uno skysight così forte da poter trafiggere i cieli stessi per vedere oltre.", "." },
+  ["85ca48a1bae049d0"] = { "Vedo che tu e io abbiamo molto di cui discutere, ma per ora devo parlare di altro.", "." },
   ["85cf09aa02268fb9"] = { "La tua vita è perduta!", "." },
   ["85d1c56c1b1479ab"] = { "Salute, {class}. La ⟦The Ironforge Brigade=Brigata di Forgiardente⟧ è di stanza qui per tenere d'occhio l'⟦Hive'Zora=Alveare Zora⟧. I druidi del ⟦Cenarion Circle=Circolo Cenariano⟧ stanno monitorando i movimenti dei silitidi e si aspettano qualcosa di grosso in quest'area.", "." },
   ["85d5cd356d54be57"] = { "Affrontami, se ne hai il coraggio!", "." },

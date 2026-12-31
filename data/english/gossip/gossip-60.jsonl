@@ -32,6 +32,7 @@
 {"id": "60935615b096cc27", "field": "text", "en": "Greetings young $c. It is here that your Warchief challenged Orgrim Doomhammer! Although it happened so many years ago, it is an image still fresh in my mind.", "hash": "60935615b096cc27", "src": "vmangos@13b49dc"}
 {"id": "60941e4970c33522", "field": "text", "en": "ROOKERY MINION SPAWN DEBUG", "hash": "60941e4970c33522", "src": "vmangos@13b49dc"}
 {"id": "609c847e30ed4a5c", "field": "text", "en": "I can teach you the finer points of Mechanostrider Piloting, provided you have enough gold to cover the lesson!", "hash": "609c847e30ed4a5c", "src": "vmangos@13b49dc"}
+{"id": "609db254f5347f9f", "field": "text", "en": "I have regrets about the items you gave me. Maybe I could buy replacements?", "hash": "609db254f5347f9f", "src": "collector@1.60.1.71542", "npcs": [230319]}
 {"id": "60a05a906b9dad68", "field": "text", "en": "Call me \"Boss\".  What have you got for me!", "hash": "60a05a906b9dad68", "src": "vmangos@13b49dc"}
 {"id": "60a8da6e9650954f", "field": "text", "en": "Whoa! This is way more than what I bargained for, you're on your own, Slim!", "hash": "60a8da6e9650954f", "src": "vmangos@13b49dc"}
 {"id": "60aa0093f4e0caae", "field": "text", "en": "%s misses...", "hash": "60aa0093f4e0caae", "src": "vmangos@13b49dc"}
@@ -40,6 +41,7 @@
 {"id": "60be05b0bcfec47b", "field": "text", "en": "You threw last one, idiot. It's my turn.", "hash": "60be05b0bcfec47b", "src": "vmangos@13b49dc"}
 {"id": "60c0e3cfbbac6829", "field": "text", "en": "Lord Staghelm, where are you going? You would shatter our bond for the sake of pride?\n", "hash": "60c0e3cfbbac6829", "src": "vmangos@13b49dc"}
 {"id": "60c341a2a290288e", "field": "text", "en": "Hey there, friend.  My name's Remy.  I'm from Redridge to the east, and came here looking for business, looking for business.  You got any...got any??", "hash": "60c341a2a290288e", "src": "vmangos@13b49dc"}
+{"id": "60c40ec6912421d4", "field": "text", "en": "No cost is too great.", "hash": "60c40ec6912421d4", "src": "collector@1.60.1.71619"}
 {"id": "60d25f535cd4b17b", "field": "text", "en": "Our commanders behind us signaled for a retreat, so our forces began to rotate away from the front line, and towards the narrow chokepoint granting an escape path. A massive frost wyrm crested over the mountain...$B$B<The war veteran pauses for a prolonged time.>$B$BIt's too dark there yet.$B$BTobin's presence in the battle is still blocked in my mind... I only have the good memories of our younger years bleeding back into my soul.", "hash": "60d25f535cd4b17b", "src": "collector@1.60.1.71139", "npcs": [255038]}
 {"id": "60da97c780585802", "field": "text", "en": "Stay calm, people.  We don't want to give away our position.", "hash": "60da97c780585802", "src": "vmangos@13b49dc"}
 {"id": "60def8a7b388810a", "field": "text", "en": "Where are we battling the Scourge?", "hash": "60def8a7b388810a", "src": "vmangos@13b49dc"}

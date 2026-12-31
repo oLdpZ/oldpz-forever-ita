@@ -16,6 +16,7 @@ WFJ.Data.add("gossip", {
   ["763359a5ee661ce4"] = { "È giunto il momento di dimostrare quanto vali come gregario, {name}. Prendi questo segnalatore e piantalo proprio al centro del Cimitero di Nevealta. Difendilo finché non arriva la mia flotta.\n\n<Mulverick fa il saluto militare.>", "." },
   ["763885ec7f132d35"] = { "Ladri in edificio su anello esterno di ⟦Rogues' Quarter=Quartiere dei Ladri⟧.", "." },
   ["763a9d0b0f062248"] = { "Sì. L'ho fatto.", "." },
+  ["763e3c65228cc90c"] = { "<Il raptor si volta a fissarti con due vivaci occhi arancioni.>", "." },
   ["7641890a51267957"] = { "Era avvolto dagli incubi, Malfurion. Cosa sta succedendo nel Sogno? Cosa potrebbe causare simili atrocità?", "." },
   ["7644ee093b8a046e"] = { "Voglio quegli stivali! Nessuno tocchi quel cadavere!", "." },
   ["764ea632ed899683"] = { "Torna a trovarmi.", "." },

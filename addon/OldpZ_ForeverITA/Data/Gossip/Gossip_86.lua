@@ -37,6 +37,7 @@ WFJ.Data.add("gossip", {
   ["86a2dc958bbc2f1f"] = { "Maestro delle viverne", "." },
   ["86a5c5f8f51f364a"] = { "Questi due Celesti sembrano picchiati a morte. Uno annegato, l'altro intriso di sangue. A giudicare dall'aspetto, sembrano quasi imparentati. Una faida di sangue? Un tradimento familiare tra fazioni opposte?\r\n\nSparsi sulla riva ci sono insegne dall'aria familiare dell'Alleanza e dell'Orda. \r\n\nCerca alla sorgente del fiume per trovare indizi sulla morte che la corrente ha trascinato a valle.", "." },
   ["86a6c511e21bdb47"] = { "Mi hai dato un aiuto incredibile! Queste ossa sveleranno tantissime nuove informazioni e mi aiuteranno a portare avanti le mie ricerche.", "." },
+  ["86acd822348cc011"] = { "Tu deve trovare modo di mostrare che voi combatte stessa parte. Pelledura forse colpisce ora, ma se tu resta forte, tu trova modo.\n\nNon fare male a parenti Pelledura, o tu perde ogni speranza di farli amici.\n\nComincia con Legnomorto. Loro gira per gran parte di Hyjal. Legnomorto è nemico di mezzorsi puri. Uccidi loro, e Pelledura vede te sincero.", "." },
   ["86add64096897e61"] = { "<Stolto/Stolta> {class}! Spezzerò le ossa di questo debole {race}!", "." },
   ["86af9fc72bc05640"] = { "Ah, sei tu ad aver trovato la lettera. Grazie per la... notizia, credo, sulla mia ex famiglia. Prendi pure il cibo e le bevande che posso offrirti.", "." },
   ["86b2d2e7103c2498"] = { "Vuoi un'arma che sia un'estensione del tuo stesso pugno? Sì, credo di poterti mostrare qualcosa.", "." },

@@ -21,6 +21,7 @@ WFJ.Data.add("gossip", {
   ["d343319736d58496"] = { "Cerca la Hall of the Brave nella ⟦Valley of Honor=Valle dell'Onore⟧ e parla con ⟦Grezz Ragefist=Spazzy Pugnocrudele⟧. Fagli sapere che farò rapporto dopo il mio turno qui.", "." },
   ["d34cdc39cef759a7"] = { "Ti serve un'arma, viandante? Non troverai una lama migliore da nessuna parte, te lo assicuro.", "." },
   ["d3564fb521f9ab41"] = { "Venite a me, veri credenti, e scoprite che cosa vi riserva il futuro!", "." },
+  ["d358d711db97d4b1"] = { "Cos'hai trovato, {race}?", "." },
   ["d35d8995dd5667d4"] = { "Mille anni fa, quando finì la Guerra delle Sabbie Mobili, tre dei nostri si sacrificarono e trattennero i Qiraji dentro queste sale mentre ⟦Anachronos=Anacronos⟧ e Staghelm sigillavano ⟦Ahn'Qiraj=Ahn'qiraj⟧.\n\nOgnuno di noi giurò di cercare Merithra, Arygos e Caelestrasz, se mai il Vallo dello Scarabeo fosse caduto.\n\nE il Vallo è caduto... e così eccoci qui.", "." },
   ["d3632b258385ff52"] = { "<Il grande felino distende le zampe lunghe e agili mentre ti avvicini, senza fare alcun rumore.>", "." },
   ["d363ea4f70233843"] = { "Per Kalimdor!", "." },

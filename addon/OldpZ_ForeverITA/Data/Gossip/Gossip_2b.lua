@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["2b96c239b7151025"] = { "Dov'è l'anziano Splendicielo?", "." },
   ["2b974602ba2ec117"] = { "Ho un sasso nel naso.", "." },
   ["2b9c6b4e1cb0ea44"] = { "%s cade su un ginocchio. Ha l'aria stremata.", "." },
+  ["2b9dc84be050d2b7"] = { "Stanno per vedere qualcosa di davvero spaventoso!", "." },
   ["2b9f46faa4a992f1"] = { "Demonio! Affronta la potenza di Cenarius!", "." },
   ["2ba3e61c321e2b71"] = { "Ciao! Andrà meglio la prossima volta!", "." },
   ["2bab0db6023d14c1"] = { "È fatta, {name}, e credo che i risultati ti piaceranno.", "." },

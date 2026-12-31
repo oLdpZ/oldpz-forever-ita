@@ -7,6 +7,7 @@ WFJ.Data.add("gossip", {
   ["a109d7b9158efdb9"] = { "Libertà! Finalmente le mie catene sono spezzate!", "." },
   ["a10a988922243366"] = { "Eva, ho perso la Spectral Essence. Me ne serve un'altra.", "." },
   ["a111acf490e5e8b4"] = { "Allenati duramente, allenati ogni giorno. E quando avrai perfezionato le tue abilità, torna da me.", "." },
+  ["a1151c912861a8a1"] = { "Questa perturbazione della magia ci preoccupa tutti moltissimo. Lo sconvolgimento magico è stato tale che la barriera arcana che ha protetto Dalaran durante la nostra ricostruzione è diventata d'un tratto impossibile da mantenere. Abbiamo eretto protezioni minori, ma siamo comunque rimasti pericolosamente vulnerabili.\n\nSperiamo di riuscire a determinare presto la causa di questo sconvolgimento. Qualsiasi aiuto darai in questa impresa accrescerà di certo il tuo prestigio e la stima di cui godi agli occhi del Kirin Tor.", "." },
   ["a118f0ffcf767521"] = { "Thrall ha mostrato grande bontà concedendomi asilo nel suo dominio. In ogni caso, non voglio abusare della sua ospitalità. Sarebbe un grande disonore portare guai al nostro capo.", "." },
   ["a11b47ad7b8317da"] = { "Salute, {class}. Sei qui per apprendere le arti occulte?", "." },
   ["a11e30da2ad5ceef"] = { "Sissignora!", "." },
@@ -60,5 +61,6 @@ WFJ.Data.add("gossip", {
   ["a1c3ee8f1bf96f1c"] = { "Cosa offri?", "." },
   ["a1c856836e5784eb"] = { "Grurk stupido? Tu prova aprire scatola! Forse tu furbo come gnomo???", "." },
   ["a1ef3baeb9b0e807"] = { "Piano! Ci stavo arrivando!\n\nDunque eccolo lì, ritto in piedi con tutto quel sangue e quelle budella che gli colavano addosso, quando chi ti arriva?\n\nI Ferroscuro! Non hai sentito una parola di quello che ho detto??\n\nBeh, i Ferroscuro sono un po' più furbi di quegli orchi ⟦Blackrock=Roccianera⟧. Sono arrivati preparati. E per preparati intendo che erano circa 300... *hic* scusa.", "." },
+  ["a1f2109df05d2bf8"] = { "Il crepitio dei fulmini riecheggia per tutta la terrazza.", "." },
   ["a1fc4a83c10df844"] = { "Saluta il mio piccolo amico.", "." },
 })

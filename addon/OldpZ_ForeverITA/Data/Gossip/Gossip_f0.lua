@@ -25,6 +25,7 @@ WFJ.Data.add("gossip", {
   ["f0a982cd3dbcc48a"] = { "Cosa posso fare?", "." },
   ["f0adfac52a8eae3f"] = { "Cosa bisogna fare?", "." },
   ["f0b1eb4e9aeb411f"] = { "%s va su tutte le furie!", "." },
+  ["f0b1fdfc977ef1d3"] = { "In memoria di Jazeraint Ironhand. Ha dato tutto, e non si è fermata.", "." },
   ["f0b92989bbac2be7"] = { "Come mio fratello, onoro chi onora i propri antenati. È per me una grande gioia condividere i miei segreti artigianali con i discepoli della Celebrazione della Luna!", "." },
   ["f0ba0fccf017f2e4"] = { "Disperate, mortali! Il vostro destino è giunto!", "." },
   ["f0c5f7363c198e1d"] = { "Non provare a teletrasportarti in una delle città dei tuoi nemici. Non funzionerà: qui saremo anche tutti amici, ma a casa i vecchi rancori restano...", "." },

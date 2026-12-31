@@ -32,6 +32,7 @@ WFJ.Data.add("gossip", {
   ["cd959e19166337ad"] = { "Vieni. Dobbiamo proseguire. C'è molto da fare prima di poter strappare Naralex al suo incubo.", "." },
   ["cd9cf2c7771a17c4"] = { "In preda al panico, la puzzola sprigiona con la coda un fetore inebriante mentre scappa.", "." },
   ["cdb10c9006d2d06d"] = { "<Il corpo sembra incompleto e pare attendere una testa.>", "." },
+  ["cdba630f635eff31"] = { "La tribù Zannanera ha fatto di questa roccaforte la propria casa. Se sei in viaggio verso il nord di Azshara, sta' in guardia: la tribù Zannanera diffida di tutti gli estranei, perché molti dei suoi sono caduti preda della corruzione, e l'ostilità che noi le mostriamo gli Zannanera la ricambiano per prudenza.", "." },
   ["cdbb99b39d980e5b"] = { "È ORA DI AGIRE! Fatevi sotto! <da sostituire>", "." },
   ["cdbd32f8b0e6e40d"] = { "Non può essere sconfitto. <La reliquia brucia fino a sparire. I ricordi che conteneva ora sono tuoi. Questa città è stata distrutta da un essere non di questo mondo.>", "." },
   ["cdcb588860b67600"] = { "⟦Trick or Treat=Dolcetto o Scherzetto⟧!", "." },
@@ -43,4 +44,5 @@ WFJ.Data.add("gossip", {
   ["cdf101cafc03eca7"] = { "Ebbene, di sicuro tu non lo farai mai più, insetto. Hah!", "." },
   ["cdf53291f84ae7dc"] = { "<Benvenuto/Benvenuta> al fronte, {class}. I politici potranno anche tramare e complottare tra loro, ma qui non troveranno un simile lusso. Questa è la Granbarricata, e qui combattiamo ogni giorno per la nostra sopravvivenza.\n\nSe sei <venuto/venuta> a cercare l'occasione di dimostrarti <un/una> <eroe/eroina>, qui ne troverai in abbondanza... soprattutto ora che avanziamo verso Andorhal e la forza maligna che controlla il Flagello laggiù.", "." },
   ["cdf7c0e0f195ca21"] = { "Solo perché non è il mio cuore non vuol dire che non possa spezzarsi.", "." },
+  ["cdfe05e27aa3f368"] = { "%s cade in preda a una furia selvaggia!", "." },
 })

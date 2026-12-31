@@ -49,6 +49,7 @@ WFJ.Data.add("gossip", {
   ["31d6e0afc9f3143d"] = { "Chi controlla la ⟦Irondeep Mine=Miniera di Ferrofondo⟧?", "." },
   ["31de26f4eb104705"] = { "Un po' di cibo mi farebbe proprio bene adesso.", "." },
   ["31def853dce2309a"] = { "Ho pianto come un bambino quando ho saputo delle tue gesta eroiche. Il maestro ⟦Ravenholdt=Corvolesto⟧ sarebbe fortunato ad averti come apprendista.", "." },
+  ["31e0f7183eee1e49"] = { "Gli Zannanera si solleveranno!", "." },
   ["31e38a38a7d2314a"] = { "Credevi davvero di potermi sconfiggere? I tuoi amici ti raggiungeranno presto, Taelan.", "." },
   ["31e8bdf92c78cfc4"] = { "Spero che tu abbia voglia di lavorare.", "." },
   ["31ed3dbcb738d8b8"] = { "Il nostro signore Idraxis parla molto bene di te. La mia acqua è la tua acqua, amico.", "." },

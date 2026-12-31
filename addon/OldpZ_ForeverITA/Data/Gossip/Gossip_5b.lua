@@ -32,6 +32,7 @@ WFJ.Data.add("gossip", {
   ["5b8f0dc7b3d837f6"] = { "Brucia nell'odio, {race}.", "." },
   ["5b8f83ed1734b8f2"] = { "La creatura più facile da evocare per te è l'imp. Dovresti già essere in grado di richiamare questo servitore, ma per completezza comincerò da lui.", "." },
   ["5b9f8c717d7faf1f"] = { "<Narain tiene una busta ancora chiusa contro la fronte.>\n\nChe cos'è... Mmmm... Velluto!\n\nHo indovinato?", "." },
+  ["5ba37d25236e2a6a"] = { "<Il cavallo raspa il terreno con uno zoccolo e ti osserva.>", "." },
   ["5bb3dfe40e2a62b9"] = { "Argh, che dolore. Mi lascerà mai?", "." },
   ["5bb7b09a841adbea"] = { "Porti notizie dalla ⟦Warsong Gulch=Forra dei Cantaguerra⟧, {name}?", "." },
   ["5bbe908fb91a284b"] = { "Ah, eccone uno!", "." },

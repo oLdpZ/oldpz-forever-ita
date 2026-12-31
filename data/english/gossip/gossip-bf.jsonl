@@ -17,6 +17,7 @@
 {"id": "bf78560941b11221", "field": "text", "en": "%s sniffs the elixir then eagerly digs in!", "hash": "bf78560941b11221", "src": "vmangos@13b49dc"}
 {"id": "bf7998a66917594d", "field": "text", "en": "$n brought us booze!  Let's party!", "hash": "bf7998a66917594d", "src": "vmangos@13b49dc"}
 {"id": "bf79ce1f07faa453", "field": "text", "en": "You need to find Swart.  Look for him inside the barracks on the east side of Razor Hill.", "hash": "bf79ce1f07faa453", "src": "vmangos@13b49dc"}
+{"id": "bf86e8edddccacc4", "field": "text", "en": "Brace yourselves, this is it! We're making history!", "hash": "bf86e8edddccacc4", "src": "collector@1.60.1.71619", "npcs": [227996]}
 {"id": "bf87a6d07bc71f97", "field": "text", "en": "I hope this frond takes root...", "hash": "bf87a6d07bc71f97", "src": "vmangos@13b49dc"}
 {"id": "bf9122e7087d079d", "field": "text", "en": "Well done, soldiers! At ease!", "hash": "bf9122e7087d079d", "src": "vmangos@13b49dc"}
 {"id": "bf92474e52ca5f1b", "field": "text", "en": "Hey Knot - I'm a Leatherworker.  Think you could teach me how to make the ogre suit?", "hash": "bf92474e52ca5f1b", "src": "vmangos@13b49dc"}
@@ -24,6 +25,7 @@
 {"id": "bfabfbed29263b86", "field": "text", "en": "You put up a good fight, Edward. Let's see if Kahil can take'em.", "hash": "bfabfbed29263b86", "src": "vmangos@13b49dc"}
 {"id": "bfc977cb257ffc0b", "field": "text", "en": "I'm so happy that Jubjub returned!  I only hope that I don't run out of Dark Iron ale soon, or I fear my pet frog might once again escape!", "hash": "bfc977cb257ffc0b", "src": "vmangos@13b49dc"}
 {"id": "bfcdaf2031f031ac", "field": "text", "en": "Captain Truman's hands tremble as he looks at his decaying flesh.", "hash": "bfcdaf2031f031ac", "src": "collector@1.60.1.70959"}
+{"id": "bfd010a18092c7a0", "field": "text", "en": "<As you near this kodo, it swivels its powerful neck to regard you, staring you down with keen eyes from under its helmet. It would seem the passage of time has done little to temper its brave and challenging nature.$B$BLong thick scars run the length of its hide and horn. It is clear in your time apart it has become victorious in every battle it has entered against both friend and foe.$B$BAs it sizes you up, it relaxes when you don't back down. It seems impressed by your bravery and foes and feats you have overcome in your long journey. It would be proud to bear you as its champion and rider.>", "hash": "bfd010a18092c7a0", "src": "db2@1.60.1.71542"}
 {"id": "bfd414cc85015100", "field": "text", "en": "How many leather skins have the Horde collected so far?", "hash": "bfd414cc85015100", "src": "vmangos@13b49dc"}
 {"id": "bfd65a32da795e95", "field": "text", "en": "Now that's a War Stomp!  Good job!", "hash": "bfd65a32da795e95", "src": "vmangos@13b49dc"}
 {"id": "bfd88187610a05c0", "field": "text", "en": "I DRAW CLOSER TO THIS WORLD!", "hash": "bfd88187610a05c0", "src": "vmangos@13b49dc"}

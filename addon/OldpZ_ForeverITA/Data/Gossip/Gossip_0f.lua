@@ -6,6 +6,7 @@ WFJ.Data.add("gossip", {
   ["0f16000ad2459f4e"] = { "Non lasciarti imbrogliare dagli umani del Bazar, <ragazzo/ragazza>: con il tram che hanno costruito quegli gnomi, trasportare merci da ⟦Ironforge=Forgiardente⟧ è più facile di quanto pensi. Se provano ad aggiungere dazi d'importazione, digli che comprerai la tua roba da me.", "." },
   ["0f1a48b99218b384"] = { "Gli elementi ci parlano, {class}. Condividono conoscenze che dobbiamo apprendere, e segreti che devono essere custoditi.", "." },
   ["0f213498d00b872e"] = { "L'anziana Calca Nebbia ama guardare gli scontri nella Fossa Infausta, a Feralas.", "." },
+  ["0f29c6941508a2b5"] = { "<Il contadino fissa il vuoto, poi riprende il lavoro. Segue un motivetto fischiettato sommessamente.>", "." },
   ["0f2a4ad777ab98ca"] = { "Per la barba di Bronzbeard... ehm, la sua barba! Di che stai parlando?", "." },
   ["0f329f02aa35b193"] = { "{name}, farò in modo che tutti i miei amici del Cartello sappiano che oggi mi hai salvato la vita. Tieni: dovrò viaggiare senza bagagli, quindi serviti pure dalla mia scorta di materiali da sartoria e conciatura! Grazie ancora, ci si vede!", "." },
   ["0f3325e721244fb3"] = { "Be', puoi trovare Theridan o Maldryn presso il pozzo lunare nel Parco. Dirigiti nella zona occidentale di ⟦Stormwind=Roccavento⟧, a nord del Quartiere dei Maghi, ma a ovest di Cathedral Square.", "." },

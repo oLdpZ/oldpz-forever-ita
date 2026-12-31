@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["af71d25d88e961f0"] = { "Ho bisogno di addestramento, Lumak.", "." },
   ["af7531b98d4feb3d"] = { "Ah, è da tanto tempo che non vieni a trovarmi, {name}. Cosa posso fare per te oggi? Hai l'aria di chi ha visto da poco la battaglia in faccia. Bene... bene per l'⟦Horde=Orda⟧ e bene per te. Più battaglie vedi, più sarai utile; e anche più forte.", "." },
   ["af87c8692faf65e7"] = { "Chi osa intromettersi nel clan ⟦Blackrock=Roccianera⟧? Morte a te, {race}!", "." },
+  ["afa56e1559ac2109"] = { "<Renzik sgrana gli occhi quando gli mostri la scatola di documenti che hai recuperato nelle ⟦Westfall=Marche Occidentali⟧.>\n\nDov'è che hai detto di aver preso questa roba? Trovata sotto le assi del pavimento di un edificio a caso? Certo, bello... come dici tu.\n\nTieni, prendi questo come ricompensa per il tuo, ehm, servizio... e per aiutarti a tenere la bocca chiusa su questi documenti e su qualunque cosa tu abbia letto, se ci hai dato una sbirciata.", "." },
   ["afae813357def975"] = { "Panini, focaccine e pane. Appena sfornati!", "." },
   ["afb71b417c494309"] = { "Adesso mi ci vorrebbe proprio un bacio. Sai dove posso trovarne uno?", "." },
   ["afbcc8845c745012"] = { "Non c'è di che! Devo rimettermi in cammino... state attenti, tutti quanti.", "." },

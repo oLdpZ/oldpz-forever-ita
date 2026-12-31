@@ -12,6 +12,7 @@ WFJ.Data.add("gossip", {
   ["9e507e253962bc87"] = { "Salve, {name}! Hai mai pensato di imparare un mestiere?\n\nSarò felice di rispondere a qualsiasi domanda tu abbia, o di indicarti gli istruttori della zona.\n\nSe ti sembra troppo, non preoccuparti! Puoi sempre tornare qui o visitare gli istruttori delle capitali per iniziare il tuo percorso di artigiano quando vuoi.", "." },
   ["9e5241b805094fd6"] = { "Allora... Credevi di potermi ingannare, eh? Me, la più grande mente criminale che Azeroth abbia mai conosciuto???", "." },
   ["9e52fde3944cd6e5"] = { "Che cos'è un ⟦Horde Commendation Signet=Anello d'Encomio dell'Orda⟧?", "." },
+  ["9e546f56cef0135c"] = { "Velarok, ti prego, incanta la torcia.", "." },
   ["9e54ca17dcda6e8d"] = { "Strapperò il frammento dal suo cadavere squarciato.", "." },
   ["9e5cbc8b42951657"] = { "Le ⟦The Deadmines=Miniere della Morte⟧ si trovano sotto ⟦Moonbrook=Rivoluna⟧, nel sud delle ⟦Westfall=Marche Occidentali⟧.", "." },
   ["9e606b7aebc08cde"] = { "Ti servono le mie abilità di alchimista, sì?", "." },

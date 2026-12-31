@@ -45,6 +45,7 @@ WFJ.Data.add("gossip", {
   ["6adf0c94d4890a11"] = { "Ci siamo quasi. Muoviamoci.", "." },
   ["6ae0fe469ee558a0"] = { "Senti il potere della Fratellanza!", "." },
   ["6ae33a6f62505abf"] = { "Voglio creare uno stemma di gilda.", "." },
+  ["6aee6e6477df1af5"] = { "Pochi hanno l'ambizione di cercare il vero potere. Ancora meno hanno la determinazione di fare ciò che è necessario per conquistarlo. Il potere appartiene a chi è disposto a pagarne il prezzo, {class}.", "." },
   ["6aeee7790083880c"] = { "Ci sono intrusi! Non lasciate che si avvicinino!", "." },
   ["6af22cd3b4d8ea0f"] = { "La Bandiera dell'⟦Alliance=Alleanza⟧ è stata riportata alla sua base da {name}!", "." },
   ["6af9e0946435e937"] = { "*sospiro* ...113 gradi Kraklenheit. Non sai fare di meglio?", "." },

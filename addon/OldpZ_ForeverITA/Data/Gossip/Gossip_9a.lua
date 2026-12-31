@@ -53,6 +53,7 @@ WFJ.Data.add("gossip", {
   ["9aeb3f33b35c3b1a"] = { "Il generale dell'⟦Horde=Orda⟧ è stato sconfitto!\n\nL'⟦Alliance=Alleanza⟧ ha vinto, e ora l'⟦Horde=Orda⟧ si affanna a ricostruire le sue forze indebolite.", "." },
   ["9aec5a50e1f2ba36"] = { "Tiene un rametto di vischio sopra la testa", "." },
   ["9af20e90f2d2ee8d"] = { "Ormai è tutto finito, resta solo da piangere. Tutto il materiale bellico viene trasportato alla ⟦Cenarion Hold=Fortezza Cenariana⟧, a ⟦Silithus=Silitus⟧, e l'ultima parte arriverà in meno di un giorno. Non dovrebbe mancare molto prima che lo scettro venga assemblato e la guerra abbia finalmente inizio.", "." },
+  ["9af43997b3d5fcc7"] = { "Ti va di unirti a una battaglia alle Isole dei ⟦Darkspear=Lanciascura⟧?", "." },
   ["9af7eb5d3a3d00e8"] = { "La Stormpike Aid Station si trova a Dun Baldar, proprio fuori dalla caserma di Dun Baldar.\n\nAl momento è controllata dall'⟦Alliance=Alleanza⟧.", "." },
   ["9af915dfc93f4262"] = { "Ho finito di esaminare i teschi, {name}, e che sollievo: Yenniku non è tra loro...", "." },
   ["9aff0430a5aa1656"] = { "C'è perfino un terribile spettro della foresta! Vestito di nero e... dall'aspetto malvagio! Ve lo dico io, è un posto maledetto! *hic*", "." },

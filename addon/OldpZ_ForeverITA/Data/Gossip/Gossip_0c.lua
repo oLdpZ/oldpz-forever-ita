@@ -11,6 +11,7 @@ WFJ.Data.add("gossip", {
   ["0c0c4e7187ea208b"] = { "Va' nella ⟦Valley of Strength=Valle della Forza⟧ e cerca la Banca di Orgrimmar a sud della Sky Tower.", "." },
   ["0c0f61acf899319a"] = { "Il braciere è alto circa un terzo della tua statura e sembra normale, salvo per le iscrizioni lungo le sue lisce sbarre di metallo. Il metallo non mostra alcun segno di usura dovuto alle intemperie, e la coppa in cima è fresca al tatto.", "." },
   ["0c112ded613df865"] = { "Gloria a {name}, <un/una> {class} di valore!", "." },
+  ["0c1c2128eb0b599b"] = { "Trasmuta Cristalli Energetici Rossi.", "." },
   ["0c27bb8d420cb24b"] = { "<Goretooth sputa.>\n\nCombatto per l'⟦Horde=Orda⟧, {name}. Mi riempie di rabbia sapere che i nostri nemici se ne stanno in una fortezza, a meno di un giorno di cavallo da Kargath, a tramare contro di noi.\n\nQuanto vorrei liberarmi dai vincoli del dovere e distruggerli tutti in nome del Capoguerra.\n\nAhimè, tutti abbiamo un ruolo da svolgere.", "." },
   ["0c2a1666f178cd1c"] = { "Vattene da qui, {class}, o metteranno in catene anche te.", "." },
   ["0c313ff638c79d75"] = { "Non ho mai avuto molto bisogno di un arco, ma questi fucili che fanno i goblin sono molto comodi per cacciare. Però non riesco ancora ad abituarmi all'odore.", "." },
