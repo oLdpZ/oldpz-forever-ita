@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Italian
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-31 at commit `0e18c47c`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-31 at commit `003a6d80`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -65,7 +65,7 @@ much of them ships Italian.
 
 | Quests | Count | Ids |
 |---|---|---|
-| Translated | 15 | 6843, 7869-7870, 7906, 8230, 8270, 84338, 84495, 89381, 89463, 90116, 91736, 92521, 92534, 96735 |
+| Translated | 14 | 6843, 7869-7870, 7906, 8230, 8270, 84338, 84495, 89463, 90116, 91736, 92521, 92534, 96735 |
 | Partly translated | 0 | none |
 | Not translated | 0 | none |
 

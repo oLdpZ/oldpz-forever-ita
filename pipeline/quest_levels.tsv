@@ -1701,6 +1701,7 @@ id	min	lvl	fonte
 2877	40	48	pfquest@7786596
 2879	42	50	pfquest@7786596
 2880	40	45	pfquest@7786596
+2881		45	wow-forever-japanese@4f6768e0
 2882		45	wow-forever-japanese@00ed4ac
 2902	39	43	pfquest@7786596
 2903	39	43	pfquest@7786596
@@ -1872,6 +1873,7 @@ id	min	lvl	fonte
 3403	53	48	pfquest@7786596
 3404	53	48	pfquest@7786596
 3405	55	48	pfquest@7786596
+3421		55	wow-forever-japanese@4f6768e0
 3422	45	45	pfquest@7786596
 3423	45	45	pfquest@7786596
 3424	45	45	pfquest@7786596
@@ -1897,6 +1899,7 @@ id	min	lvl	fonte
 3482	30	35	pfquest@7786596
 3501	45	55	pfquest@7786596
 3502		55	wow-forever-japanese@00ed4ac
+3503		55	wow-forever-japanese@4f6768e0
 3504	44	53	pfquest@7786596
 3505	44	53	pfquest@7786596
 3506	44	56	pfquest@7786596
@@ -1958,6 +1961,7 @@ id	min	lvl	fonte
 3642	30	47	pfquest@7786596
 3643	30	47	pfquest@7786596
 3644		47	wow-forever-japanese@00ed4ac
+3646		47	wow-forever-japanese@4f6768e0
 3661	42	47	pfquest@7786596
 3681	12	12	pfquest@7786596
 3701	50	54	pfquest@7786596
@@ -2115,13 +2119,25 @@ id	min	lvl	fonte
 4361	50	59	pfquest@7786596
 4362	50	59	pfquest@7786596
 4363	50	59	pfquest@7786596
+4381		53	wow-forever-japanese@4f6768e0
+4382		53	wow-forever-japanese@4f6768e0
+4383		53	wow-forever-japanese@4f6768e0
+4384		53	wow-forever-japanese@4f6768e0
+4385		53	wow-forever-japanese@4f6768e0
+4386		53	wow-forever-japanese@4f6768e0
 4402	1	3	pfquest@7786596
 4421	49	54	pfquest@7786596
 4441	49	54	pfquest@7786596
 4442	49	54	pfquest@7786596
+4448		55	wow-forever-japanese@4f6768e0
 4449	43	45	pfquest@7786596
 4450	43	46	pfquest@7786596
 4451	43	47	pfquest@7786596
+4463		55	wow-forever-japanese@4f6768e0
+4481		55	wow-forever-japanese@4f6768e0
+4482		55	wow-forever-japanese@4f6768e0
+4483		55	wow-forever-japanese@4f6768e0
+4484		55	wow-forever-japanese@4f6768e0
 4485	40	40	pfquest@7786596
 4486	40	40	pfquest@7786596
 4487	40	40	pfquest@7786596
@@ -2273,12 +2289,16 @@ id	min	lvl	fonte
 5056	53	60	pfquest@7786596
 5057	53	60	pfquest@7786596
 5058	52	55	pfquest@7786596
+5059		55	wow-forever-japanese@4f6768e0
 5060	52	55	pfquest@7786596
 5061	16	16	pfquest@7786596
 5062	24	27	pfquest@7786596
+5063		60	wow-forever-japanese@4f6768e0
 5064	24	28	pfquest@7786596
 5065	40	58	pfquest@7786596
 5066	50	50	pfquest@7786596
+5067		60	wow-forever-japanese@4f6768e0
+5068		60	wow-forever-japanese@4f6768e0
 5081	55	60	pfquest@7786596
 5082	52	56	pfquest@7786596
 5083	52	56	pfquest@7786596
@@ -2316,6 +2336,7 @@ id	min	lvl	fonte
 5147	25	29	pfquest@7786596
 5148	40	55	pfquest@7786596
 5149	50	55	pfquest@7786596
+5150		55	wow-forever-japanese@4f6768e0
 5151	24	30	pfquest@7786596
 5152	50	56	pfquest@7786596
 5153	50	56	pfquest@7786596
@@ -2352,12 +2373,16 @@ id	min	lvl	fonte
 5215	50	53	pfquest@7786596
 5216	50	53	pfquest@7786596
 5217	50	53	pfquest@7786596
+5218		53	wow-forever-japanese@4f6768e0
 5219	50	55	pfquest@7786596
 5220	50	55	pfquest@7786596
+5221		55	wow-forever-japanese@4f6768e0
 5222	50	55	pfquest@7786596
 5223	50	55	pfquest@7786596
+5224		55	wow-forever-japanese@4f6768e0
 5225	50	58	pfquest@7786596
 5226	50	58	pfquest@7786596
+5227		58	wow-forever-japanese@4f6768e0
 5228	50	53	pfquest@7786596
 5229	50	53	pfquest@7786596
 5230	50	53	pfquest@7786596
@@ -2409,7 +2434,13 @@ id	min	lvl	fonte
 5385	49	57	pfquest@7786596
 5386	32	37	pfquest@7786596
 5401	50	55	pfquest@7786596
+5402		55	wow-forever-japanese@4f6768e0
+5403		55	wow-forever-japanese@4f6768e0
+5404		55	wow-forever-japanese@4f6768e0
 5405	50	55	pfquest@7786596
+5406		55	wow-forever-japanese@4f6768e0
+5407		55	wow-forever-japanese@4f6768e0
+5408		55	wow-forever-japanese@4f6768e0
 5421		25	wow-forever-japanese@00ed4ac
 5441	3	4	pfquest@7786596
 5461	57	60	pfquest@7786596
@@ -2427,6 +2458,9 @@ id	min	lvl	fonte
 5505	55	60	pfquest@7786596
 5506	50	56	pfquest@7786596
 5507	55	60	pfquest@7786596
+5508		55	wow-forever-japanese@4f6768e0
+5509		55	wow-forever-japanese@4f6768e0
+5510		55	wow-forever-japanese@4f6768e0
 5511	55	60	pfquest@7786596
 5512	50	56	pfquest@7786596
 5513	55	60	pfquest@7786596
@@ -2665,6 +2699,7 @@ id	min	lvl	fonte
 6186	56	60	pfquest@7786596
 6187	56	60	pfquest@7786596
 6201	60	65	pfquest@7786596
+6241		56	wow-forever-japanese@4f6768e0
 6261	10	10	pfquest@7786596
 6281	10	10	pfquest@7786596
 6282	18	26	pfquest@7786596
@@ -2766,6 +2801,7 @@ id	min	lvl	fonte
 6661	10	12	pfquest@7786596
 6662	10	12	pfquest@7786596
 6681	24	24	pfquest@7786596
+6701		60	wow-forever-japanese@4f6768e0
 6721	10	10	pfquest@7786596
 6722	10	10	pfquest@7786596
 6761	54	55	pfquest@7786596
@@ -2859,6 +2895,7 @@ id	min	lvl	fonte
 7301	51	60	pfquest@7786596
 7302	51	60	pfquest@7786596
 7321	28	31	pfquest@7786596
+7341		60	wow-forever-japanese@4f6768e0
 7361	51	60	pfquest@7786596
 7362	51	60	pfquest@7786596
 7363	51	60	pfquest@7786596
@@ -2994,9 +3031,11 @@ id	min	lvl	fonte
 7793	26	30	pfquest@7786596
 7794	40	45	pfquest@7786596
 7795	50	60	pfquest@7786596
+7796		60	wow-forever-japanese@4f6768e0
 7798	26	30	pfquest@7786596
 7799	40	45	pfquest@7786596
 7800	50	60	pfquest@7786596
+7801		60	wow-forever-japanese@4f6768e0
 7802	12	60	pfquest@7786596
 7803	26	60	pfquest@7786596
 7804	40	45	pfquest@7786596
@@ -3178,6 +3217,7 @@ id	min	lvl	fonte
 8224	1	60	pfquest@7786596
 8225	1	60	pfquest@7786596
 8227	58	60	pfquest@7786596
+8229		60	wow-forever-japanese@4f6768e0
 8230			assente
 8231	50	52	pfquest@7786596
 8232	50	52	pfquest@7786596
@@ -3287,6 +3327,8 @@ id	min	lvl	fonte
 8380	58	60	pfquest@7786596
 8381	58	60	pfquest@7786596
 8382	58	60	pfquest@7786596
+8384		29	wow-forever-japanese@4f6768e0
+8390		29	wow-forever-japanese@4f6768e0
 8391		39	wow-forever-japanese@00ed4ac
 8393	30	39	pfquest@7786596
 8394	40	49	pfquest@7786596
@@ -3319,11 +3361,13 @@ id	min	lvl	fonte
 8428	40	49	pfquest@7786596
 8429	50	59	pfquest@7786596
 8430	60	60	pfquest@7786596
+8433		49	wow-forever-japanese@4f6768e0
 8436	30	39	pfquest@7786596
 8437	40	49	pfquest@7786596
 8438	50	59	pfquest@7786596
 8439	60	60	pfquest@7786596
 8440		39	wow-forever-japanese@00ed4ac
+8441		49	wow-forever-japanese@4f6768e0
 8444	55	58	pfquest@7786596
 8445	55	58	pfquest@7786596
 8446	60	60	pfquest@7786596
@@ -4171,7 +4215,7 @@ id	min	lvl	fonte
 89038		55	wow-forever-japanese@00ed4ac
 89053		55	wow-forever-japanese@00ed4ac
 89228		48	wow-forever-japanese@00ed4ac
-89381			assente
+89381		60	wow-forever-japanese@4f6768e0
 89463			assente
 89470		55	wow-forever-japanese@00ed4ac
 90116			assente
@@ -4248,9 +4292,11 @@ id	min	lvl	fonte
 91899		60	wow-forever-japanese@00ed4ac
 91900		60	wow-forever-japanese@00ed4ac
 91901		60	wow-forever-japanese@00ed4ac
+91902		60	wow-forever-japanese@4f6768e0
 91904		60	wow-forever-japanese@00ed4ac
 91905		60	wow-forever-japanese@00ed4ac
 91906		60	wow-forever-japanese@00ed4ac
+91907		60	wow-forever-japanese@4f6768e0
 91920	10	11	questcache@70862
 91921		11	wow-forever-japanese@00ed4ac
 91923		57	wow-forever-japanese@00ed4ac
@@ -4542,6 +4588,7 @@ id	min	lvl	fonte
 93836		12	wow-forever-japanese@00ed4ac
 93848		60	wow-forever-japanese@00ed4ac
 93862		60	wow-forever-japanese@00ed4ac
+93925		57	wow-forever-japanese@4f6768e0
 93926		8	wow-forever-japanese@00ed4ac
 93927		8	wow-forever-japanese@00ed4ac
 93928		15	wow-forever-japanese@00ed4ac
@@ -5136,6 +5183,7 @@ id	min	lvl	fonte
 96222	35	42	questcache@71309
 96241	23	29	questcache@71037
 96243		4	wow-forever-japanese@00ed4ac
+96246		60	wow-forever-japanese@4f6768e0
 96252		58	wow-forever-japanese@00ed4ac
 96255		58	wow-forever-japanese@00ed4ac
 96259	23	29	questcache@71037
@@ -5144,6 +5192,7 @@ id	min	lvl	fonte
 96262		57	wow-forever-japanese@00ed4ac
 96264		33	wow-forever-japanese@00ed4ac
 96265		60	wow-forever-japanese@00ed4ac
+96266		60	wow-forever-japanese@4f6768e0
 96294		30	wow-forever-japanese@00ed4ac
 96296		58	wow-forever-japanese@00ed4ac
 96301		60	wow-forever-japanese@00ed4ac
@@ -5157,6 +5206,7 @@ id	min	lvl	fonte
 96337		53	wow-forever-japanese@00ed4ac
 96339		60	wow-forever-japanese@00ed4ac
 96369		53	wow-forever-japanese@00ed4ac
+96377		53	wow-forever-japanese@4f6768e0
 96381		53	wow-forever-japanese@00ed4ac
 96383		60	wow-forever-japanese@00ed4ac
 96390		13	wow-forever-japanese@00ed4ac
@@ -5177,6 +5227,8 @@ id	min	lvl	fonte
 96558		60	wow-forever-japanese@00ed4ac
 96559		57	wow-forever-japanese@00ed4ac
 96561		60	wow-forever-japanese@00ed4ac
+96601		54	wow-forever-japanese@4f6768e0
+96602		58	wow-forever-japanese@4f6768e0
 96603		60	wow-forever-japanese@00ed4ac
 96604	4	6	questcache@71309
 96605	4	6	questcache@71309
@@ -5243,6 +5295,10 @@ id	min	lvl	fonte
 96912		60	wow-forever-japanese@00ed4ac
 96913		60	wow-forever-japanese@00ed4ac
 96914		60	wow-forever-japanese@00ed4ac
+96915		60	wow-forever-japanese@4f6768e0
+96916		60	wow-forever-japanese@4f6768e0
+96917		60	wow-forever-japanese@4f6768e0
+96918		60	wow-forever-japanese@4f6768e0
 96930		58	wow-forever-japanese@00ed4ac
 96931		58	wow-forever-japanese@00ed4ac
 96939		58	wow-forever-japanese@00ed4ac
@@ -5277,6 +5333,7 @@ id	min	lvl	fonte
 97017	40	40	questcache@71309
 97018	40	40	questcache@71309
 97022		40	wow-forever-japanese@00ed4ac
+97029		60	wow-forever-japanese@4f6768e0
 97045	40	40	questcache@71309
 97046	40	40	questcache@71309
 97047		38	wow-forever-japanese@00ed4ac
@@ -5319,6 +5376,7 @@ id	min	lvl	fonte
 97223		9	wow-forever-japanese@00ed4ac
 97225		9	wow-forever-japanese@00ed4ac
 97234		18	wow-forever-japanese@00ed4ac
+97235		60	wow-forever-japanese@4f6768e0
 97236		5	wow-forever-japanese@00ed4ac
 97237		18	wow-forever-japanese@00ed4ac
 97242		15	wow-forever-japanese@00ed4ac
@@ -5333,6 +5391,7 @@ id	min	lvl	fonte
 97263		2	wow-forever-japanese@00ed4ac
 97264		58	wow-forever-japanese@00ed4ac
 97265	28	33	questcache@71309
+97267		60	wow-forever-japanese@4f6768e0
 97270		60	wow-forever-japanese@00ed4ac
 97275		15	wow-forever-japanese@00ed4ac
 97277		6	wow-forever-japanese@00ed4ac
@@ -5638,6 +5697,7 @@ id	min	lvl	fonte
 99192		60	wow-forever-japanese@00ed4ac
 99196	12	60	questcache@71037
 99197	26	60	questcache@71037
+99198		60	wow-forever-japanese@4f6768e0
 99201		60	wow-forever-japanese@00ed4ac
 99202		60	wow-forever-japanese@00ed4ac
 99203		60	wow-forever-japanese@00ed4ac
@@ -5668,3 +5728,7 @@ id	min	lvl	fonte
 99411		7	wow-forever-japanese@00ed4ac
 99435		60	wow-forever-japanese@00ed4ac
 99670		60	wow-forever-japanese@00ed4ac
+100360		60	wow-forever-japanese@4f6768e0
+100361		60	wow-forever-japanese@4f6768e0
+100362		60	wow-forever-japanese@4f6768e0
+100363		60	wow-forever-japanese@4f6768e0

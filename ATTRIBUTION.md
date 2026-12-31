@@ -37,7 +37,7 @@ cache, the Classic Era quest cache, wago.tools DB2 exports (`ItemSparse`, `Spell
   `pipeline/upstream-source.txt`): quest, gossip, objective and book English that our own scans
   lacked; never its Japanese text.
 - the same project's voice speakers table (`data/voice/speakers.jsonl` and `profiles.jsonl` at commit
-  `00ed4ac`, rows with the source `wow-forever-japanese@00ed4ac`): which NPC says a quest line, and the race and
+  `00ed4ac` and `4f6768e0`, rows with the source `wow-forever-japanese@<commit>`): which NPC says a quest line, and the race and
   gender of the NPCs the VMaNGOS database lacks. Its speakers come in part from its own Collector sends and in
   part from DonData (https://github.com/WoW-Forever-Addons/dondata, at commit `3bc0509`): `Data/ATT_Quests.lua`,
   derived from AllTheThings' Forever database (https://github.com/ATTWoWAddon/AllTheThings), under the MIT

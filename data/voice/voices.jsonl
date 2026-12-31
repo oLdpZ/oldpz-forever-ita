@@ -268,6 +268,7 @@
 {"creature": 1124, "voice": "gentrollm2", "row": "troll, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 1139, "voice": "gendwarfm4", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 1141, "voice": "genhumanm3", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
+{"creature": 1148, "voice": "genorcf1", "row": "orc, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 1154, "voice": "gendwarfm1", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 1156, "voice": "genbloodelff1", "row": "bloodelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 1157, "voice": "undeadhiss", "row": "undead", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
@@ -795,6 +796,7 @@
 {"creature": 3008, "voice": "gentaurenm3", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 3009, "voice": "gentaurenf1", "row": "tauren, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 3011, "voice": "gentaurenm2", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
+{"creature": 3013, "voice": "gentaurenm3", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 3024, "voice": "gentaurenm1", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 3026, "voice": "gentaurenf2", "row": "tauren, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 3028, "voice": "gentaurenm1", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
@@ -833,6 +835,7 @@
 {"creature": 3069, "voice": "gentaurenm2", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 3084, "voice": "gentaurenm2", "row": "tauren, male", "female": "gentaurenf2", "female_row": "tauren, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 3087, "voice": "genhumanf1", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
+{"creature": 3134, "voice": "gengoblinm1", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 3136, "voice": "genhumanf1", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 3139, "voice": "garthok", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-25"}}
 {"creature": 3140, "voice": "lar", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-25"}}
@@ -1740,6 +1743,7 @@
 {"creature": 7917, "voice": "genhumanm3", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 7918, "voice": "creature", "row": "creature", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 7937, "voice": "mekkatorque", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-17"}}
+{"creature": 7941, "voice": "gennightelfm1", "row": "nightelf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 7944, "voice": "overspark", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 7948, "voice": "gennightelff2", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 7949, "voice": "gennightelff3", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
@@ -1770,6 +1774,7 @@
 {"creature": 8153, "voice": "gentaurenm3", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 8256, "voice": "thorius", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 8284, "voice": "gendwarfm3", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
+{"creature": 8305, "voice": "gengoblinm3", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 8306, "voice": "genorcm2", "row": "orc, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 8308, "voice": "gennightelfm3", "row": "nightelf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 8359, "voice": "gentaurenm1", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -1868,6 +1873,7 @@
 {"creature": 9271, "voice": "genhumanf1", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 9272, "voice": "gengoblinm2", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 9273, "voice": "genorcf2", "row": "orc, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
+{"creature": 9274, "voice": "creaturebrute", "row": "creature", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 9296, "voice": "milly", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 9298, "voice": "donova", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 9299, "voice": "genhumanm4", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -2201,6 +2207,7 @@
 {"creature": 11821, "voice": "genorcm2", "row": "orc, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 11823, "voice": "gentaurenm2", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 11826, "voice": "genhumanf2", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 11827, "voice": "genhumanf2", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 11832, "voice": "remulos", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 11833, "voice": "gentaurenm1", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 11834, "voice": "gentaurenm1", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -2246,6 +2253,7 @@
 {"creature": 12017, "voice": "creaturehiss", "row": "creature", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 12018, "voice": "creaturebrute", "row": "creature", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 12022, "voice": "gennightelff1", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
+{"creature": 12024, "voice": "gennightelff2", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 12031, "voice": "gentrollf2", "row": "troll, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 12032, "voice": "gentrollf2", "row": "troll, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 12042, "voice": "gennightelfm1", "row": "nightelf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -2318,6 +2326,7 @@
 {"creature": 12938, "voice": "genhumanm1", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 12939, "voice": "genhumanm3", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 12944, "voice": "gendwarfm1", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
+{"creature": 12959, "voice": "gendwarfm1", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 12961, "voice": "gentrollf2", "row": "troll, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 12996, "voice": "gendwarfm2", "row": "dwarf, male", "female": "gendwarff2", "female_row": "dwarf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 12997, "voice": "gengnomem2", "row": "gnome, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -2382,6 +2391,7 @@
 {"creature": 13842, "voice": "genorcf2", "row": "orc, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 13843, "voice": "gendwarfm2", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 14041, "voice": "gengnomem1", "row": "gnome, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
+{"creature": 14182, "voice": "gentaurenm1", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 14185, "voice": "gentrollm1", "row": "troll, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 14186, "voice": "gentaurenm3", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 14187, "voice": "gennightelff2", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -2883,9 +2893,12 @@
 {"creature": 222478, "voice": "gennightelff2", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 222530, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 222856, "voice": "malecasual", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 222857, "voice": "malefirm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 227853, "voice": "gengoblinf2", "row": "goblin, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 228216, "voice": "undeadfemalesoft", "row": "undead, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 228619, "voice": "undeadcroak", "row": "undead, elder", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 228956, "voice": "gengnomem2", "row": "gnome, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 229018, "voice": "malefirm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 230317, "voice": "genorcm2", "row": "orc, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 230319, "voice": "genhumanf1", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 235903, "voice": "malecasual", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
@@ -2955,6 +2968,7 @@
 {"creature": 251374, "voice": "zephrasshaman", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 251376, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 251379, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
+{"creature": 251389, "voice": "malewarm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 251487, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 251493, "voice": "genhumanm4", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 251507, "voice": "elwynnhunter", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -3105,6 +3119,12 @@
 {"creature": 257062, "voice": "gengoblinm2", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 257065, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 257250, "voice": "genhumanm4", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 257281, "voice": "malefirm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 257282, "voice": "genhumanm3", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 257296, "voice": "elderman", "row": "elder", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 257304, "voice": "youngwoman", "row": "young, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 257316, "voice": "genorcm2", "row": "orc, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 257317, "voice": "malebright", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 257446, "voice": "dwarfshaman", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 257551, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 257554, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
@@ -3135,6 +3155,7 @@
 {"creature": 259023, "voice": "gendwarfm4", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 259049, "voice": "malebright", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 259050, "voice": "youngwoman", "row": "young, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 259051, "voice": "youngman", "row": "young", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 259057, "voice": "genhumanm2", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 259084, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 259118, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
@@ -3150,6 +3171,7 @@
 {"creature": 259620, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 259649, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 259695, "voice": "malebright", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 259859, "voice": "genhumanm3", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 259863, "voice": "genhumanf3", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 259961, "voice": "gengoblinm3", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 259962, "voice": "gengoblinm3", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
@@ -3174,7 +3196,14 @@
 {"creature": 260993, "voice": "malewarm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 261208, "voice": "malefirm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 261366, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
+{"creature": 261932, "voice": "genorcm2", "row": "orc, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 262024, "voice": "gennightelff2", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 262031, "voice": "genhumanf3", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 262143, "voice": "gentaurenm2", "row": "tauren, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 262284, "voice": "gengoblinm2", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 262294, "voice": "gendwarfm1", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 262379, "voice": "gengoblinm1", "row": "goblin, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
+{"creature": 262388, "voice": "elderwomandry", "row": "elder, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 262399, "voice": "gengoblinf1", "row": "goblin, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 262465, "voice": "gendwarfm4", "row": "dwarf, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 262558, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
@@ -3210,6 +3239,7 @@
 {"creature": 265701, "voice": "undeadhiss", "row": "undead", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 265756, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 265788, "voice": "gentrollf1", "row": "troll, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 265796, "voice": "malecasual", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 265809, "voice": "orcsurvivalist", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 265810, "voice": "dwarfsurvivalist", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
 {"creature": 265811, "voice": "lyreena", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
@@ -3224,6 +3254,7 @@
 {"creature": 266802, "voice": "genorcm2", "row": "orc, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 266803, "voice": "genhumanm4", "row": "human, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 266847, "voice": "genhumanf3", "row": "human, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 266861, "voice": "gennightelff2", "row": "nightelf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 266881, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 266940, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 267007, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
@@ -3255,6 +3286,7 @@
 {"creature": 268557, "voice": "elderwomandry", "row": "elder, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 268568, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 268592, "voice": "flamewarden", "row": "override", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-27"}}
+{"creature": 268606, "voice": "malewarm", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 268679, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 268682, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 268684, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
@@ -3273,6 +3305,7 @@
 {"creature": 269647, "voice": "elderman", "row": "elder", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 270038, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 270054, "voice": "gendwarff2", "row": "dwarf, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 270112, "voice": "femalesteady", "row": "female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 270191, "voice": "femalewarm", "row": "female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 270263, "voice": "elderwomandry", "row": "elder, female", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 270269, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
@@ -3287,6 +3320,7 @@
 {"creature": 270780, "voice": "gentrollm1", "row": "troll, male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 270844, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-26"}}
 {"creature": 271167, "voice": "youngman", "row": "young", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
+{"creature": 271181, "voice": "creature", "row": "creature", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-31"}}
 {"creature": 271465, "voice": "narrator", "row": "narrator", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-14"}}
 {"creature": 271481, "voice": "malecasual", "row": "male", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-08"}}
 {"creature": 271546, "voice": "malecasual", "row": "male", "female": "femaleeasy", "female_row": "female", "provenance": {"source": "cast@voice.toml", "imported": "2026-10-25"}}
